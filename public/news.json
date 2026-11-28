@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026/11/28 12:22",
+  "updatedAt": "2026/11/29 00:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "「それはゴミ袋の中の進化だった」：死んだムクドリの入った箱が、彼らの驚異的な成功の秘密を解き明かし始めた経緯",
+      "enTitle": "It was evolution in a garbage bag': How a box of dead starlings began to unravel the secret to their extraordinary success",
+      "url": "https://www.livescience.com/animals/birds/it-was-evolution-in-a-garbage-bag-how-a-box-of-dead-starlings-began-to-unravel-the-secret-to-their-extraordinary-success",
+      "date": "2026/11/29 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "洗剤を混ぜて使うのは危険ですか？",
+      "enTitle": "Is it dangerous to mix cleaning products?",
+      "url": "https://www.livescience.com/chemistry/is-it-dangerous-to-mix-cleaning-products",
+      "date": "2026/11/29 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "CRISPRは遺伝子編集だけでなく、遺伝子制御にも使われるようになっている。",
+      "enTitle": "CRISPR is now being used to control genes, not just edit them",
+      "url": "https://www.newscientist.com/article/2601111-crispr-is-now-being-used-to-control-genes-instead-of-editing-them/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/11/29 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "Waymoは車両の制御に苦戦している",
+      "enTitle": "Waymo Is Having Difficulty Controlling Its Vehicles",
+      "url": "https://futurism.com/advanced-transport/waymo-controlling-robotaxis-recall-highway-safety",
+      "date": "2026/11/29 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "科学者たちが海王星の向こうに地球型惑星が存在する証拠を発見",
+      "enTitle": "Scientists Find Evidence of Earth-Like Planet Hiding Beyond Neptune",
+      "url": "https://futurism.com/space/evidence-earth-like-planet-hiding-beyond-neptune",
+      "date": "2026/11/29 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "人間の数学者は、リーマン予想のAIによる証明を理解できない",
+      "enTitle": "Human Mathematicians Can’t Understand the AI Proof of the Riemann Hypothesis",
+      "url": "https://futurism.com/artificial-intelligence/human-mathematicians-cant-understand-ai-riemann",
+      "date": "2026/11/29 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "新しいエージェントフレームワークにより、生物学的データベースの検索と統合が容易になる",
+      "enTitle": "New agent framework facilitates biological database retrieval and integration",
+      "url": "https://phys.org/news/2026-11-agent-framework-biological-database.html",
+      "date": "2026/11/29 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "墓から発見された種子や保存された毛髪は、2800年前の大麻使用の最古の痕跡を示していると研究が示唆している。",
+      "enTitle": "Seeds, preserved hair in tomb point to oldest signs of cannabis high 2,800 years ago, study suggests",
+      "url": "https://phys.org/news/2026-11-seeds-hair-tomb-oldest-cannabis.html",
+      "date": "2026/11/29 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "岩を握るとバラバラになる理由",
+      "enTitle": "Why squeezing a rock can pull it apart",
+      "url": "https://phys.org/news/2026-11-why-squeezing-a-rock-can.html",
+      "date": "2026/11/29 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "アメリカの毎年恒例の買い物熱狂の中で起きた、最も恐ろしいブラックフライデーの死亡事故",
+      "enTitle": "The Most Appalling Black Friday Deaths That Have Occurred Amid America’s Annual Shopping Frenzy",
+      "url": "https://allthatsinteresting.com/black-friday-deaths",
+      "date": "2026/11/29 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "ブラックフライデーについてあなたが知らなかった30のこと：一年で最も混雑するホリデーショッピングデー",
+      "enTitle": "30 Things You Didn’t Know About Black Friday, The Busiest Holiday Shopping Day Of The Year",
+      "url": "https://allthatsinteresting.com/black-friday-facts",
+      "date": "2026/11/29 0:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1111,94 +1199,6 @@
       "title": "Live Science クロスワードパズル #70: AC/DC の「A」 — 横10番",
       "enTitle": "Live Science crossword puzzle #70: The 'A' in AC/DC — 10 across",
       "url": "https://www.livescience.com/human-behavior/arts-entertainment/live-science-crossword-puzzle-70-the-a-in-ac-dc-10-across",
-      "date": "2026/11/24 13:10"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "潜水艦がマリアナ海溝で世界最深の爆発的火山活動を発見",
-      "enTitle": "Submarine finds world’s deepest explosive volcanic activity in Mariana trench",
-      "url": "https://www.newscientist.com/article/2599436-submarine-finds-worlds-deepest-explosive-volcanic-activity-in-mariana-trench/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/11/24 13:10"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "見落とされがちな長寿栄養素が、あなたの寿命を延ばす可能性を秘めている",
-      "enTitle": "The overlooked longevity nutrients that may add years to your life",
-      "url": "https://www.newscientist.com/article/2598770-the-overlooked-longevity-nutrients-that-may-add-years-to-your-life/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/11/24 13:10"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "COP31の崩壊は、世界的な気候変動に関する合意という建前を打ち砕いた。",
-      "enTitle": "COP31 collapse has shattered the pretence of a global climate consensus",
-      "url": "https://www.newscientist.com/article/2600331-cop31-collapse-has-shattered-the-pretense-of-a-global-climate-consensus/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/11/24 13:10"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "軍が人口密集地で有毒な鉛の「汚い爆弾」を爆発させる計画を立て、混乱が広がっている。",
-      "enTitle": "Chaos Reigns as Army Plans to Explode Toxic Lead “Dirty Bomb” Over Populated Area",
-      "url": "https://futurism.com/science-energy/us-army-delay-explosion-lead",
-      "date": "2026/11/24 13:10"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "アマゾンは、ドライバーへの待遇改善に反対するプロパガンダが印刷された荷物を配達するようドライバーに強制している。",
-      "enTitle": "Amazon Forcing Drivers to Deliver Packages Coated in Propaganda Against Treating Them Better",
-      "url": "https://futurism.com/future-society/amazon-drivers-propaganda-intro-518-nyc-labor",
-      "date": "2026/11/24 13:10"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "ダリオ・アモデイは、AIが全ての仕事を奪った後、中毒性の高いビデオゲームが革命を食い止めるために利用できる可能性があると示唆した。",
-      "enTitle": "Dario Amodei Suggested That Hyper-Addictive Video Games Could Be Used to Stave Off Revolution Once AI Takes Everyone’s Jobs",
-      "url": "https://futurism.com/future-society/dario-amodei-video-games-revolution-ai-jobs",
-      "date": "2026/11/24 13:10"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "職場での欠勤：一時的な障害は費用ではなく権利である理由",
-      "enTitle": "Workplace absenteeism: Why temporary disability is a right, not an expense",
-      "url": "https://phys.org/news/2026-11-workplace-absenteeism-temporary-disability-expense.html",
-      "date": "2026/11/24 13:10"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "新しい光変換ツールが量子コンピューティングの高速化に役立つ可能性",
-      "enTitle": "New light-conversion tool could help speed up quantum computing",
-      "url": "https://phys.org/news/2026-11-conversion-tool-quantum.html",
-      "date": "2026/11/24 13:10"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "AIは数々の難問を解決してきたが、これが数学界全体を脅かす理由とは？",
-      "enTitle": "AI has solved a host of big math problems—here's why this threatens the whole field of mathematics",
-      "url": "https://phys.org/news/2026-11-ai-host-big-math-problems.html",
-      "date": "2026/11/24 13:10"
-    },
-    {
-      "category": "科学",
-      "source": "Improbable Research",
-      "title": "猫の尿の個性は、それぞれ一貫している",
-      "enTitle": "Persistent Individuality of each cat’s pee",
-      "url": "https://improbable.com/2026/11/17/persistent-individuality-of-each-cats-pee/",
-      "date": "2026/11/24 13:10"
-    },
-    {
-      "category": "科学",
-      "source": "Improbable Research",
-      "title": "終末の日：2026年11月13日（金）",
-      "enTitle": "Doomsday: Friday, 13 November, 2026",
-      "url": "https://improbable.com/2026/11/10/doomsday-friday-13-november-2026/",
       "date": "2026/11/24 13:10"
     }
   ]
