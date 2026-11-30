@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026/11/30 12:21",
+  "updatedAt": "2026/12/01 00:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "モクマナマナの石像：ハワイの無人島で謎めいた儀式に使われた、500年前の裸の男性像",
+      "enTitle": "Mokumanamana stone figurines: 500-year-old naked male statues used in mysterious rituals on abandoned Hawaiian island",
+      "url": "https://www.livescience.com/archaeology/americas/mokumanamana-stone-figurines-500-year-old-naked-male-statues-used-in-mysterious-rituals-on-abandoned-hawaiian-island",
+      "date": "2026/12/1 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "「文明の崩壊のように見えるだろう」：地球の凍結地域では壊滅的な変化が起きている、と気候科学者が語る",
+      "enTitle": "It would look like the collapse of civilization': Catastrophic shifts in Earth's frozen regions are here, says climate scientist",
+      "url": "https://www.livescience.com/planet-earth/climate-change/it-would-look-like-the-collapse-of-civilization-catastrophic-shifts-in-earths-frozen-regions-are-here-says-climate-scientist",
+      "date": "2026/12/1 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "ハンナ・フライ：AIがリーマン予想を解決した。数学は滅びるのか？",
+      "enTitle": "Hannah Fry: AI has solved the Riemann hypothesis. Is maths going to die?",
+      "url": "https://www.newscientist.com/article/2601414-hannah-fry-ai-has-solved-the-riemann-hypothesis-is-maths-going-to-die/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/1 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "暗号学者たちは、AIがセキュリティに及ぼす潜在的な脅威を明らかにする準備を進めている。",
+      "enTitle": "Cryptographers are preparing to reveal potential AI threat to security",
+      "url": "https://www.newscientist.com/article/2601339-cryptographers-are-preparing-to-reveal-potential-ai-threat-to-security/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/1 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "2026年12月のおすすめ新作SF小説",
+      "enTitle": "The best new science-fiction novels of December 2026",
+      "url": "https://www.newscientist.com/article/2601325-the-best-new-science-fiction-novels-of-december-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/1 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "AIエージェントが経済に参入するにあたり、First Know Your Agentレポートが信頼のギャップを指摘",
+      "enTitle": "First Know Your Agent report maps a trust gap as AI agents enter the economy",
+      "url": "https://phys.org/news/2026-11-agent-gap-ai-agents-economy.html",
+      "date": "2026/12/1 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "天王星の環と小さな衛星は、カイパーベルト天体との初期の衝突の可能性を示唆している。",
+      "enTitle": "Uranus's rings and small moons suggest a possible early collision with a Kuiper Belt object",
+      "url": "https://phys.org/news/2026-11-uranus-small-moons-early-collision.html",
+      "date": "2026/12/1 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "鼻はどのようにしてクルミを認識するのでしょうか？ 実は、それには専用の嗅覚受容体コードが存在するのです。",
+      "enTitle": "How does the nose recognize walnuts? Turns out there's a specific olfactory receptor code for that",
+      "url": "https://phys.org/news/2026-11-nose-walnuts-specific-olfactory-receptor.html",
+      "date": "2026/12/1 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "マサチューセッツ州ハドリーにあるハドリーの魔女の墓地",
+      "enTitle": "The Witch of Hadley’s Gravesite in Hadley, Massachusetts",
+      "url": "https://www.atlasobscura.com/places/the-witch-of-hadleys-gravesite",
+      "date": "2026/12/1 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "この画像は、医師がHIV感染患者にキスをしている様子を写したものですか？",
+      "enTitle": "Does image authentically show doctor kissing patient with HIV?",
+      "url": "https://www.snopes.com/fact-check/doctor-kissing-hiv-patient/",
+      "date": "2026/12/1 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "テキサス州のICE（移民税関執行局）施設は、拘留されている家族の前で、職員のみを対象とした感謝祭の夕食を提供したのか？",
+      "enTitle": "Did Texas ICE facility serve employee-only Thanksgiving dinner in front of detained families?",
+      "url": "https://www.snopes.com/news/2026/11/27/thanksgiving-texas-ice-dinner/",
+      "date": "2026/12/1 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "トランプ政権の政策は「新たなアメリカ経済時代」の礎を築くことになるのだろうか？",
+      "enTitle": "Will Trump policies lay groundwork for 'new American economic era'?",
+      "url": "https://www.snopes.com/news/2026/11/30/trump-new-economic-era/",
+      "date": "2026/12/1 0:21"
+    },
     {
       "category": "科学",
       "source": "Phys.org",
@@ -1104,102 +1200,6 @@
       "enTitle": "Beguinage of Anderlecht in Anderlecht, Belgium",
       "url": "https://www.atlasobscura.com/places/beguinage-of-anderlecht",
       "date": "2026/11/26 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "スズメバチは人間の顔を記憶できるのか？",
-      "enTitle": "Can wasps remember human faces?",
-      "url": "https://www.snopes.com/fact-check/wasps-remember-faces/",
-      "date": "2026/11/26 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "動画には、マンチェスターでシャリーアを要求するとされるイスラム教団体「アッラーの兵士」の姿は映っていない。",
-      "enTitle": "Video doesn't show supposed Muslim group 'Soldiers of Allah' demanding Shariah in Manchester",
-      "url": "https://www.snopes.com/fact-check/shariah-law-manchester-video/",
-      "date": "2026/11/26 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "アブドゥル・エル＝サイードは、憲法修正第2条を「医療を受ける権利」とするよう提案したのか？",
-      "enTitle": "Did Abdul El-Sayed suggest making Second Amendment the 'right to have healthcare'?",
-      "url": "https://www.snopes.com/news/2026/11/25/second-amendment-abdul-el-sayed/",
-      "date": "2026/11/26 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "スウェーデン沖に沈没した15世紀の「浮遊城」の水中発掘調査中に、中世の鎖帷子が発見された。",
-      "enTitle": "Medieval chain mail discovered during underwater excavation of 15th-century 'floating castle' that sank off Sweden",
-      "url": "https://www.livescience.com/archaeology/medieval-chain-mail-discovered-during-underwater-excavation-of-15th-century-floating-castle-that-sank-off-sweden",
-      "date": "2026/11/25 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "ノーベル物理学賞受賞者フランシス・ハルゼンが「ほとんど存在しない現実の一片」に自らのキャリアを賭けた理由",
-      "enTitle": "Why Nobel physics prize winner Francis Halzen staked his career on an 'almost non-existent piece of reality'",
-      "url": "https://www.livescience.com/physics-mathematics/particle-physics/the-worry-was-that-i-was-totally-out-of-my-league-how-francis-halzen-bet-his-career-on-ghost-particles-beneath-the-south-pole-and-won-the-2026-nobel-prize-in-physics",
-      "date": "2026/11/25 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "天王星に注目する時が来た：今週、太陽系で最も奇妙な惑星を最高の状態で見る方法",
-      "enTitle": "It's time to look at Uranus: How to see the solar system's strangest planet at its best this week",
-      "url": "https://www.livescience.com/space/uranus/uranus-reaches-opposition-how-to-see-the-solar-systems-strangest-planet-at-its-best-this-week",
-      "date": "2026/11/25 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "2つのAI企業が、主要な数学問題に対する「画期的な」解決策を発表",
-      "enTitle": "Two AI companies reveal ‘Earth-shattering’ solutions to major maths problem",
-      "url": "https://www.newscientist.com/article/2600542-two-ai-companies-reveal-earth-shattering-solutions-to-major-maths-problem/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/11/25 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "海王星の下位に位置する惑星の謎 ― 存在しないと思われていた惑星",
-      "enTitle": "The mystery of sub-Neptunes – the planets we thought shouldn’t exist",
-      "url": "https://www.newscientist.com/article/2598445-the-mystery-of-sub-neptunes-the-planets-we-thought-shouldnt-exist/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/11/25 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "イーロン・マスクが生放送の観客の前で何らかの精神的な崩壊を起こしたようだ",
-      "enTitle": "Elon Musk Seems to Have Some Kind of Breakdown in Front of Live Audience",
-      "url": "https://futurism.com/future-society/elon-musk-breakdown-audience",
-      "date": "2026/11/25 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "Nvidiaの従業員は、セクハラ行為で知られるCEOジェンセン・フアンの再雇用決定に憤慨している。",
-      "enTitle": "Nvidia Employees Disgusted by Decision to Rehire Sex Pest CEO Jensen Huang",
-      "url": "https://futurism.com/future-society/employees-disgusted-jensen-huang",
-      "date": "2026/11/25 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "Nvidiaによるジェンセン・フアン氏の復職は、AI業界に明確なメッセージを送る：利益がかかっている場合、企業倫理は無意味である",
-      "enTitle": "Nvidia’s Reinstatement of Jensen Huang Sends a Clear Message to the AI Industry: Corporate Ethics Are Meaningless When Profits Are at Stake",
-      "url": "https://futurism.com/artificial-intelligence/nvidia-reinstatement-jensen-huang-ethics-meaningless",
-      "date": "2026/11/25 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "恒星の「傾斜角」は、特定の惑星の居住可能性にほとんど影響を与えないと考えられる。",
-      "enTitle": "A star's 'obliquity' likely has little impact on a given planet's habitability",
-      "url": "https://phys.org/news/2026-11-star-obliquity-impact-planet-habitability.html",
-      "date": "2026/11/25 12:21"
     }
   ]
 }
