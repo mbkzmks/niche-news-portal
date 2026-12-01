@@ -1,6 +1,190 @@
 {
-  "updatedAt": "2026/12/01 00:22",
+  "updatedAt": "2026/12/01 12:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "暗号技術に対するAIの脅威は、極めて非現実的であることが明らかになった。",
+      "enTitle": "AI threat to cryptography revealed as massively impractical",
+      "url": "https://www.newscientist.com/article/2601605-ai-threat-to-cryptography-revealed-as-massively-impractical/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/1 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "頭部を冷やすことで炎症が軽減され、うつ病の治療に役立つ可能性がある。",
+      "enTitle": "Cooling the head may reduce inflammation and help treat depression",
+      "url": "https://www.newscientist.com/article/2601512-cooling-the-head-may-reduce-inflammation-and-help-treat-depression/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/1 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "人類進化における最も根深い謎と、それを解明する方法",
+      "enTitle": "The most enduring mysteries of human evolution and how we’ll crack them",
+      "url": "https://www.newscientist.com/article/2599859-the-most-enduring-mysteries-of-human-evolution-and-how-well-crack-them/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/1 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "科学者たちが月の表面下に巨大なトンネルが存在する新たな証拠を発見",
+      "enTitle": "Scientists Find New Evidence of Enormous Tunnels Under Surface of Moon",
+      "url": "https://futurism.com/space/scientists-evidence-enormous-tunnels-moon",
+      "date": "2026/12/1 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "調査の結果、イーロン・マスク氏による米国国際開発庁（USAID）の予算削減後、アフリカの子供たちの墓が埋め尽くされていることが判明した。",
+      "enTitle": "Investigation Finds That Graves Are Filling With African Children After Elon Musk’s USAID Cuts",
+      "url": "https://futurism.com/future-society/investigation-graves-african-children-elon-musk-usaid-spending",
+      "date": "2026/12/1 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "トランプ氏、誰もAIを彼がつけた奇妙な新名称で呼ばないことに激怒",
+      "enTitle": "Trump Furious That Nobody Is Calling AI by His Dingbat New Name for It",
+      "url": "https://futurism.com/artificial-intelligence/trump-furious-nobody-calling-ai-new-name",
+      "date": "2026/12/1 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "ケレスへの核探査ミッションは、惑星間輸送の時代を切り開く可能性がある。",
+      "enTitle": "Nuclear pathfinder mission to Ceres could usher in era of interplanetary transport",
+      "url": "https://phys.org/news/2026-11-nuclear-pathfinder-mission-ceres-usher.html",
+      "date": "2026/12/1 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "植物が必要とする時に微量栄養素を放出するように開発された海藻由来のビーズ",
+      "enTitle": "Seaweed-based beads developed to release micronutrients when plants need them",
+      "url": "https://phys.org/news/2026-11-seaweed-based-beads-micronutrients.html",
+      "date": "2026/12/1 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "国際刑事裁判所は、被害者や一般市民が裁判にアクセスしやすくする必要がある。",
+      "enTitle": "International criminal courts must make trials more accessible to victims and the public",
+      "url": "https://phys.org/news/2026-11-international-criminal-courts-trials-accessible.html",
+      "date": "2026/12/1 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Improbable Research",
+      "title": "彼らがアメリカで科学を破壊／阻害する最大の理由",
+      "enTitle": "Their Best Reason for Damaging/Destroying Science in the USA",
+      "url": "https://improbable.com/2026/11/30/their-best-reason-for-damaging-destroying-science-in-the-usa/",
+      "date": "2026/12/1 12:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Mysterious Universe",
+      "title": "ラ・アウロラは以前とは全く違ってしまった",
+      "enTitle": "La Aurora Was Never Quite the Same",
+      "url": "https://mysteriousuniverse.org/2026/11/La-Aurora-Was-Never-Quite-the-Same/",
+      "date": "2026/12/1 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "クロアチア、カトリチコ・セリシュチェのイェレングラード城",
+      "enTitle": "Jelengrad Castle in Katoličko Selišće, Croatia",
+      "url": "https://www.atlasobscura.com/places/jelengrad-castle",
+      "date": "2026/12/1 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "オンタリオ州セントキャサリンズにあるセントキャサリンズ鉄道橋の橋台",
+      "enTitle": "Railway Bridge Abutments of St. Catharines in St. Catharines, Ontario",
+      "url": "https://www.atlasobscura.com/places/forgotten-railway-bridge-abutments-of-st-catharines",
+      "date": "2026/12/1 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "アルバータ州の恐竜州立公園",
+      "enTitle": "Dinosaur Provincial Park in Alberta",
+      "url": "https://www.atlasobscura.com/places/dinosaur-provincial-park",
+      "date": "2026/12/1 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "中世の鎖帷子が、500年前のデンマーク軍艦の難破船から回収された。",
+      "enTitle": "Medieval Chain Mail Armor Was Just Recovered From The 500-Year-Old Wreck Of A Danish Warship",
+      "url": "https://allthatsinteresting.com/baltic-sea-danish-chain-mail",
+      "date": "2026/12/1 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "呪われていると噂される映画作品11選と、それらを取り巻く不気味な出来事",
+      "enTitle": "11 Allegedly Cursed Movie Productions And The Eerie Incidents That Surrounded Them",
+      "url": "https://allthatsinteresting.com/cursed-movies",
+      "date": "2026/12/1 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "中世の屁芸人からミニマス卿まで、歴史上の宮廷道化師にまつわる9つの奇妙な物語",
+      "enTitle": "9 Outlandish Stories Of Court Jesters Throughout History, From The Medieval Flatulist To Lord Minimus",
+      "url": "https://allthatsinteresting.com/jesters",
+      "date": "2026/12/1 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "サイバーマンデーセール：Windows版Microsoft Officeが90%オフ",
+      "enTitle": "Cyber Monday Savings: Get 90% off Microsoft Office for Windows",
+      "url": "https://boingboing.net/2026/11/30/cyber-monday-savings-get-90-off-microsoft-office-for-windows.html",
+      "date": "2026/12/1 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "Atari Homebrew Awards、バイブレーションコード付きの応募作品が殺到したため中止に",
+      "enTitle": "Atari Homebrew Awards canceled under deluge of vibe-coded entries",
+      "url": "https://boingboing.net/2026/11/30/atari-homebrew-awards-canceled-under-deluge-of-vibe-coded-entries.html",
+      "date": "2026/12/1 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "イタリア、ダビデ像のペニスを揶揄するシーンを配信したNetflixに42万ユーロの罰金",
+      "enTitle": "Italy fines Netflix €420,000 for scene mocking David statue's penis",
+      "url": "https://boingboing.net/2026/11/30/italy-fines-netflix-e420000-for-scene-mocking-david-statues-penis.html",
+      "date": "2026/12/1 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "Nvidiaとジェンセン・フアンに関する4つの主張を検証しました",
+      "enTitle": "4 claims about Nvidia and Jensen Huang we've examined",
+      "url": "https://www.snopes.com/collections/nvidia-jensen-huang-claims/",
+      "date": "2026/12/1 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "トランプ氏がナタリー・ハープ氏を抱きしめ、キスをしようとしている画像は本物ですか？",
+      "enTitle": "Are images of Trump embracing and preparing to kiss Natalie Harp real?",
+      "url": "https://www.snopes.com/fact-check/trump-harp-thanksgiving-kiss-images/",
+      "date": "2026/12/1 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "ヘグセス氏は、アイオワ州におけるアジ化鉛の除去に関して、黒人科学者が提案した「爆破を使わない解決策」を拒否したのか？",
+      "enTitle": "Did Hegseth reject Black scientist's 'no-blast solution' to remove lead azide in Iowa?",
+      "url": "https://www.snopes.com/news/2026/11/30/iowa-lead-azide-hegseth-no-blast-solution/",
+      "date": "2026/12/1 12:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1016,190 +1200,6 @@
       "enTitle": "From solving to 'digesting': How mathematicians can adapt to the dramatic changes AI has brought to their field",
       "url": "https://phys.org/news/2026-11-digesting-mathematicians-ai-brought-field.html",
       "date": "2026/11/26 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "恐竜は猛禽類のように肉を引き裂いて食べていた可能性が高い",
-      "enTitle": "Dinosaurs likely tore meat like birds of prey",
-      "url": "https://phys.org/news/2026-11-dinosaurs-tore-meat-birds-prey.html",
-      "date": "2026/11/26 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Improbable Research",
-      "title": "イグノーベル賞がラジオ番組「サイエンス・フライデー」で放送される",
-      "enTitle": "Ig Nobel Prizes broadcast on the Science Friday radio program",
-      "url": "https://improbable.com/2026/11/25/ig-nobel-prizes-broadcast-on-the-science-friday-radio-program/",
-      "date": "2026/11/26 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "マサチューセッツ州ハドリーにあるホッカナム・スクールハウス",
-      "enTitle": "Hockanum School House in Hadley, Massachusetts",
-      "url": "https://www.atlasobscura.com/places/hockanum-school-house",
-      "date": "2026/11/26 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "イリノイ州シカゴの隠れたシュピーゲルテント",
-      "enTitle": "The Hidden Spiegeltent in Chicago, Illinois",
-      "url": "https://www.atlasobscura.com/places/the-hidden-spiegeltent",
-      "date": "2026/11/26 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "フランス、ノワールムティエ・アン・リルにあるCimetière Marin de l'Herbaudière",
-      "enTitle": "Cimetière Marin de l'Herbaudière in Noirmoutier-en-l'Île, France",
-      "url": "https://www.atlasobscura.com/places/cimetiere-marin-de-lherbaudiere",
-      "date": "2026/11/26 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "53人のピルグリムと90人のワンパノアグ族の人々がどのようにして最初の感謝祭を祝ったのか",
-      "enTitle": "How 53 Pilgrims And 90 Wampanoag People Came Together To Celebrate The First Thanksgiving",
-      "url": "https://allthatsinteresting.com/first-thanksgiving",
-      "date": "2026/11/26 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "このブラックフライデー先行セールでは、ChatGPT、Gemini、DeepSeekが一律54.97ドルで競い合います。",
-      "enTitle": "This early Black Friday deal pits ChatGPT, Gemini, and DeepSeek against each other for a flat $54.97",
-      "url": "https://boingboing.net/2026/11/25/this-early-black-friday-deal-pits-chatgpt-gemini-and-deepseek-against-each-other-for-a-flat-54-97.html",
-      "date": "2026/11/26 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "ニューヨーク州、AI搭載の子供向け玩具を禁止",
-      "enTitle": "New York bans childrens' toys with AI",
-      "url": "https://boingboing.net/2026/11/25/new-york-bans-childrens-toys-with-ai.html",
-      "date": "2026/11/26 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "韓国は試験中の携帯電話を使った不正行為を取り締まるため、国家警報システムを導入した。",
-      "enTitle": "South Korea uses national alert system to catch cellphone cheaters in exams",
-      "url": "https://boingboing.net/2026/11/25/south-korea-uses-national-alert-system-to-catch-cellphone-cheaters-in-exams.html",
-      "date": "2026/11/26 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "檻に閉じ込められた子供たちの映像とされるものは、エプスタインのファイルからのものではない。",
-      "enTitle": "Alleged footage of children locked in cages isn't from Epstein files",
-      "url": "https://www.snopes.com/fact-check/video-children-cages-epstein-files/",
-      "date": "2026/11/26 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "陸軍はアイオワ州でアジ化鉛以外の化学物質を爆破する計画を立てていたのか？",
-      "enTitle": "Did Army plan to detonate chemicals other than lead azide in Iowa?",
-      "url": "https://www.snopes.com/news/2026/11/25/redacted-memo-lead-azide-iowa/",
-      "date": "2026/11/26 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "トランプ氏は、Nvidiaがジェンセン・フアン氏を復職させる前に、同社に300万ドルを投資したのか？",
-      "enTitle": "Did Trump invest $3M in Nvidia before it reinstated Jensen Huang?",
-      "url": "https://www.snopes.com/news/2026/11/25/trump-nvidia-jensen-huang/",
-      "date": "2026/11/26 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "ある女性が氷のように冷たい飲み物をがぶ飲みした結果、動脈が破裂してしまった。",
-      "enTitle": "A woman gulped ice-cold drinks and ended up with torn arteries",
-      "url": "https://www.livescience.com/health/a-woman-gulped-ice-cold-drinks-and-ended-up-with-torn-arteries-diagnostic-dilemma",
-      "date": "2026/11/26 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "今冬のエルニーニョ現象は未来を映し出す水晶玉だ。我々はこれを試金石として活用しなければならない。",
-      "enTitle": "This winter's El Niño is a crystal ball for the future. We must use it as a test.",
-      "url": "https://www.livescience.com/planet-earth/weather/this-winters-el-nino-is-a-preview-of-the-2030s-we-should-use-it-as-a-test-opinion",
-      "date": "2026/11/26 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "2026年のベストSF小説14選 ― そして年間最優秀書籍も発表",
-      "enTitle": "The 14 best science-fiction novels of 2026 – plus our book of the year",
-      "url": "https://www.newscientist.com/article/2600087-the-14-best-science-fiction-novels-of-2026-plus-our-book-of-the-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/11/26 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "OpenAIが、大量の数値を乗算する際の効率限界を発見",
-      "enTitle": "OpenAI discovers efficiency limit for multiplying large sets of numbers",
-      "url": "https://www.newscientist.com/article/2600728-openai-discovers-efficiency-limit-for-multiplying-large-sets-of-numbers/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/11/26 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "ハンナ・フライ：人間が窒息しやすい奇妙な理由",
-      "enTitle": "Hannah Fry: The bizarre reason humans are so vulnerable to choking",
-      "url": "https://www.newscientist.com/article/2600006-hannah-fry-the-bizarre-reason-humans-are-so-vulnerable-to-choking/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/11/26 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "マイクロソフトは壊滅的なシステム障害発生後、「コードレッド」を宣言し、AIの導入拡大で解決できると考えている。",
-      "enTitle": "Microsoft Declares “Code Red” After Disastrous Outage, Thinks Deploying More AI Will Do the Trick",
-      "url": "https://futurism.com/artificial-intelligence/microsoft-code-red-outage",
-      "date": "2026/11/26 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "NvidiaとEnronの類似点は、もはや奇妙な域に達しつつある",
-      "enTitle": "The Parallels Between Nvidia and Enron Are Starting to Get Downright Bizarre",
-      "url": "https://futurism.com/artificial-intelligence/parallels-nvidia-enron",
-      "date": "2026/11/26 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "DNAストレージシステムは、生きたヒト細胞内にデータを保持し、遺伝子デコイによってアクセスを保護します。",
-      "enTitle": "DNA storage system holds data in living human cells and protects access with genetic decoys",
-      "url": "https://phys.org/news/2026-11-dna-storage-human-cells-access.html",
-      "date": "2026/11/26 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "ヘラのディディモス小惑星が日食を起こす",
-      "enTitle": "Hera's Didymos asteroid in eclipse",
-      "url": "https://phys.org/news/2026-11-hera-didymos-asteroid-eclipse.html",
-      "date": "2026/11/26 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "アジア産マツ2種の機能形質は、気候およびゲノム祖先と共変動する。",
-      "enTitle": "Functional traits in two Asian pines covary with climate and genomic ancestry",
-      "url": "https://phys.org/news/2026-11-functional-traits-asian-covary-climate.html",
-      "date": "2026/11/26 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "ベルギー、アンデルレヒトのアンデルレヒトのベギン会修道院",
-      "enTitle": "Beguinage of Anderlecht in Anderlecht, Belgium",
-      "url": "https://www.atlasobscura.com/places/beguinage-of-anderlecht",
-      "date": "2026/11/26 0:21"
     }
   ]
 }
