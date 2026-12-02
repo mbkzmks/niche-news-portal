@@ -1,6 +1,190 @@
 {
-  "updatedAt": "2026/12/02 00:22",
+  "updatedAt": "2026/12/02 12:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "肋骨に矢じりが刺さったままの3600年前の骨格は、青銅器時代の埋葬としては「非常に注目すべき稀有な事例」だと考古学者たちは述べている。",
+      "enTitle": "3,600-year-old skeleton with arrowhead lodged in ribs is a 'highly remarkable and rare' Bronze Age burial, archaeologists say",
+      "url": "https://www.livescience.com/archaeology/3-600-year-old-skeleton-with-arrowhead-lodged-in-ribs-is-a-highly-remarkable-and-rare-bronze-age-burial-archaeologists-say",
+      "date": "2026/12/2 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "新たな腫瘍凍結療法は、早期乳がんの治療において手術と同等の効果がある可能性がある。",
+      "enTitle": "New tumor-freezing procedure may be as effective as surgery for early breast cancer",
+      "url": "https://www.livescience.com/health/cancer/new-tumor-freezing-procedure-may-be-as-effective-as-surgery-for-early-breast-cancer",
+      "date": "2026/12/2 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "アレクサンドリアでアレクサンドロス大王の墓群が発見されたと考古学者が主張",
+      "enTitle": "Alexander the Great's tomb complex has been found in Alexandria, archaeologist claims",
+      "url": "https://www.livescience.com/archaeology/ancient-egyptians/alexander-the-greats-tomb-complex-has-been-found-in-alexandria-archaeologist-claims",
+      "date": "2026/12/2 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "原子論の大論争は古代ギリシャ時代から続いてきた。",
+      "enTitle": "The Great Atom Debate has been raging since ancient Greece",
+      "url": "https://www.newscientist.com/article/2601885-the-great-atom-debate-has-been-raging-since-ancient-greece/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/2 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "2026年12月のおすすめ新刊科学啓蒙書",
+      "enTitle": "The best new popular science books of December 2026",
+      "url": "https://www.newscientist.com/article/2601770-the-best-new-popular-science-books-of-december-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/2 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "毛髪の成長メカニズムを理解することで、薄毛を最終的に克服できる可能性がある。",
+      "enTitle": "Understanding how hair grows could help us finally reverse balding",
+      "url": "https://www.newscientist.com/article/2599737-understanding-how-hair-grows-could-help-us-finally-reverse-balding/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/2 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "SATテストを運営する企業がAI搭載ハッカーの攻撃を受け、高校生たちは歓喜に沸く",
+      "enTitle": "High Schoolers Rejoice as the Company Responsible for SAT Tests Is Attacked by AI-Powered Hackers",
+      "url": "https://futurism.com/future-society/college-board-ai-hack",
+      "date": "2026/12/2 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "学者たちは、まさに今、AIバブルが崩壊しつつあると述べている。",
+      "enTitle": "Academics Say AI Bubble May Be Bursting at This Exact Moment",
+      "url": "https://futurism.com/future-society/academic-economists-ai-bubble-bursting-finance-journalism",
+      "date": "2026/12/2 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "Nvidiaは、GPUをゲーマーに売るくらいなら宇宙に打ち上げる方がましだと考えている。",
+      "enTitle": "Nvidia Would Rather Blast Its GPUs Into Space Than Sell Them to Gamers",
+      "url": "https://futurism.com/artificial-intelligence/nvidia-blast-gpus-space-spacex-orbital-data-centers",
+      "date": "2026/12/2 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "炭素価格設定：船舶評価における新たな市場シグナル",
+      "enTitle": "Carbon pricing: A new market signal for vessel valuation",
+      "url": "https://phys.org/news/2026-12-carbon-pricing-vessel-valuation.html",
+      "date": "2026/12/2 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "マイクロRNAは歯周幹細胞の運命を決定し、骨再生に影響を与える",
+      "enTitle": "MicroRNAs shape periodontal stem cell fate and influence bone regeneration",
+      "url": "https://phys.org/news/2026-12-micrornas-periodontal-stem-cell-fate.html",
+      "date": "2026/12/2 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "化石燃料の終焉がCOPの合意を必要としない理由",
+      "enTitle": "Why the fossil fuel endgame doesn't require a COP consensus",
+      "url": "https://phys.org/news/2026-12-fossil-fuel-endgame-doesnt-require.html",
+      "date": "2026/12/2 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "オクラホマ州マスコギーにあるロキシー劇場",
+      "enTitle": "The Roxy Theater in Muskogee, Oklahoma",
+      "url": "https://www.atlasobscura.com/places/the-roxy-theater-muskogee",
+      "date": "2026/12/2 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "フランス、トレオランテュックにある聖杯教会（Église du Graal）",
+      "enTitle": "Église du Graal (Church of the Grail) in Tréhorenteuc, France",
+      "url": "https://www.atlasobscura.com/places/eglise-du-graal-church-of-the-grail",
+      "date": "2026/12/2 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "アメリカの定番料理を提供するレトロなダイナー13軒",
+      "enTitle": "13 Retro Diners Serving Up Classic Americana",
+      "url": "https://www.atlasobscura.com/articles/retro-diners-classic-americana",
+      "date": "2026/12/2 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "考古学者たちがアヤソフィアの真下に広がる古代のトンネル網を発見した",
+      "enTitle": "Archaeologists Just Uncovered A Sprawling System Of Ancient Tunnels Right Beneath The Hagia Sophia",
+      "url": "https://allthatsinteresting.com/turkey-hagia-sophia-underground-tunnels",
+      "date": "2026/12/2 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "歴史上最も勇敢な女性戦士と女性ファイター11人",
+      "enTitle": "11 Of The Fiercest Women Warriors And Female Fighters Throughout History",
+      "url": "https://allthatsinteresting.com/women-warriors",
+      "date": "2026/12/2 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "Microsoftアプリの利用料を払うのはもうやめよう：OfficeとWindows 11 Proを永久ライセンスで21.97ドルで入手",
+      "enTitle": "Stop paying rent on Microsoft apps: get Office and Windows 11 Pro for life $21.97",
+      "url": "https://boingboing.net/2026/12/01/stop-paying-rent-on-microsoft-apps-get-office-and-windows-11-pro-for-life-21-97.html",
+      "date": "2026/12/2 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "Nvidiaは、軌道上のデータセンターに投資する人々向けに、特別な宇宙用コンピューターを販売する予定だ。",
+      "enTitle": "Nvidia will sell special space computers to folks betting on orbital data centers",
+      "url": "https://boingboing.net/2026/12/01/nvidia-space-computers.html",
+      "date": "2026/12/2 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "監督が麻薬密輸で逮捕された日本のクリスマス恐竜映画",
+      "enTitle": "The Japanese Christmas dinosaur movie whose director was arrested for cocaine smuggling",
+      "url": "https://boingboing.net/2026/12/01/rex-a-dinosaurs-story.html",
+      "date": "2026/12/2 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "映像には、ICEが母親を逮捕する様子が映っているのか？その真相は？",
+      "enTitle": "Does video show ICE arresting mother with daughter and dog nearby? Here's the truth",
+      "url": "https://www.snopes.com/fact-check/ice-arrest-mother-video/",
+      "date": "2026/12/2 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "FCCはマスク氏率いるスペースXに対し、最大100万個の軌道上データセンターの設置許可を与えたのか？",
+      "enTitle": "Did FCC give Musk's SpaceX permission for up to 1M orbital data centers?",
+      "url": "https://www.snopes.com/fact-check/musk-spacex-orbital-data-centers/",
+      "date": "2026/12/2 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "マムダニ氏は、イリノイ大学マーチングバンドのタイムズスクエアでのパフォーマンスに「激怒」していたのか？",
+      "enTitle": "Was Mamdani 'furious' about Illinois marching band's Time Square performance?",
+      "url": "https://www.snopes.com/fact-check/mamdani-furious-marching-band/",
+      "date": "2026/12/2 12:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1016,190 +1200,6 @@
       "enTitle": "DESTINY model tracks molecular chemistry on uneven, ice-covered grains in interstellar space",
       "url": "https://phys.org/news/2026-11-destiny-tracks-molecular-chemistry-uneven.html",
       "date": "2026/11/27 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "素晴らしいシュピーゲルの表紙: AI 独裁者",
-      "enTitle": "Fabulous Der Spiegel cover: The AI Dictators",
-      "url": "https://boingboing.net/2026/11/26/fabulous-der-spiegel-cover-the-ai-dictators.html",
-      "date": "2026/11/27 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "このブラックフライデー先行セールでPDF処理を効率化しましょう",
-      "enTitle": "Streamline your PDF process with this Early Black Friday deal",
-      "url": "https://boingboing.net/2026/11/26/streamline-your-pdf-process-with-this-early-black-friday-deal.html",
-      "date": "2026/11/27 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "グランド・セフト・オートのラジオ局のオンラインアーカイブ",
-      "enTitle": "Online archive of Grand Theft Auto radio stations",
-      "url": "https://boingboing.net/2026/11/26/online-archive-of-grand-theft-auto-radio-stations.html",
-      "date": "2026/11/27 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "この写真は、ノーベル賞を受賞した物理学者アルバート・アインシュタインとマリー・キュリーが話しているところを写したものですか？",
-      "enTitle": "Does photo show Nobel Prize-winning physicists Albert Einstein and Marie Curie talking?",
-      "url": "https://www.snopes.com/fact-check/einstein-marie-curie-photo/",
-      "date": "2026/11/27 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "KGBが1987年にトランプを勧誘したという根拠のない主張がなぜ広まり続けているのか",
-      "enTitle": "Why unproven claim KGB recruited Trump in 1987 continues circulating",
-      "url": "https://www.snopes.com/news/2026/11/26/trump-kgb-asset-krasnov/",
-      "date": "2026/11/27 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "イスラム教はアメリカで最も急速に成長している宗教なのか？データを検証してみた。",
-      "enTitle": "Is Islam the fastest growing religion in the US? We checked the data",
-      "url": "https://www.snopes.com/fact-check/islam-us-growth/",
-      "date": "2026/11/27 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "「アッティラの墓を発見してみたい」：Live Scienceの読者が、どんな考古学的発見をしたいかについて意見を述べる",
-      "enTitle": "I would love to discover Attila's grave': Live Science readers weigh in on which archaeological discoveries they would want to find",
-      "url": "https://www.livescience.com/archaeology/i-would-love-to-discover-attilas-grave-live-science-readers-weigh-in-on-which-archaeological-discoveries-they-would-want-to-find",
-      "date": "2026/11/27 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "星空観賞に憧れますか？ブラックフライデーで見つけた最高の望遠鏡、スマート望遠鏡、双眼鏡のお買い得情報をご紹介します。あなたの天体観測スキルをさらに向上させましょう。",
-      "enTitle": "Stars in your eyes? These are the best Black Friday telescopes, smart telescopes and binocular deals we've found to raise your skywatching game",
-      "url": "https://www.livescience.com/products/optics/stars-in-your-eyes-these-are-the-best-black-friday-telescopes-smart-telescopes-and-binocular-deals-weve-found-to-raise-your-skywatching-game",
-      "date": "2026/11/27 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "「あなたの仕事は一つだけだったのに」：天体物理学者でスタートレックの科学アドバイザーを務めるエリン・マクドナルドが、成功の秘訣と、彼女を悩ませる科学的な失敗について語る",
-      "enTitle": "You had one job': Astrophysicist and Star Trek science advisor Erin MacDonald on the secret to her success and the science flubs that haunt her",
-      "url": "https://www.livescience.com/space/astronomy/you-had-one-job-astrophysicist-and-star-trek-science-advisor-erin-macdonald-on-the-secret-to-her-success-and-the-science-flubs-that-haunt-her",
-      "date": "2026/11/27 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "極低温原子は量子理論の重大な欠陥を解明するのに役立つ可能性がある",
-      "enTitle": "Ultracold atoms could help unravel a major flaw in quantum theory",
-      "url": "https://www.newscientist.com/article/2600718-ultracold-atoms-could-help-unravel-a-major-flaw-in-quantum-theory/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/11/27 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "AIは数学における最も難しい問題を解決した。AIにできないことはあるのだろうか？",
-      "enTitle": "AI solved the hardest problem in maths – is there anything it can’t do?",
-      "url": "https://www.newscientist.com/article/2600704-ai-solved-the-hardest-problem-in-maths-is-there-anything-it-cant-do/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/11/27 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "防衛技術革命は、私たちのイノベーションの方法を変えつつあります",
-      "enTitle": "The defence tech revolution is changing how we innovate",
-      "url": "https://www.newscientist.com/article/2599276-the-defence-tech-revolution-is-changing-how-we-innovate/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/11/27 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "男性がWaymo車内で実弾入りの銃を発見したと主張し、遅刻の新たな言い訳が飛び出した。",
-      "enTitle": "New Excuse for Being Late Just Dropped as Man Claims to Find Loaded Firearm in His Waymo",
-      "url": "https://futurism.com/advanced-transport/man-claims-loaded-firearm-waymo",
-      "date": "2026/11/27 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "すべての集団は少数者による支配へと向かうのだろうか？時間が味方している限りはそうではない。",
-      "enTitle": "Do all groups drift toward rule by the few? Not when time is on their side",
-      "url": "https://phys.org/news/2026-11-groups-drift-side.html",
-      "date": "2026/11/27 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "興味から事実を学ぶことは、お金のために学ぶよりも精神的な労力が少なくて済むかもしれない。",
-      "enTitle": "Learning facts out of interest may take less mental effort than learning them for money",
-      "url": "https://phys.org/news/2026-11-facts-mental-effort-money.html",
-      "date": "2026/11/27 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "希少疾患関連タンパク質におけるアミノ酸輸送の2つのメカニズムが明らかになった",
-      "enTitle": "Two mechanisms of amino acid transport in a rare disease-associated protein revealed",
-      "url": "https://phys.org/news/2026-11-mechanisms-amino-acid-rare-disease.html",
-      "date": "2026/11/27 0:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "Mysterious Universe",
-      "title": "ラッセル・ターグと視界の彼方",
-      "enTitle": "Russell Targ and the Places Beyond Sight",
-      "url": "https://mysteriousuniverse.org/2026/11/Russell-Targ-and-the-Places-Beyond-Sight/",
-      "date": "2026/11/27 0:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "Mysterious Universe",
-      "title": "火災発生時、家には誰もいなかった。",
-      "enTitle": "Nobody Was Home When the Fire Started",
-      "url": "https://mysteriousuniverse.org/2026/11/Nobody-Was-Home-When-the-Fire-Started/",
-      "date": "2026/11/27 0:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "Mysterious Universe",
-      "title": "ウィリーはコテージを眠らせなかった",
-      "enTitle": "Willie Would Not Let the Cottage Sleep",
-      "url": "https://mysteriousuniverse.org/2026/11/Willie-Would-Not-Let-the-Cottage-Sleep/",
-      "date": "2026/11/27 0:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "The Debrief",
-      "title": "NASAのパーサビアランス探査車が火星で謎の淡い石を発見――古代生命の痕跡が保存されている可能性はあるのか？",
-      "enTitle": "Mysterious Pale Stones Discovered on Mars by NASA’s Perseverance Rover—Could They Preserve Signs of Ancient Life?",
-      "url": "https://thedebrief.org/mysterious-pale-stones-discovered-on-mars-by-nasas-perseverance-rover-could-they-preserve-signs-of-ancient-life/",
-      "date": "2026/11/27 0:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "The Debrief",
-      "title": "科学者たちが、鉱山会社が貴重な深海岩の中に生息する数千もの微小生物を発見",
-      "enTitle": "Scientists Discover Thousands of Tiny Creatures Living Inside Deep-Sea Rocks Prized by Mining Companies",
-      "url": "https://thedebrief.org/scientists-discover-thousands-of-tiny-creatures-living-inside-deep-sea-rocks-prized-by-mining-companies/",
-      "date": "2026/11/27 0:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "The Debrief",
-      "title": "謎の小惑星の加速は予想を覆しており、科学者たちは2031年の探査機による接近から新たな手がかりが得られることを期待している。",
-      "enTitle": "Mysterious Asteroid’s Acceleration is Defying Expectations as Scientists Anticipate New Clues from a 2031 Spacecraft Encounter",
-      "url": "https://thedebrief.org/mysterious-asteroids-acceleration-is-defying-expectations-as-scientists-anticipate-new-clues-from-a-2031-spacecraft-encounter/",
-      "date": "2026/11/27 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "キラキラ光る液体入りのコンピューターマウスを復活させてくれ",
-      "enTitle": "Bring back the glitter-and-liquid-filled computer mouse",
-      "url": "https://boingboing.net/2026/11/26/popkin-aqua-mice-liquid-computer-mice.html",
-      "date": "2026/11/27 0:21"
     }
   ]
 }
