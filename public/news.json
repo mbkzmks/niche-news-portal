@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026/12/02 12:22",
+  "updatedAt": "2026/12/03 00:25",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "アンモニアのような臭いを放つ「毒女」を治療していた医師や看護師が体調を崩したが、その理由は謎のままだ。",
+      "enTitle": "Doctors and nurses fell ill while treating 'Toxic Lady' with ammonia-like smell, and the reason why is a mystery",
+      "url": "https://www.livescience.com/health/doctors-and-nurses-fell-ill-while-treating-toxic-lady-with-ammonia-like-smell-and-the-reason-why-is-a-mystery-diagnostic-dilemma",
+      "date": "2026/12/3 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "ADHDの子どもたちのための教室での配慮は、実際には役に立っていない。私たちは彼らにもっと良い環境を提供するべきだ。",
+      "enTitle": "Classroom accommodations for kids with ADHD aren't actually helpful. We owe them better.",
+      "url": "https://www.livescience.com/human-behavior/education/classroom-accommodations-for-kids-with-adhd-arent-actually-helpful-we-owe-them-better-opinion",
+      "date": "2026/12/3 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "NASAの火星偵察オービターが軌道上で20周年を迎えました。その驚くべき発見を写真でご覧ください。",
+      "enTitle": "NASA's Mars Reconnaissance Orbiter completes 20th year in orbit: See its amazing discoveries in photos",
+      "url": "https://www.livescience.com/space/mars/nasas-mars-reconnaissance-orbiter-reaches-20th-year-milestone-see-its-amazing-discoveries-in-photos",
+      "date": "2026/12/3 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "「マッハ6まで加速できる」：大砲で貨物を宇宙に打ち上げる競争",
+      "enTitle": "‘We could goose it up to Mach 6’: The race to shoot cargo into space with cannons",
+      "url": "https://www.newscientist.com/article/2598899-we-could-goose-it-up-to-mach-6-the-race-to-shoot-cargo-into-space-with-cannons/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/3 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "GPUチップは量子コンピューティングやAIにとって不可欠となる可能性がある。",
+      "enTitle": "GPU chips could be vital for quantum computing as well as AI",
+      "url": "https://www.newscientist.com/article/2601901-gpu-chips-could-be-vital-for-quantum-computing-as-well-as-ai/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/3 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "2026年はテクノロジー映画にとって豊作の年だった。では、実際に観るべき作品はどれだろうか？",
+      "enTitle": "2026 was a bumper year for tech films. But which ones should you actually watch?",
+      "url": "https://www.newscientist.com/article/2601223-2026-was-a-bumper-year-for-tech-films-but-which-ones-should-you-actually-watch/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/3 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "ジェンセン・フアン氏、長年にわたる強硬な否定の後、宣誓供述で中国へのAIチップ販売を認める",
+      "enTitle": "Jensen Huang Admits Selling AI Chips to China Under Oath, After Years of Forceful Denials",
+      "url": "https://futurism.com/artificial-intelligence/jensen-huang-admits-selling-ai-chips-to-china",
+      "date": "2026/12/3 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "8年前のこの動画では、イーロン・マスクはほとんど別人に見える。",
+      "enTitle": "Elon Musk Is Almost Unrecognizable in This Video From Eight Years Ago",
+      "url": "https://futurism.com/future-society/elon-musk-unrecognizable-video",
+      "date": "2026/12/3 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "X線によって、単結晶における双変磁磁性の証拠が明らかになった。",
+      "enTitle": "X-rays uncover evidence of bi-altermagnetism in a single crystal",
+      "url": "https://phys.org/news/2026-12-rays-uncover-evidence-bi-altermagnetism.html",
+      "date": "2026/12/3 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "家族連れが休暇旅行に車を選ぶ理由",
+      "enTitle": "Why families opt for the car on holiday outings",
+      "url": "https://phys.org/news/2026-12-families-opt-car-holiday-outings.html",
+      "date": "2026/12/3 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "気温上昇が免疫系（私たちの免疫系を含む）に及ぼす影響",
+      "enTitle": "How warming temperatures affect immune systems—including ours",
+      "url": "https://phys.org/news/2026-12-temperatures-affect-immune.html",
+      "date": "2026/12/3 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "エンクハイゼン（オランダ）のフレッセンシェープヘス博物館",
+      "enTitle": "Flessenscheepjes Museum in Enkhuizen, Netherlands",
+      "url": "https://www.atlasobscura.com/places/flessenscheepjes-museum",
+      "date": "2026/12/3 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "ニクソン大統領は1971年に麻薬撲滅戦争を宣言した。それ以来、どのような成果が得られたのだろうか？",
+      "enTitle": "President Nixon Declared A War On Drugs In 1971. What Has It Done Since Then?",
+      "url": "https://allthatsinteresting.com/war-on-drugs",
+      "date": "2026/12/3 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "リンダ・マクマホン教育長官は「親が一番よく分かっている」という投稿をしたのか？",
+      "enTitle": "Did Education Secretary Linda McMahon post 'Parents, know best'?",
+      "url": "https://www.snopes.com/fact-check/linda-mcmahon-parents-know-best/",
+      "date": "2026/12/3 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "アブドゥル・エル・サイードは、女性スタッフにヒジャブの着用を強制していない、という主張にもかかわらず。",
+      "enTitle": "Abdul El-Sayed doesn't make female staffers wear hijab, despite claims",
+      "url": "https://www.snopes.com/fact-check/abdul-el-sayed-women-office-hijab/",
+      "date": "2026/12/3 0:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1080,126 +1200,6 @@
       "enTitle": "Read an extract from The Age of Alchemy by Kit Chapman",
       "url": "https://www.newscientist.com/article/2601043-read-an-extract-from-the-age-of-alchemy-by-kit-chapman/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
       "date": "2026/11/28 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "破産したチャットボットスタートアップ企業が大量の児童データを売却しようと試みるも、奇妙な名前の入札者の身元を隠蔽しようとして失敗",
-      "enTitle": "Bankrupt Chatbot Startup Looking to Sell Troves of Child Data Tries and Fails to Conceal the Identity of Weirdly Named Bidder",
-      "url": "https://futurism.com/artificial-intelligence/bankrupt-chatbot-startup-sell-child-data",
-      "date": "2026/11/28 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "MIT教授によると、アントロピック社の従業員は酒を数杯飲んだ後、政府転覆と世界征服について話し始めるという。",
-      "enTitle": "MIT Professor Says After a Few Drinks, Anthropic Employees Start Talking About Overthrowing the Government and Taking Over the World",
-      "url": "https://futurism.com/artificial-intelligence/mit-professor-anthropic-overthrowing-government",
-      "date": "2026/11/28 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "麻薬取締局（DEA）はフェンタニルを押収する代わりに、街に出回るのを放置していたことが調査で判明",
-      "enTitle": "The DEA Is Letting Fentanyl Hit the Streets Instead of Seizing It, Investigation Finds",
-      "url": "https://futurism.com/health-medicine/dea-federal-agents-fentanyl-pills-investigation",
-      "date": "2026/11/28 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "3Dモデリングに関する疑問：バイキングの「ファストファッション」",
-      "enTitle": "3D modeling questions Viking 'fast fashion'",
-      "url": "https://phys.org/news/2026-11-3d-viking-fast-fashion.html",
-      "date": "2026/11/28 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "ラマン分光法と砂糖小屋の出会い",
-      "enTitle": "Raman spectroscopy meets the sugar shack",
-      "url": "https://phys.org/news/2026-11-raman-spectroscopy-sugar-shack.html",
-      "date": "2026/11/28 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "地球の2倍の質量を持つ隠された惑星が、海王星以遠の奇妙な軌道を説明できるだろうか？",
-      "enTitle": "Could a hidden planet twice Earth's mass explain strange orbits beyond Neptune?",
-      "url": "https://phys.org/news/2026-11-hidden-planet-earth-mass-strange.html",
-      "date": "2026/11/28 0:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "Mysterious Universe",
-      "title": "何かがハイウェイ35号線を横切った",
-      "enTitle": "Something Ran Across Highway 35",
-      "url": "https://mysteriousuniverse.org/2026/11/Something-Ran-Across-Highway-35/",
-      "date": "2026/11/28 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "過去100年間でメイシーズ感謝祭パレードがどのように変化してきたかを明らかにする33枚の写真",
-      "enTitle": "33 Photos That Reveal How The Macy’s Thanksgiving Day Parade Has Transformed Over The Past Century",
-      "url": "https://allthatsinteresting.com/macys-thanksgiving-day-parade",
-      "date": "2026/11/28 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "ドアノブをアルミホイルで包むと、夜一人でいるときに安全が確保できるのでしょうか？",
-      "enTitle": "Does wrapping your doorknob in foil keep you safe if alone at night?",
-      "url": "https://www.snopes.com/fact-check/foil-doorknob-alone-night/",
-      "date": "2026/11/28 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "米陸軍はアイオワ州ミドルタウンで大量の鉛アジドを爆破する計画を立てているのか？",
-      "enTitle": "Is US Army planning to detonate massive amount of lead azide in Middletown, Iowa?",
-      "url": "https://www.snopes.com/fact-check/lead-azide-detonation-army-iowa/",
-      "date": "2026/11/28 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "記録上最高齢のオスのシャチは、過去の原爆実験のおかげで特定された可能性がある。",
-      "enTitle": "Oldest male orca on record may have been identified thanks to historical atomic bomb testing",
-      "url": "https://www.livescience.com/animals/orcas/oldest-male-orca-on-record-may-have-been-identified-thanks-to-historical-atomic-bomb-testing",
-      "date": "2026/11/27 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "「アルファガルはどのルールにも従わない」：ダニ刺されが引き起こす赤身肉アレルギーが科学者を困惑させる理由",
-      "enTitle": "Alpha-gal follows none of the rules': Why a red-meat allergy triggered by tick bites is perplexing scientists",
-      "url": "https://www.livescience.com/health/alpha-gal-follows-none-of-the-rules-why-a-red-meat-allergy-triggered-by-tick-bites-is-perplexing-scientists",
-      "date": "2026/11/27 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "初期の音楽へのデジタルアクセス",
-      "enTitle": "Digital access to early music",
-      "url": "https://phys.org/news/2026-11-digital-access-early-music.html",
-      "date": "2026/11/27 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "分子ケージ触媒の性能に大きな違いが見られる理由",
-      "enTitle": "Why molecular cage catalysts show enormous differences in performance",
-      "url": "https://phys.org/news/2026-11-molecular-cage-catalysts-enormous-differences.html",
-      "date": "2026/11/27 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "DESTINYモデルは、星間空間の不均一な氷に覆われた粒子上の分子化学を追跡する。",
-      "enTitle": "DESTINY model tracks molecular chemistry on uneven, ice-covered grains in interstellar space",
-      "url": "https://phys.org/news/2026-11-destiny-tracks-molecular-chemistry-uneven.html",
-      "date": "2026/11/27 12:21"
     }
   ]
 }
