@@ -1,6 +1,214 @@
 {
-  "updatedAt": "2026/12/03 12:23",
+  "updatedAt": "2026/12/04 00:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "トールキン作品の登場人物にちなんで名付けられた「ドラゴン」恐竜が、ティラノサウルス科の系統樹を揺るがす",
+      "enTitle": "Dragon' dinosaur named after a Tolkien character shakes up the tyrannosaur family tree",
+      "url": "https://www.livescience.com/animals/dinosaurs/dragon-dinosaur-named-after-a-tolkien-character-shakes-up-the-tyrannosaur-family-tree",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "英国の治安機関は、暗号化に対する現実的な脅威が存在することを確認した。",
+      "enTitle": "UK security agency confirms there is a real threat to encryption",
+      "url": "https://www.newscientist.com/article/2602346-uk-security-agency-confirms-there-is-a-real-threat-to-encryption/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "暗号化技術は危機に瀕しているのか？そして、それを早急に解決する必要があるのか​​？",
+      "enTitle": "Is encryption in danger, and do we need to move fast to fix it?",
+      "url": "https://www.newscientist.com/article/2602183-is-encryption-in-danger-and-do-we-need-to-move-fast-to-fix-it/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "ポスト量子暗号とは何か、そしてなぜそれが重要なのか？",
+      "enTitle": "What is post-quantum cryptography and why does it matter?",
+      "url": "https://www.newscientist.com/article/2602229-what-is-post-quantum-cryptography-and-why-does-it-matter/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "監視カメラ設置で世論の反発が高まったことを受け、Flock Safety社は大規模な人員削減を実施。",
+      "enTitle": "Flock Safety Hits Staff With Massive Layoffs After Public Turns Against Its Spy Cameras",
+      "url": "https://futurism.com/future-society/flock-safety-massive-layoffs-public-backlash-spy-cameras",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "イーロン・マスク氏、一般人は限られた会話パターンしか持たないNPCに過ぎないと発言",
+      "enTitle": "Elon Musk Says Common People Are Just NPCs With Limited Dialogue Trees",
+      "url": "https://futurism.com/future-society/elon-musk-npcs-dialogue-tree-interview",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "人類は、恐竜を絶滅させた小惑星の衝突以来、地球上の生命の急速な衰退を引き起こしている。",
+      "enTitle": "Humans are driving the fastest decline in life on Earth since the dinosaur-killing asteroid",
+      "url": "https://phys.org/news/2026-12-humans-fastest-decline-life-earth.html",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "新たな研究により、モルディブで初のマンタの繁殖地が確認された。",
+      "enTitle": "New study confirms first manta ray nursery in the Maldives",
+      "url": "https://phys.org/news/2026-12-manta-ray-nursery-maldives.html",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "1987年に亜種として提案されたイヌ顔コウモリが、ついに種として認められた。",
+      "enTitle": "Dog-faced bat proposed as a subspecies in 1987 finally gets species status",
+      "url": "https://phys.org/news/2026-12-dog-subspecies-species-status.html",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Mysterious Universe",
+      "title": "光の中にいる誰か",
+      "enTitle": "Someone Inside the Light",
+      "url": "https://mysteriousuniverse.org/2026/12/Someone-Inside-the-Light/",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Mysterious Universe",
+      "title": "彼らは墓石を撤去した",
+      "enTitle": "They Took Away the Headstones",
+      "url": "https://mysteriousuniverse.org/2026/12/They-Took-Away-the-Headstones/",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Mysterious Universe",
+      "title": "招かれざる客との新聞配達",
+      "enTitle": "A Newspaper Run with Uninvited Company",
+      "url": "https://mysteriousuniverse.org/2026/11/A-Newspaper-Run-with-Uninvited-Company/",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Anomalien.com",
+      "title": "ヘルファイアミサイル搭載UFOの映像が議会で公開される",
+      "enTitle": "Hellfire Missile UFO Video Shown to Congres",
+      "url": "https://anomalien.com/hellfire-missile-ufo-video-shown-to-congres/?utm_source=rss&utm_medium=rss&utm_campaign=hellfire-missile-ufo-video-shown-to-congres",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Anomalien.com",
+      "title": "USOハイウェイズ：UFOは海を利用しているのか？",
+      "enTitle": "USO Highways: Are UFOs Using the Ocean?",
+      "url": "https://anomalien.com/uso-highways-are-ufos-using-the-ocean/?utm_source=rss&utm_medium=rss&utm_campaign=uso-highways-are-ufos-using-the-ocean",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Anomalien.com",
+      "title": "オーストリアの丘の上の聖堂で象牙製の聖体容器が発見される",
+      "enTitle": "Ivory Pyx Found in Austrian Hilltop Shrine",
+      "url": "https://anomalien.com/ivory-pyx-found-in-austrian-hilltop-shrine/?utm_source=rss&utm_medium=rss&utm_campaign=ivory-pyx-found-in-austrian-hilltop-shrine",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Cryptomundo",
+      "title": "マウンテンデューがビッグフットに100万ドルの懸賞金をかける",
+      "enTitle": "Mountain Dew $1 Million Bigfoot Bounty",
+      "url": "https://cryptomundo.com/bigfoot-report/mountain-dew-bigfoot-bounty/",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Cryptomundo",
+      "title": "ビッグフットの生息地で迷子に：太平洋岸北西部とアラスカで起きた、最も大きな航空機失踪事件10選",
+      "enTitle": "Lost in Bigfoot Country: The 10 Greatest Missing Aircraft Mysteries of the Pacific Northwest and Alaska",
+      "url": "https://cryptomundo.com/bigfoot-report/lost-in-bigfoot-country-the-10-greatest-missing-aircraft-mysteries-of-the-pacific-northwest-and-alaska/",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Cryptomundo",
+      "title": "霧の中の獣たち",
+      "enTitle": "Beasts in the Mist",
+      "url": "https://cryptomundo.com/bigfoot-report/beasts-in-the-mist/",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "ペンシルベニア州ベッドフォードの養豚場",
+      "enTitle": "The Swinery in Bedford, Pennsylvania",
+      "url": "https://www.atlasobscura.com/places/the-swinery",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "トランプ一家に何が起こったのか？オーストラリア警察を困惑させた奇妙な事件の真相",
+      "enTitle": "What Happened To The Tromp Family? Inside The Strange Case That Baffled Australian Police",
+      "url": "https://allthatsinteresting.com/tromp-family",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Messy Nessy Chic",
+      "title": "今日インターネットで見つけた13のこと（第784回）",
+      "enTitle": "13 Things I Found on the Internet Today (Vol. 784)",
+      "url": "https://www.messynessychic.com/2026/12/03/13-things-i-found-on-the-internet-today-vol-784/",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Messy Nessy Chic",
+      "title": "今日インターネットで見つけた13のこと（第783回）",
+      "enTitle": "13 Things I Found on the Internet Today (Vol. 783)",
+      "url": "https://www.messynessychic.com/2026/11/17/13-things-i-found-on-the-internet-today-vol-783/",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Messy Nessy Chic",
+      "title": "今日インターネットで見つけた13のこと（第782回）",
+      "enTitle": "13 Things I Found on the Internet Today (Vol.782)",
+      "url": "https://www.messynessychic.com/2026/11/03/13-things-i-found-on-the-internet-today-vol-782/",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Cult of Weird",
+      "title": "最初のミレニアル世代の聖人が、デジタル時代に私たちを祝福するためにここにいる",
+      "enTitle": "The First Millennial Saint is Here to Bless Us in the Digital Age",
+      "url": "https://www.cultofweird.com/death/carlo-acutis-millennial-saint/",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "ミネアポリスは倉庫をホームレスのための100戸の小さな家に改造したのか？",
+      "enTitle": "Did Minneapolis turn warehouse into 100 tiny houses for homeless people?",
+      "url": "https://www.snopes.com/fact-check/minneapolis-tiny-houses-homeless-people/",
+      "date": "2026/12/4 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "スパイと諜報活動に関する20の噂を調査",
+      "enTitle": "20 rumors about spies and espionage we've investigated",
+      "url": "https://www.snopes.com/collections/spies-espionage-rumors/",
+      "date": "2026/12/4 0:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -992,214 +1200,6 @@
       "enTitle": "Tracking down the facts behind 12 claims about drones",
       "url": "https://www.snopes.com/collections/unmanned-drone-claims/",
       "date": "2026/11/30 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "NASAのDARTミッションによって平らにされた小惑星に、スタジアムサイズのクレーターが新たに画像で明らかになった。",
-      "enTitle": "New images reveal stadium-size crater on asteroid flattened by NASA's DART mission",
-      "url": "https://www.livescience.com/space/asteroids/nasa-flattened-half-of-asteroid-dimorphos-and-left-a-big-surprise-in-space-long-awaited-images-reveal-space-photo-of-the-week",
-      "date": "2026/11/30 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "なぜろうそくの近くに磁石を近づけると炎が動くのか？",
-      "enTitle": "Why does holding a magnet near a candle make the flame move?",
-      "url": "https://www.livescience.com/physics-mathematics/why-does-holding-a-magnet-near-a-candle-make-the-flame-move",
-      "date": "2026/11/30 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "ガソリンスタンドで売られている怪しいドラッグには、規制薬物（スケジュールI）が含まれていることが判明した。",
-      "enTitle": "It Turns Out Those Sketchy Gas Station Drugs Have Schedule I Substances Inside Them",
-      "url": "https://futurism.com/health-medicine/gas-station-drugs-schedule-1-substances",
-      "date": "2026/11/30 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "AIによって仕事がなくなったら家の銅線を全部引き抜こうと考えていたなら、残念なお知らせがあります。",
-      "enTitle": "If You Were Planning to Tear the Copper Wiring Out of Your House After AI Destroys Your Job, We Have Bad News",
-      "url": "https://futurism.com/future-society/copper-wiring-commodities-trade-economy-slump",
-      "date": "2026/11/30 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "怪しげな太陽光発電アレイが全国に広がり、サイバーパンク的な雰囲気が強まる",
-      "enTitle": "Cyberpunk Vibes Intensify as Sketchy Solar Arrays Sweep the Nation",
-      "url": "https://futurism.com/science-energy/cyberpunk-diy-balcony-solar-energy-photovoltaic",
-      "date": "2026/11/30 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "ドイツで発見された2500年前の希少な鉄棒は、ケルト系ヨーロッパで最も広く普及した鉄塊の起源をたどるのに役立つ。",
-      "enTitle": "Rare 2,500-year-old iron bars from Germany help trace Celtic Europe's most widespread ingots",
-      "url": "https://phys.org/news/2026-11-rare-year-iron-bars-germany.html",
-      "date": "2026/11/30 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "極低温原子を用いた実験案は、量子粒子の到着時間に関する数十年来の議論に決着をつける可能性がある。",
-      "enTitle": "Proposed experiment with ultracold atoms could settle a decades-old debate about quantum particle arrival times",
-      "url": "https://phys.org/news/2026-11-ultracold-atoms-decades-debate-quantum.html",
-      "date": "2026/11/30 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "米地質調査所（USGS）によると、カリフォルニア州でマグニチュード5の地震が発生。負傷者の報告は今のところない。",
-      "enTitle": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
-      "url": "https://phys.org/news/2026-11-magnitude-earthquake-california-usgs-injuries.html",
-      "date": "2026/11/30 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "ミッチェル・クイは妻が自分のもとを去ったと主張したが、彼女の日記はもっと恐ろしいことを示唆していた。",
-      "enTitle": "Mitchell Quy Claimed His Wife Left Him — But Her Diary Suggested Something Much More Sinister",
-      "url": "https://allthatsinteresting.com/mitchell-quy",
-      "date": "2026/11/30 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "ICEは移民逮捕のために群れ監視カメラの使用を急増させている",
-      "enTitle": "ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants",
-      "url": "https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops",
-      "date": "2026/11/29 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "北朝鮮が独自のAIチャットボットを導入、金正恩について何も悪く言わない担当者が誰なのか恐ろしい",
-      "enTitle": "North Korea Deploys Its Own AI Chatbot, and We Are Terrified for Whoever Is Responsible for It Not Saying Anything Bad About Kim Jong Un",
-      "url": "https://futurism.com/artificial-intelligence/north-korea-chatbot-fountain-of-wisdom",
-      "date": "2026/11/29 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "トランプ支持者がトランプのミームコインディナーに出席、土砂降りの雨の中、悲しみに暮れる",
-      "enTitle": "Trump Fan Goes to Trump’s Meme Coin Dinner, Ends Up Sorrowful in the Pouring Rain",
-      "url": "https://futurism.com/future-society/donald-trump-crypto-fans-coin-dinner-gala-rain",
-      "date": "2026/11/29 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "実験室での実験により、磁気リコネクション中に電子がどのようにエネルギーを得るかが明らかになった。",
-      "enTitle": "Lab experiment shows how electrons gain energy during magnetic reconnection",
-      "url": "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html",
-      "date": "2026/11/29 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "対称性を利用した近道により、隠された磁気パターンの探索範囲が絞り込まれる",
-      "enTitle": "Symmetry shortcut narrows the search for hidden magnetic patterns",
-      "url": "https://phys.org/news/2026-11-symmetry-shortcut-narrows-hidden-magnetic.html",
-      "date": "2026/11/29 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "土地での学びが伝統的な食の知識と癒しをどのように取り戻しているか",
-      "enTitle": "How learning on the land is bringing back traditional food knowledge and healing",
-      "url": "https://phys.org/news/2026-11-traditional-food-knowledge.html",
-      "date": "2026/11/29 12:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "Mysterious Universe",
-      "title": "魔女の木を家に持ち帰る",
-      "enTitle": "Taking the Witches Tree Home",
-      "url": "https://mysteriousuniverse.org/2026/11/Taking-the-Witches-Tree-Home/",
-      "date": "2026/11/29 12:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "Mysterious Universe",
-      "title": "彼女はキャンピングカーのカーテンを開けようとしなかった",
-      "enTitle": "She Wouldn’t Open the Camper Curtains",
-      "url": "https://mysteriousuniverse.org/2026/11/She-Wouldn-t-Open-the-Camper-Curtains/",
-      "date": "2026/11/29 12:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "Mysterious Universe",
-      "title": "カメラの光に照らされたポンベロ",
-      "enTitle": "Pombero in the Camera Light",
-      "url": "https://mysteriousuniverse.org/2026/11/Pombero-in-the-Camera-Light/",
-      "date": "2026/11/29 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "自称「特典付きコーチ」が投獄される",
-      "enTitle": "Self-described \"Coach with Benefits\" jailed",
-      "url": "https://boingboing.net/2026/11/28/self-described-coach-with-benefits-jailed.html",
-      "date": "2026/11/29 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "この限定延長ブラックフライデーセール期間中に、Babbelの生涯利用権でイタリア語を復活させましょう。",
-      "enTitle": "Give your Italian a comeback with a lifetime of Babbel during this exclusive extended Black Friday sale",
-      "url": "https://boingboing.net/2026/11/28/give-your-italian-a-comeback-with-a-lifetime-of-babbel-during-this-exclusive-extended-black-friday-sale.html",
-      "date": "2026/11/29 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "これは一体何だ？ミツバチのためのホテルか？",
-      "enTitle": "What is this, a hotel for bees?",
-      "url": "https://boingboing.net/2026/11/28/what-is-this-a-hotel-for-bees.html",
-      "date": "2026/11/29 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "トランプ氏は、バイデン政権時代に策定された航空管制設備の近代化のための予算を更新しなかったのか？",
-      "enTitle": "Did Trump not renew Biden-era funding for air traffic control upgrades?",
-      "url": "https://www.snopes.com/fact-check/trump-biden-air-traffic-control/",
-      "date": "2026/11/29 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "UFOと宇宙人に関する14の奇妙な噂",
-      "enTitle": "14 otherworldly rumors about UFOs and aliens",
-      "url": "https://www.snopes.com/collections/otherworldly-aliens-ufo-uap/",
-      "date": "2026/11/29 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "「それはゴミ袋の中の進化だった」：死んだムクドリの入った箱が、彼らの驚異的な成功の秘密を解き明かし始めた経緯",
-      "enTitle": "It was evolution in a garbage bag': How a box of dead starlings began to unravel the secret to their extraordinary success",
-      "url": "https://www.livescience.com/animals/birds/it-was-evolution-in-a-garbage-bag-how-a-box-of-dead-starlings-began-to-unravel-the-secret-to-their-extraordinary-success",
-      "date": "2026/11/29 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "洗剤を混ぜて使うのは危険ですか？",
-      "enTitle": "Is it dangerous to mix cleaning products?",
-      "url": "https://www.livescience.com/chemistry/is-it-dangerous-to-mix-cleaning-products",
-      "date": "2026/11/29 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "CRISPRは遺伝子編集だけでなく、遺伝子制御にも使われるようになっている。",
-      "enTitle": "CRISPR is now being used to control genes, not just edit them",
-      "url": "https://www.newscientist.com/article/2601111-crispr-is-now-being-used-to-control-genes-instead-of-editing-them/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/11/29 0:21"
     }
   ]
 }
