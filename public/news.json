@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026/12/03 00:25",
+  "updatedAt": "2026/12/03 12:23",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "イスラエルで発見された1000年前の「魔法の」鉢には、邪視を避けるための偽アラビア文字が刻まれている。",
+      "enTitle": "1,000-year-old 'magic' bowls discovered in Israel are covered with pseudo-Arabic writing meant to ward off the evil eye",
+      "url": "https://www.livescience.com/archaeology/middle-east/1-000-year-old-magic-bowls-discovered-in-israel-are-covered-with-pseudo-arabic-writing-meant-to-ward-off-the-evil-eye",
+      "date": "2026/12/3 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "ガイア宇宙望遠鏡が、数十億個の星、惑星、ブラックホールを網羅した、天の川銀河史上最大の地図を公開",
+      "enTitle": "Gaia spacecraft reveals largest-ever map of the Milky Way, charting billions of stars, planets and black holes",
+      "url": "https://www.livescience.com/space/astronomy/gaia-spacecrafts-largest-ever-map-of-the-milky-way-reveals-billions-of-stars-planets-and-black-holes-never-seen-before",
+      "date": "2026/12/3 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "フランスで発見された2万3000年前の女性の骨格は、シベリア人、そしてネアンデルタール人との遺伝的つながりを示している。",
+      "enTitle": "23,000-year-old skeleton of woman found in France reveals genetic ties with Siberians — and Neanderthals",
+      "url": "https://www.livescience.com/archaeology/human-evolution/23-000-year-old-skeleton-of-woman-found-in-france-reveals-genetic-ties-with-siberians-and-neanderthals",
+      "date": "2026/12/3 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "ウェゴビーは来年、重度の肝疾患患者向けに国民保健サービス（NHS）で利用可能になる予定です。",
+      "enTitle": "Wegovy will be available on the NHS for severe liver disease next year",
+      "url": "https://www.newscientist.com/article/2602080-wegovy-will-be-available-on-the-nhs-for-severe-liver-disease-next-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/3 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "40歳以上の女性がクレアチン摂取を検討すべき理由",
+      "enTitle": "Why women over the age of 40 should consider taking creatine",
+      "url": "https://www.newscientist.com/article/2602149-why-women-over-the-age-of-40-should-consider-taking-creatine/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/3 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "夏の暑さは運動を難しくするため、肥満を助長する可能性がある。",
+      "enTitle": "Hotter summers may drive obesity by making it harder to exercise",
+      "url": "https://www.newscientist.com/article/2601866-hotter-summers-may-drive-obesity-by-making-it-harder-to-exercise/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/3 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "アマゾン、映画「チャッキー」を彷彿とさせる事件が相次いだことを受け、AI搭載玩具の販売を中止",
+      "enTitle": "Amazon Removing AI-Powered Toys After Series of “Chucky”-Like Incidents",
+      "url": "https://futurism.com/artificial-intelligence/amazon-removing-ai-powered-toys-incidents",
+      "date": "2026/12/3 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "ICEはソーシャルメディアを常時監視するための技術を導入",
+      "enTitle": "ICE Deploying Tech to Monitor Social Media Constantly",
+      "url": "https://futurism.com/future-society/ice-dhs-monitor-social-media-privacy",
+      "date": "2026/12/3 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "OpenAIが深刻な財政難に陥っている",
+      "enTitle": "OpenAI Is Hitting Serious Financial Trouble",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "date": "2026/12/3 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "Q&A：都市には生きた土壌が必要だ",
+      "enTitle": "Q&A: Cities need living soils",
+      "url": "https://phys.org/news/2026-12-qa-cities-soils.html",
+      "date": "2026/12/3 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "銅と酸素は、アルツハイマー病に関連するアミロイドの凝集を防ぐタンパク質を損傷する。",
+      "enTitle": "Copper and oxygen damage a protein that normally keeps amyloid linked to Alzheimer's from clumping",
+      "url": "https://phys.org/news/2026-12-copper-oxygen-protein-amyloid-linked.html",
+      "date": "2026/12/3 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "言い方が重要：海藻飼育牛肉を宣伝するメッセージを評価した新たな研究",
+      "enTitle": "How you say it matters: New study evaluates messages promoting seaweed-fed beef",
+      "url": "https://phys.org/news/2026-12-messages-seaweed-fed-beef.html",
+      "date": "2026/12/3 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "ノースカロライナ州ローリーにあるイェーツ・ミル",
+      "enTitle": "Yates Mill in Raleigh, North Carolina",
+      "url": "https://www.atlasobscura.com/places/yates-mill",
+      "date": "2026/12/3 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "イタリア、ベッラーノのオーリード ディ ベッラーノ",
+      "enTitle": "Orrido di Bellano in Bellano, Italy",
+      "url": "https://www.atlasobscura.com/places/orrido-di-bellano",
+      "date": "2026/12/3 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "スペイン、マドリードで開催される「愛し合う二つの文化」展",
+      "enTitle": "‘Two Cultures in Love’ in Madrid, Spain",
+      "url": "https://www.atlasobscura.com/places/two-cultures-in-love",
+      "date": "2026/12/3 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "考古学者が、兵馬俑が納められた有名な中国の墓から、2200年前の鉄製の鎧を発見",
+      "enTitle": "Archaeologists Uncover 2,200-Year-Old Iron Armor In The Renowned Chinese Tomb Containing Terracotta Warriors",
+      "url": "https://allthatsinteresting.com/china-qin-shi-huang-tomb-ancient-armor",
+      "date": "2026/12/3 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "誘拐され生き埋めにされた20歳の令嬢、バーバラ・マックルの身の毛もよだつ物語",
+      "enTitle": "The Chilling Story Of Barbara Mackle, The 20-Year-Old Heiress Who Was Kidnapped And Buried Alive",
+      "url": "https://allthatsinteresting.com/barbara-mackle",
+      "date": "2026/12/3 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Cult of Weird",
+      "title": "ベスビオ山の犠牲者の脳がガラス状になる",
+      "enTitle": "Mt. Vesuvius Victim’s Brain Turned to Glass",
+      "url": "https://www.cultofweird.com/news/vesuvius-glass-brain/",
+      "date": "2026/12/3 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Cult of Weird",
+      "title": "動画：エド・ゲインによるウィスコンシン州プレインフィールドのツアー",
+      "enTitle": "VIDEO: Ed Gein Tour of Plainfield, WI",
+      "url": "https://www.cultofweird.com/blog/ed-gein-plainfield-tour/",
+      "date": "2026/12/3 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "サイバーマンデー特別価格が延長されました。わずか64.97ドルで、GPT、Claude、Geminiを生涯にわたって一つのプラットフォームで利用できます。",
+      "enTitle": "Cyber Monday pricing is extended — just $64.97 puts GPT, Claude, and Gemini under one roof for life",
+      "url": "https://boingboing.net/2026/12/02/cyber-monday-pricing-is-extended-just-64-97-puts-gpt-claude-and-gemini-under-one-roof-for-life.html",
+      "date": "2026/12/3 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "「こんにちは、アビーです。」電話も女性も同じ、上司が変わっただけ。",
+      "enTitle": "\"Hi, this is Abby.\" Same phone, same lady, new supervisor.",
+      "url": "https://boingboing.net/2026/12/02/hi-this-is-abby.html",
+      "date": "2026/12/3 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "大統領の弾劾を求めた罪で、3ヶ月の独房監禁。",
+      "enTitle": "Three months in solitary for asking that the president be impeached",
+      "url": "https://boingboing.net/2026/12/02/watson-solitary-impeachment.html",
+      "date": "2026/12/3 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "独立系ジャーナリストのニック・シャーリーが、米国国際開発庁（USAID）のメディア資金に関する誤った数字を拡散",
+      "enTitle": "Independent journalist Nick Shirley spreads debunked USAID media funding figures",
+      "url": "https://www.snopes.com/fact-check/nick-shirley-media-funding-usaid/",
+      "date": "2026/12/3 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "トランプ氏は大統領図書館のために赤十字の土地を購入しているのか？分かっていること",
+      "enTitle": "Is Trump buying Red Cross property for his presidential library? What we know",
+      "url": "https://www.snopes.com/news/2026/12/02/trump-red-cross-presidential-library/",
+      "date": "2026/12/3 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "ICEはAIを使ってソーシャルメディアを監視しているのか？",
+      "enTitle": "Is ICE monitoring social media using AI?",
+      "url": "https://www.snopes.com/fact-check/ice-plan-monitor-social-media-ai/",
+      "date": "2026/12/3 12:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1000,206 +1200,6 @@
       "enTitle": "CRISPR is now being used to control genes, not just edit them",
       "url": "https://www.newscientist.com/article/2601111-crispr-is-now-being-used-to-control-genes-instead-of-editing-them/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
       "date": "2026/11/29 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "Waymoは車両の制御に苦戦している",
-      "enTitle": "Waymo Is Having Difficulty Controlling Its Vehicles",
-      "url": "https://futurism.com/advanced-transport/waymo-controlling-robotaxis-recall-highway-safety",
-      "date": "2026/11/29 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "科学者たちが海王星の向こうに地球型惑星が存在する証拠を発見",
-      "enTitle": "Scientists Find Evidence of Earth-Like Planet Hiding Beyond Neptune",
-      "url": "https://futurism.com/space/evidence-earth-like-planet-hiding-beyond-neptune",
-      "date": "2026/11/29 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "人間の数学者は、リーマン予想のAIによる証明を理解できない",
-      "enTitle": "Human Mathematicians Can’t Understand the AI Proof of the Riemann Hypothesis",
-      "url": "https://futurism.com/artificial-intelligence/human-mathematicians-cant-understand-ai-riemann",
-      "date": "2026/11/29 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "新しいエージェントフレームワークにより、生物学的データベースの検索と統合が容易になる",
-      "enTitle": "New agent framework facilitates biological database retrieval and integration",
-      "url": "https://phys.org/news/2026-11-agent-framework-biological-database.html",
-      "date": "2026/11/29 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "墓から発見された種子や保存された毛髪は、2800年前の大麻使用の最古の痕跡を示していると研究が示唆している。",
-      "enTitle": "Seeds, preserved hair in tomb point to oldest signs of cannabis high 2,800 years ago, study suggests",
-      "url": "https://phys.org/news/2026-11-seeds-hair-tomb-oldest-cannabis.html",
-      "date": "2026/11/29 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "岩を握るとバラバラになる理由",
-      "enTitle": "Why squeezing a rock can pull it apart",
-      "url": "https://phys.org/news/2026-11-why-squeezing-a-rock-can.html",
-      "date": "2026/11/29 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "アメリカの毎年恒例の買い物熱狂の中で起きた、最も恐ろしいブラックフライデーの死亡事故",
-      "enTitle": "The Most Appalling Black Friday Deaths That Have Occurred Amid America’s Annual Shopping Frenzy",
-      "url": "https://allthatsinteresting.com/black-friday-deaths",
-      "date": "2026/11/29 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "ブラックフライデーについてあなたが知らなかった30のこと：一年で最も混雑するホリデーショッピングデー",
-      "enTitle": "30 Things You Didn’t Know About Black Friday, The Busiest Holiday Shopping Day Of The Year",
-      "url": "https://allthatsinteresting.com/black-friday-facts",
-      "date": "2026/11/29 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "なぜ人類は最後の生き残りなのか？ネアンデルタール人との交配が明らかにする、私たちとネアンデルタール人との違いとは？",
-      "enTitle": "Why are we the last humans standing? What interbreeding with Neanderthals reveals about the differences between us.",
-      "url": "https://www.livescience.com/archaeology/neanderthals/why-are-we-the-last-humans-standing-what-interbreeding-with-neanderthals-reveals-about-the-differences-between-us",
-      "date": "2026/11/28 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "Metaのコンテンツモデレーションは、人間によるレビューからAIへの移行後、深刻な不具合が生じていると言われている。",
-      "enTitle": "Meta’s Content Moderation Said to Be Severely Broken After Moving to Human Reviewers to AI",
-      "url": "https://futurism.com/artificial-intelligence/meta-content-moderation-broken-ai",
-      "date": "2026/11/28 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "TidalがAI音楽を禁止、2900万曲の低品質楽曲の削除に着手",
-      "enTitle": "Tidal Bans AI Music, Moves to Delete 29 Million Slop Songs",
-      "url": "https://futurism.com/future-society/tidal-bans-ai-music",
-      "date": "2026/11/28 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "財務省高官は、歴史的なハッキング事件に対処する代わりに、粗悪なビデオゲームのクローンをバイブコーディングするのに忙しすぎる",
-      "enTitle": "Top Treasury Official Is Too Busy Vibe Coding a Crappy Video Game Clone Instead of Addressing a Historic Hack",
-      "url": "https://futurism.com/artificial-intelligence/top-treasury-official-vibe-coding-hack",
-      "date": "2026/11/28 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "イベントホライズンテレスコープは、ブラックホールジェットの力学と形状を極めて詳細に観測する。",
-      "enTitle": "Event Horizon Telescope views the dynamics and geometry of a black hole jet in extreme detail",
-      "url": "https://phys.org/news/2026-11-event-horizon-telescope-views-dynamics.html",
-      "date": "2026/11/28 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "宇宙データセンターは、太陽光発電パネル、原子力発電所、あるいはその両方で稼働させるべきだろうか？",
-      "enTitle": "Should space data centers run on solar panels, nuclear reactors or both?",
-      "url": "https://phys.org/news/2026-11-space-centers-solar-panels-nuclear.html",
-      "date": "2026/11/28 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "新技術の活用により、自然史博物館は改修された庭園で92種の生物を発見した。",
-      "enTitle": "New technologies help Natural History Museum uncover 92 species in its transformed gardens",
-      "url": "https://phys.org/news/2026-11-technologies-natural-history-museum-uncover.html",
-      "date": "2026/11/28 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "この2頭のカーペットパイソンは、人間が飼えるペットの中でも最高にクールな生き物の1つだ。",
-      "enTitle": "This two-headed carpet python is one of the coolest pets a person could own",
-      "url": "https://boingboing.net/2026/11/27/popkin-two-headed-carpet-python.html",
-      "date": "2026/11/28 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "ピッツバーグとニューヨーク市を結ぶアムトラックの新列車が旅行者に大好評",
-      "enTitle": "New Amtrak train between Pittsburgh and New York City a hit with travelers",
-      "url": "https://boingboing.net/2026/11/27/new-amtrak-train-between-pittsburgh-and-new-york-city-a-hit-with-travelers.html",
-      "date": "2026/11/28 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "英国政府は、富裕層が裁判所を利用して批判者を黙らせるのを阻止するため、反SLAPP法を制定すると表明した。",
-      "enTitle": "UK government pledges anti-SLAPP law to stop rich using courts to silence critics",
-      "url": "https://boingboing.net/2026/11/27/uk-government-pledges-anti-slapp-law-to-stop-rich-using-courts-to-silence-critics.html",
-      "date": "2026/11/28 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "トランプ氏は報道官の職を、間違った人物であるダナ・ホワイト氏に提示したのか？",
-      "enTitle": "Did Trump offer press secretary job to wrong Dana White?",
-      "url": "https://www.snopes.com/news/2026/11/09/trump-press-secretary-dana-white/",
-      "date": "2026/11/28 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "ケイティ・ミラーは、チャイルドシートの義務化は「出生率を低下させる」と言ったのですか？",
-      "enTitle": "Did Katie Miller say car seat mandates would 'kill the birth rate'?",
-      "url": "https://www.snopes.com/fact-check/kate-miller-car-seats/",
-      "date": "2026/11/28 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "ジェームズ・ウェッブ宇宙望遠鏡がビッグバンからわずか4億5000万年後に謎の赤い天体を発見――それは生まれたばかりのブラックホールかもしれない",
-      "enTitle": "James Webb telescope discovers mysterious red object just 450 million years after the Big Bang — and it could be a baby black hole",
-      "url": "https://www.livescience.com/space/astronomy/james-webb-telescope-discovers-earliest-little-red-dot-candidate-yet-just-450-million-years-after-the-big-bang",
-      "date": "2026/11/28 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "DARPAは、マイクロソフトの物議を醸している量子コンピューティング技術を評価している。もしMajorana 2プラットフォームの正当性が証明された場合、何が起こるだろうか？",
-      "enTitle": "DARPA is assessing Microsoft's controversial quantum computing technology. What will happen if the Majorana 2 platform is vindicated?",
-      "url": "https://www.livescience.com/technology/quantum/darpa-is-assessing-microsofts-controversial-quantum-computing-technology-what-will-happen-if-the-majorana-2-platform-is-vindicated",
-      "date": "2026/11/28 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "迷走神経刺激は膵臓がんの増殖と転移を遅らせる",
-      "enTitle": "Vagus nerve stimulation slows growth and spread of pancreatic cancer",
-      "url": "https://www.newscientist.com/article/2601187-vagus-nerve-stimulation-slows-growth-and-spread-of-pancreatic-cancer/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/11/28 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "ニュー・サイエンティスト・ブッククラブ：尿が人類の歴史の流れをどのように変えたか",
-      "enTitle": "New Scientist Book Club: How urine changed the course of human history",
-      "url": "https://www.newscientist.com/article/2601034-new-scientist-book-club-how-urine-changed-the-course-of-human-history/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/11/28 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "キット・チャップマン著『錬金術の時代』からの抜粋をお読みください。",
-      "enTitle": "Read an extract from The Age of Alchemy by Kit Chapman",
-      "url": "https://www.newscientist.com/article/2601043-read-an-extract-from-the-age-of-alchemy-by-kit-chapman/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/11/28 0:21"
     }
   ]
 }
