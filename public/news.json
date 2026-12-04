@@ -1,6 +1,110 @@
 {
-  "updatedAt": "2026/12/04 12:22",
+  "updatedAt": "2026/12/05 00:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "リード・ティマーが語る、30年にわたる嵐の追跡、竜巻科学の最後のフロンティア、そして彼が最も激しい竜巻を「空飛ぶ円盤」の中で乗り切りたい理由",
+      "enTitle": "Reed Timmer on 30 years chasing storms, the last frontier of tornado science — and why he wants to ride out the most violent twisters inside a 'flying saucer'",
+      "url": "https://www.livescience.com/planet-earth/weather/reed-timmer-on-30-years-chasing-storms-the-last-frontier-of-tornado-science-and-why-he-wants-to-ride-out-the-most-violent-twisters-inside-a-flying-saucer",
+      "date": "2026/12/5 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "あなたの腸内細菌叢は、群衆の中であなたを際立たせるほどユニークかもしれません。",
+      "enTitle": "Your gut microbiome may be unique enough to single you out in a crowd",
+      "url": "https://www.newscientist.com/article/2602609-your-gut-microbiome-may-be-unique-enough-to-single-you-out-in-a-crowd/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/5 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "ニュー・サイエンティスト誌は、レディオヘッドの楽曲を加えた現代版ハムレットを推奨している。",
+      "enTitle": "New Scientist recommends a modern take on Hamlet, with added Radiohead",
+      "url": "https://www.newscientist.com/article/2602642-new-scientist-recommends-a-modern-take-on-hamlet-with-added-radiohead/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/5 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "OpenAIはコンピュータサイエンスにおける大きな問題を解決したが、それに気付かなかった",
+      "enTitle": "OpenAI solved a huge problem in computer science and didn’t even notice",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/5 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "トランプ氏のハニードーム事件は「ウォーターゲート事件のようになるだろう」とFOXニュース特派員が嘆く",
+      "enTitle": "Trump’s Honeypot Dome Scandal “Will Be Like Watergate,” Fox News Correspondent Laments",
+      "url": "https://futurism.com/artificial-intelligence/trump-nvidia-scandal-watergate-fox-news",
+      "date": "2026/12/5 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "Meta社は、元従業員が同社の暗い秘密を暴露するのを法的に阻止した。",
+      "enTitle": "Meta Has Legally Gagged a Former Employee From Spilling Its Dark Secrets",
+      "url": "https://futurism.com/artificial-intelligence/meta-legally-gagged-wynn-williams-dark-secrets",
+      "date": "2026/12/5 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "イーロン・マスクが壮絶な癇癪を起こす",
+      "enTitle": "Elon Musk Throws Epic Tantrum",
+      "url": "https://futurism.com/future-society/elon-musk-tantrum-usaid",
+      "date": "2026/12/5 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "Q&A：研究者らがAI時代の査読制度として二段階システムを提案",
+      "enTitle": "Q&A: Researchers propose two-tier system for AI-era peer review",
+      "url": "https://phys.org/news/2026-12-qa-tier-ai-era-peer.html",
+      "date": "2026/12/5 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "数学者はどのように証明を検証するのか？人工知能の発展は、何世紀にもわたって続いてきたプロセスを根本から変えつつある。",
+      "enTitle": "How do mathematicians verify a proof? Developments in AI are disrupting a centuries‑old process",
+      "url": "https://phys.org/news/2026-12-mathematicians-proof-ai-disrupting-centuriesold.html",
+      "date": "2026/12/5 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "気候変動対策に取り組むことが住宅価格の手頃さにどのような影響を与えるか",
+      "enTitle": "How working toward climate goals might affect housing affordability",
+      "url": "https://phys.org/news/2026-12-climate-goals-affect-housing.html",
+      "date": "2026/12/5 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "ジュディ・ガーランドとミッキー・ディーンズの短命な結婚生活、そして薬物過剰摂取で亡くなった彼女を発見した夫",
+      "enTitle": "The Short-Lived Marriage Of Judy Garland And Mickey Deans, The Husband Who Found Her Dead From An Overdose",
+      "url": "https://allthatsinteresting.com/mickey-deans",
+      "date": "2026/12/5 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "トランプ大統領は、大統領執務室にあるアンティークのジョージ・ワシントン像を金色に塗り替えたのか？調べてみた。",
+      "enTitle": "Did Trump paint antique George Washington statue in Oval Office gold? We took a look",
+      "url": "https://www.snopes.com/news/2026/12/04/trump-george-washington-statue-gold/",
+      "date": "2026/12/5 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "デンマークは公共の場でのブルカとニカブを禁止したが、2018年に法律が可決された。",
+      "enTitle": "Denmark banned burqas and niqabs in public, but law was passed in 2018",
+      "url": "https://www.snopes.com/fact-check/denmark-burqa-niqab-ban/",
+      "date": "2026/12/5 0:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1095,110 +1199,6 @@
       "title": "彼らがアメリカで科学を破壊／阻害する最大の理由",
       "enTitle": "Their Best Reason for Damaging/Destroying Science in the USA",
       "url": "https://improbable.com/2026/11/30/their-best-reason-for-damaging-destroying-science-in-the-usa/",
-      "date": "2026/12/1 12:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "Mysterious Universe",
-      "title": "ラ・アウロラは以前とは全く違ってしまった",
-      "enTitle": "La Aurora Was Never Quite the Same",
-      "url": "https://mysteriousuniverse.org/2026/11/La-Aurora-Was-Never-Quite-the-Same/",
-      "date": "2026/12/1 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "クロアチア、カトリチコ・セリシュチェのイェレングラード城",
-      "enTitle": "Jelengrad Castle in Katoličko Selišće, Croatia",
-      "url": "https://www.atlasobscura.com/places/jelengrad-castle",
-      "date": "2026/12/1 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "オンタリオ州セントキャサリンズにあるセントキャサリンズ鉄道橋の橋台",
-      "enTitle": "Railway Bridge Abutments of St. Catharines in St. Catharines, Ontario",
-      "url": "https://www.atlasobscura.com/places/forgotten-railway-bridge-abutments-of-st-catharines",
-      "date": "2026/12/1 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "アルバータ州の恐竜州立公園",
-      "enTitle": "Dinosaur Provincial Park in Alberta",
-      "url": "https://www.atlasobscura.com/places/dinosaur-provincial-park",
-      "date": "2026/12/1 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "中世の鎖帷子が、500年前のデンマーク軍艦の難破船から回収された。",
-      "enTitle": "Medieval Chain Mail Armor Was Just Recovered From The 500-Year-Old Wreck Of A Danish Warship",
-      "url": "https://allthatsinteresting.com/baltic-sea-danish-chain-mail",
-      "date": "2026/12/1 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "呪われていると噂される映画作品11選と、それらを取り巻く不気味な出来事",
-      "enTitle": "11 Allegedly Cursed Movie Productions And The Eerie Incidents That Surrounded Them",
-      "url": "https://allthatsinteresting.com/cursed-movies",
-      "date": "2026/12/1 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "中世の屁芸人からミニマス卿まで、歴史上の宮廷道化師にまつわる9つの奇妙な物語",
-      "enTitle": "9 Outlandish Stories Of Court Jesters Throughout History, From The Medieval Flatulist To Lord Minimus",
-      "url": "https://allthatsinteresting.com/jesters",
-      "date": "2026/12/1 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "サイバーマンデーセール：Windows版Microsoft Officeが90%オフ",
-      "enTitle": "Cyber Monday Savings: Get 90% off Microsoft Office for Windows",
-      "url": "https://boingboing.net/2026/11/30/cyber-monday-savings-get-90-off-microsoft-office-for-windows.html",
-      "date": "2026/12/1 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "Atari Homebrew Awards、バイブレーションコード付きの応募作品が殺到したため中止に",
-      "enTitle": "Atari Homebrew Awards canceled under deluge of vibe-coded entries",
-      "url": "https://boingboing.net/2026/11/30/atari-homebrew-awards-canceled-under-deluge-of-vibe-coded-entries.html",
-      "date": "2026/12/1 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "イタリア、ダビデ像のペニスを揶揄するシーンを配信したNetflixに42万ユーロの罰金",
-      "enTitle": "Italy fines Netflix €420,000 for scene mocking David statue's penis",
-      "url": "https://boingboing.net/2026/11/30/italy-fines-netflix-e420000-for-scene-mocking-david-statues-penis.html",
-      "date": "2026/12/1 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "Nvidiaとジェンセン・フアンに関する4つの主張を検証しました",
-      "enTitle": "4 claims about Nvidia and Jensen Huang we've examined",
-      "url": "https://www.snopes.com/collections/nvidia-jensen-huang-claims/",
-      "date": "2026/12/1 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "トランプ氏がナタリー・ハープ氏を抱きしめ、キスをしようとしている画像は本物ですか？",
-      "enTitle": "Are images of Trump embracing and preparing to kiss Natalie Harp real?",
-      "url": "https://www.snopes.com/fact-check/trump-harp-thanksgiving-kiss-images/",
-      "date": "2026/12/1 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "ヘグセス氏は、アイオワ州におけるアジ化鉛の除去に関して、黒人科学者が提案した「爆破を使わない解決策」を拒否したのか？",
-      "enTitle": "Did Hegseth reject Black scientist's 'no-blast solution' to remove lead azide in Iowa?",
-      "url": "https://www.snopes.com/news/2026/11/30/iowa-lead-azide-hegseth-no-blast-solution/",
       "date": "2026/12/1 12:21"
     }
   ]
