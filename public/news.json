@@ -1,6 +1,150 @@
 {
-  "updatedAt": "2026/12/05 00:22",
+  "updatedAt": "2026/12/05 12:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "麻疹の追加接種は必要ですか？専門家によると、一部の成人は接種を受けるべきだそうです。",
+      "enTitle": "Do you need a measles booster? Experts say some adults should get one.",
+      "url": "https://www.livescience.com/health/viruses-infections-disease/do-you-need-a-measles-booster-experts-say-some-adults-should-get-one",
+      "date": "2026/12/5 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "CERNの物理学者たちが、50年前に予測された奇妙な「量子トンネル効果」の最初の証拠を垣間見る",
+      "enTitle": "CERN physicists glimpse first evidence of bizarre 'quantum tunneling' events predicted 50 years ago",
+      "url": "https://www.livescience.com/physics-mathematics/particle-physics/cern-physicists-glimpse-first-evidence-of-instantons-bizarre-quantum-tunneling-events-predicted-50-years-ago",
+      "date": "2026/12/5 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "自然再生には都市部の生物多様性管理が必要である",
+      "enTitle": "Nature recovery needs urban biodiversity management",
+      "url": "https://www.newscientist.com/article/2602733-nature-recovery-needs-urban-biodiversity-management/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/5 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "OpenAIの収益は、まさに成長が切実に必要な時期に横ばい状態になっている。",
+      "enTitle": "OpenAI’s Revenue Is Flattening Out Right When It Desperately Needs Growth",
+      "url": "https://futurism.com/artificial-intelligence/openai-revenue-desperate-growth",
+      "date": "2026/12/5 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "世界を恐怖に陥れているあの恐ろしいAIハッカーをご存知ですか？研究者たちがそのAIに自らをハッキングするように指示したところ、とんでもなく面白いことが起こりました。",
+      "enTitle": "You Know the Fearsome AI Hacker That’s Terrorizing the World Right Now? Researchers Told It to Hack Itself and the Funniest Possible Thing Happened",
+      "url": "https://futurism.com/artificial-intelligence/artex-hacking-ai-attacks-itself",
+      "date": "2026/12/5 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "ジェンセン・フアンは、スパイ疑惑が発覚した当時、Qレベルの核セキュリティクリアランスを保持していたと報じられている。",
+      "enTitle": "Jensen Huang Reportedly Had a Q-Level Nuclear Security Clearance While Alleged Spy Affair Was Unfolding",
+      "url": "https://futurism.com/artificial-intelligence/jensen-huang-nuclear-security-clearance-spy",
+      "date": "2026/12/5 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "地震救助の現場試験にサイボーグ昆虫が選定される",
+      "enTitle": "Cyborg insects selected for earthquake rescue field trials",
+      "url": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
+      "date": "2026/12/5 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "オレゴン州とワシントン州で、5人の酪農労働者が鳥インフルエンザに感染。",
+      "enTitle": "Bird flu infects five dairy workers in Oregon and Washington",
+      "url": "https://phys.org/news/2026-12-bird-flu-infects-dairy-workers.html",
+      "date": "2026/12/5 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "ハリウッドが繰り返し取り上げる4つのサメ神話",
+      "enTitle": "4 shark myths Hollywood keeps swimming back to",
+      "url": "https://phys.org/news/2026-12-shark-myths-hollywood.html",
+      "date": "2026/12/5 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "イングランド、トールシュント・ナイツにある聖ソフロニーの地下聖堂",
+      "enTitle": "Crypt of St. Sophrony in Tolleshunt Knights, England",
+      "url": "https://www.atlasobscura.com/places/crypt-of-st-sophrony",
+      "date": "2026/12/5 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "ベトナム、クイニョンのソンロンパゴダ",
+      "enTitle": "Son Long Pagoda in Quy Nhơn, Vietnam",
+      "url": "https://www.atlasobscura.com/places/son-long-pagoda",
+      "date": "2026/12/5 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "マサチューセッツ州スターブリッジのタンティウスケス",
+      "enTitle": "Tantiusques in Sturbridge, Massachusetts",
+      "url": "https://www.atlasobscura.com/places/tantiusques",
+      "date": "2026/12/5 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "研究者らがイタリアで発見した2100年前の石板に刻まれた恐ろしい呪いの言葉を発見",
+      "enTitle": "Researchers Just Identified A 2,100-Year-Old Stone Tablet From Italy That Features A Chilling Curse",
+      "url": "https://allthatsinteresting.com/italy-ancient-messapian-curse-tablet",
+      "date": "2026/12/5 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "さあ、2004年のようにソフトウェアを買おう。Office 2024とWindows 11 Proが45ドルだ。",
+      "enTitle": "Go on, buy software like it's 2004. Office 2024 + Windows 11 Pro are $45.",
+      "url": "https://boingboing.net/2026/12/04/go-on-buy-software-like-its-2004-office-2024-windows-11-pro-are-45.html",
+      "date": "2026/12/5 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "NASAの請負業者が盗難された探査車のホイールを格安で提供",
+      "enTitle": "NASA contractor offers great deal on stolen rover wheel",
+      "url": "https://boingboing.net/2026/12/04/stolen-nasa-viper-rover-wheel-facebook-marketplace.html",
+      "date": "2026/12/5 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "ボードゲームはビデオゲームと同じように新しいプレイヤーに教えるべきだ",
+      "enTitle": "Board games should teach new players the way video games do",
+      "url": "https://boingboing.net/2026/12/04/learn-boardgames.html",
+      "date": "2026/12/5 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "NBCは『フロスティ・ザ・スノーマン』の放送からクリストファー・コロンブスの名前を削除したのか？",
+      "enTitle": "Did NBC remove Christopher Columbus' name from 'Frosty the Snowman' broadcast?",
+      "url": "https://www.snopes.com/fact-check/nbc-remove-columbus-frosty-snowman/",
+      "date": "2026/12/5 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "トランプ氏は、ウォーレン・バフェット氏の人生を「無駄にした」と呼ぶ投稿を共有したのか？",
+      "enTitle": "Did Trump share post calling Warren Buffett's life 'wasted'?",
+      "url": "https://www.snopes.com/fact-check/trump-warren-buffett-overrated-post/",
+      "date": "2026/12/5 12:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1056,150 +1200,6 @@
       "enTitle": "What makes a parasite? Tiny worms offer new evolutionary clues",
       "url": "https://phys.org/news/2026-12-parasite-tiny-worms-evolutionary-clues.html",
       "date": "2026/12/2 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "機械学習により、チップ上での血管形成の3つの段階が明らかになった。",
-      "enTitle": "Machine learning reveals three stages of blood vessel formation on a chip",
-      "url": "https://phys.org/news/2026-12-machine-reveals-stages-blood-vessel.html",
-      "date": "2026/12/2 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "マダガスカルに生息していた絶滅した小型カバには、進化上の驚くべき発見が隠されているかもしれない。",
-      "enTitle": "Madagascar's extinct dwarf hippos may hold an evolutionary surprise",
-      "url": "https://phys.org/news/2026-12-madagascar-extinct-dwarf-hippos-evolutionary.html",
-      "date": "2026/12/2 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Improbable Research",
-      "title": "チューリッヒでの2026年授賞式後、アメリカで行われたイグノーベル賞祝賀会 [動画]",
-      "enTitle": "Ig Nobel Celebration in the USA, after the 2026 ceremony in Zurich [video]",
-      "url": "https://improbable.com/2026/12/01/ig-nobel-celebration-in-the-usa-after-the-2026-ceremony-in-zurich-video/",
-      "date": "2026/12/2 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "フランス、パンポールのフォンテーヌ・ド・ジュヴァンスのケアンズ",
-      "enTitle": "Cairns of the Fontaine de Jouvence in Paimpont, France",
-      "url": "https://www.atlasobscura.com/places/cairns-of-the-fontaine-de-jouvence",
-      "date": "2026/12/2 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "「スロパガンダ」はオックスフォード大学が選ぶ今年の単語です。",
-      "enTitle": "Slopaganda is Oxford's word of the year",
-      "url": "https://boingboing.net/2026/12/01/slopaganda-is-oxfords-word-of-the-year.html",
-      "date": "2026/12/2 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "スター・ウォーズ：スターファイター予告編",
-      "enTitle": "Star Wars: Starfighter trailer",
-      "url": "https://boingboing.net/2026/12/01/star-wars-starfighter-trailer.html",
-      "date": "2026/12/2 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "偽のアルツハイマー病「治療薬」広告が、偽の有名人推薦を利用して消費者を騙す手口",
-      "enTitle": "How sham Alzheimer's 'cure' ads use fake celebrity endorsements to defraud consumers",
-      "url": "https://www.snopes.com/fact-check/fake-alzheimers-cures-celeb-endorsements/",
-      "date": "2026/12/2 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "ウォルマートのギフトカードプレゼント詐欺に騙されないでください",
-      "enTitle": "Don't buy into latest Walmart gift card giveaway scam",
-      "url": "https://www.snopes.com/fact-check/walmart-gift-card-scam/",
-      "date": "2026/12/2 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "暗号技術に対するAIの脅威は、極めて非現実的であることが明らかになった。",
-      "enTitle": "AI threat to cryptography revealed as massively impractical",
-      "url": "https://www.newscientist.com/article/2601605-ai-threat-to-cryptography-revealed-as-massively-impractical/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/1 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "頭部を冷やすことで炎症が軽減され、うつ病の治療に役立つ可能性がある。",
-      "enTitle": "Cooling the head may reduce inflammation and help treat depression",
-      "url": "https://www.newscientist.com/article/2601512-cooling-the-head-may-reduce-inflammation-and-help-treat-depression/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/1 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "人類進化における最も根深い謎と、それを解明する方法",
-      "enTitle": "The most enduring mysteries of human evolution and how we’ll crack them",
-      "url": "https://www.newscientist.com/article/2599859-the-most-enduring-mysteries-of-human-evolution-and-how-well-crack-them/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/1 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "科学者たちが月の表面下に巨大なトンネルが存在する新たな証拠を発見",
-      "enTitle": "Scientists Find New Evidence of Enormous Tunnels Under Surface of Moon",
-      "url": "https://futurism.com/space/scientists-evidence-enormous-tunnels-moon",
-      "date": "2026/12/1 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "調査の結果、イーロン・マスク氏による米国国際開発庁（USAID）の予算削減後、アフリカの子供たちの墓が埋め尽くされていることが判明した。",
-      "enTitle": "Investigation Finds That Graves Are Filling With African Children After Elon Musk’s USAID Cuts",
-      "url": "https://futurism.com/future-society/investigation-graves-african-children-elon-musk-usaid-spending",
-      "date": "2026/12/1 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "トランプ氏、誰もAIを彼がつけた奇妙な新名称で呼ばないことに激怒",
-      "enTitle": "Trump Furious That Nobody Is Calling AI by His Dingbat New Name for It",
-      "url": "https://futurism.com/artificial-intelligence/trump-furious-nobody-calling-ai-new-name",
-      "date": "2026/12/1 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "ケレスへの核探査ミッションは、惑星間輸送の時代を切り開く可能性がある。",
-      "enTitle": "Nuclear pathfinder mission to Ceres could usher in era of interplanetary transport",
-      "url": "https://phys.org/news/2026-11-nuclear-pathfinder-mission-ceres-usher.html",
-      "date": "2026/12/1 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "植物が必要とする時に微量栄養素を放出するように開発された海藻由来のビーズ",
-      "enTitle": "Seaweed-based beads developed to release micronutrients when plants need them",
-      "url": "https://phys.org/news/2026-11-seaweed-based-beads-micronutrients.html",
-      "date": "2026/12/1 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "国際刑事裁判所は、被害者や一般市民が裁判にアクセスしやすくする必要がある。",
-      "enTitle": "International criminal courts must make trials more accessible to victims and the public",
-      "url": "https://phys.org/news/2026-11-international-criminal-courts-trials-accessible.html",
-      "date": "2026/12/1 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Improbable Research",
-      "title": "彼らがアメリカで科学を破壊／阻害する最大の理由",
-      "enTitle": "Their Best Reason for Damaging/Destroying Science in the USA",
-      "url": "https://improbable.com/2026/11/30/their-best-reason-for-damaging-destroying-science-in-the-usa/",
-      "date": "2026/12/1 12:21"
     }
   ]
 }
