@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026/12/05 12:22",
+  "updatedAt": "2026/12/06 00:21",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "南アフリカの地溝帯は1億年間凍結していたが、つい最近目覚めた。",
+      "enTitle": "A rift system in southern Africa was frozen for 100 million years — it just woke up",
+      "url": "https://www.livescience.com/planet-earth/geology/a-rift-system-in-southern-africa-was-frozen-for-100-million-years-it-just-woke-up",
+      "date": "2026/12/6 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "「彼は過去の悪行をほぼ正そうとしている」：考古学者が略奪者が掘ったトンネルを利用してグアテマラでマヤ王家の墓を発見",
+      "enTitle": "He's almost remedying a past evil': Archaeologist uses tunnels made by looters to find royal Maya tombs in Guatemala",
+      "url": "https://www.livescience.com/archaeology/americas/hes-almost-remedying-a-past-evil-archaeologist-uses-tunnels-made-by-looters-to-find-royal-maya-tombs-in-guatemala",
+      "date": "2026/12/6 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "なぜげっ歯類は嘔吐できないのか？",
+      "enTitle": "Why can't rodents vomit?",
+      "url": "https://www.livescience.com/animals/land-mammals/why-cant-rodents-vomit",
+      "date": "2026/12/6 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "科学者たちは、マリファナ喫煙者の精神状態が著しく鋭敏であるという証拠を発見し困惑している。",
+      "enTitle": "Scientists Puzzled to Find Evidence That Weed Smokers Are Significantly More Mentally Sharp",
+      "url": "https://futurism.com/health-medicine/weed-heals-brain",
+      "date": "2026/12/6 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "地元住民がイランに対し、近隣のデータセンターを爆破するよう懇願",
+      "enTitle": "Local Americans Beg Iran to Blow Up the Data Centers in Their Neighborhoods",
+      "url": "https://futurism.com/artificial-intelligence/local-americans-beg-iran-to-blow-up-the-data-centers-in-their-neighborhoods",
+      "date": "2026/12/6 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "トランプでさえ太陽エネルギーの津波を止めることはできない",
+      "enTitle": "Not Even Trump Can Stop the Tidal Wave of Solar Energy",
+      "url": "https://futurism.com/science-energy/donald-trump-solar-energy-record-infrastructure-installation",
+      "date": "2026/12/6 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "中国南西部の「失われた数千年」は、証拠の欠如によるものであり、存在しないことの証拠によるものではないのかもしれない。",
+      "enTitle": "Southwest China's 'missing millennia' may be due to absence of evidence, not evidence of absence",
+      "url": "https://phys.org/news/2026-12-southwest-china-millennia-due-absence.html",
+      "date": "2026/12/6 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "コンゴ盆地の熱帯雨林をアマゾンの森林火災の運命から救う方法",
+      "enTitle": "How to save the Congo Basin's tropical forests from the wildfire fate of the Amazon",
+      "url": "https://phys.org/news/2026-12-congo-basin-tropical-forests-wildfire.html",
+      "date": "2026/12/6 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "微生物群集を遺伝子操作することで、バイオマスをプラットフォーム化学物質に変換することに成功した。",
+      "enTitle": "Microbial community successfully engineered to convert biomass into platform chemicals",
+      "url": "https://phys.org/news/2026-12-microbial-community-successfully-biomass-platform.html",
+      "date": "2026/12/6 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Improbable Research",
+      "title": "イグノーベル賞がラジオ番組「サイエンス・フライデー」で放送される",
+      "enTitle": "Ig Nobel Prizes broadcast on the Science Friday radio program",
+      "url": "https://improbable.com/2026/11/25/ig-nobel-prizes-broadcast-on-the-science-friday-radio-program/",
+      "date": "2026/12/6 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "第一次世界大戦で亡くなった人数は？答えは2200万人にも上るかもしれない。",
+      "enTitle": "How Many People Died In World War 1? The Answer May Be As High As 22 Million",
+      "url": "https://allthatsinteresting.com/how-many-people-died-in-world-war-1",
+      "date": "2026/12/6 0:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1112,94 +1200,6 @@
       "enTitle": "The Japanese Christmas dinosaur movie whose director was arrested for cocaine smuggling",
       "url": "https://boingboing.net/2026/12/01/rex-a-dinosaurs-story.html",
       "date": "2026/12/2 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "映像には、ICEが母親を逮捕する様子が映っているのか？その真相は？",
-      "enTitle": "Does video show ICE arresting mother with daughter and dog nearby? Here's the truth",
-      "url": "https://www.snopes.com/fact-check/ice-arrest-mother-video/",
-      "date": "2026/12/2 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "FCCはマスク氏率いるスペースXに対し、最大100万個の軌道上データセンターの設置許可を与えたのか？",
-      "enTitle": "Did FCC give Musk's SpaceX permission for up to 1M orbital data centers?",
-      "url": "https://www.snopes.com/fact-check/musk-spacex-orbital-data-centers/",
-      "date": "2026/12/2 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "マムダニ氏は、イリノイ大学マーチングバンドのタイムズスクエアでのパフォーマンスに「激怒」していたのか？",
-      "enTitle": "Was Mamdani 'furious' about Illinois marching band's Time Square performance?",
-      "url": "https://www.snopes.com/fact-check/mamdani-furious-marching-band/",
-      "date": "2026/12/2 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "メキシコ産の毛むくじゃらのヤマアラシは紫外線の下で鮮やかな色に光り、科学者たちはそれを初めてカメラに収めた。",
-      "enTitle": "Mexican hairy dwarf porcupines glow bright colors under UV light, and scientists have captured it on camera for the first time",
-      "url": "https://www.livescience.com/animals/land-mammals/mexican-hairy-dwarf-porcupines-glow-bright-colors-under-uv-light-and-scientists-have-captured-it-on-camera-for-the-first-time",
-      "date": "2026/12/2 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "アイアスはトロイア戦争の伝説的な英雄だったが、考古学者たちは彼の墓を発見したのだろうか？",
-      "enTitle": "Ajax was a legendary Trojan war hero — have archaeologists found his tomb?",
-      "url": "https://www.livescience.com/archaeology/ajax-was-a-legendary-trojan-war-hero-have-archaeologists-found-his-tomb",
-      "date": "2026/12/2 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "奇妙な錯視により、雪に覆われたグランドキャニオンがそびえ立つ尾根へと変貌する",
-      "enTitle": "Weird optical illusion transforms snow-covered Grand Canyon into a towering ridge",
-      "url": "https://www.livescience.com/planet-earth/weird-optical-illusion-transforms-snow-covered-grand-canyon-into-a-towering-ridge-earth-from-space",
-      "date": "2026/12/2 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "炭酸水を地下に注入することで、二酸化炭素を閉じ込めることができる。",
-      "enTitle": "We could keep CO2 locked up by pumping fizzy water underground",
-      "url": "https://www.newscientist.com/article/2601110-we-could-keep-co2-locked-up-by-pumping-fizzy-water-underground/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/2 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "11月は史上初めて気温上昇が2℃の基準値を突破した月となった。",
-      "enTitle": "November was the first-ever month to breach 2°C warming benchmark",
-      "url": "https://www.newscientist.com/article/2601517-november-was-the-first-ever-month-to-breach-2c-warming-benchmark/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/2 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "数千人の怒れるドライバーたちが、マサチューセッツ州に自動運転車の許可を撤回させた。",
-      "enTitle": "Thousands of Angry Drivers Forced Massachusetts to Abandon Permit for Driverless Cars",
-      "url": "https://futurism.com/advanced-transport/angry-drivers-gig-workers-union-permit-driverless-cars",
-      "date": "2026/12/2 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "AIを取り入れたことで評判を落としたデヴィッド・フィンチャー監督、引退を検討",
-      "enTitle": "David Fincher Considers Ending Career After Setting His Reputation on Fire By Embracing AI",
-      "url": "https://futurism.com/artificial-intelligence/david-fincher-end-career-embrace-ai",
-      "date": "2026/12/2 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "寄生生物とは何か？微小な虫が新たな進化の手がかりを提供する",
-      "enTitle": "What makes a parasite? Tiny worms offer new evolutionary clues",
-      "url": "https://phys.org/news/2026-12-parasite-tiny-worms-evolutionary-clues.html",
-      "date": "2026/12/2 0:21"
     }
   ]
 }
