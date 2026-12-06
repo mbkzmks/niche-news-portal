@@ -1,6 +1,118 @@
 {
-  "updatedAt": "2026/12/06 00:21",
+  "updatedAt": "2026/12/06 12:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "天文学者たちは、これまで観測された中で最も暗い超新星を発見した。そこには死んだ星の残骸が隠されていた。",
+      "enTitle": "Astronomers discover what may be the faintest supernova ever — and it's hiding a dead star's ghost",
+      "url": "https://www.livescience.com/space/astronomy/the-faintest-supernova-ever-discovered-may-be-hiding-a-dead-stars-ghost-new-study-suggests",
+      "date": "2026/12/6 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "この特定のAI動画が社会を分断している",
+      "enTitle": "This Specific AI Video Is Tearing Society Apart",
+      "url": "https://futurism.com/artificial-intelligence/ai-video-society-apart",
+      "date": "2026/12/6 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "ニューヨーク市の下水道に潜むモグラ人間は貴金属を探していると報じられている。",
+      "enTitle": "Mole People in New York City Sewers Are Reportedly Searching for Precious Metal",
+      "url": "https://futurism.com/future-society/mole-people-nyc",
+      "date": "2026/12/6 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "弁護士が法廷でスマートフォンのAI回答を読み上げているところを捉えられる",
+      "enTitle": "Lawyer Caught Reading AI Answers Off His Phone Right in the Court Room",
+      "url": "https://futurism.com/artificial-intelligence/lawyer-judge-ai-answers-phone-court",
+      "date": "2026/12/6 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "シミュレーションにより、液体がガラス転移に近づく際の粒子運動を支配する要因が明らかになった。",
+      "enTitle": "Simulations reveal what governs particle motion as a liquid approaches the glass transition",
+      "url": "https://phys.org/news/2026-12-simulations-reveal-particle-motion-liquid.html",
+      "date": "2026/12/6 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "古代の脳領域が、多様な神経幹細胞の進化上の拠点であることを明らかにする",
+      "enTitle": "Ancient brain region reveals an evolutionary home for diverse neural stem cells",
+      "url": "https://phys.org/news/2026-12-ancient-brain-region-reveals-evolutionary.html",
+      "date": "2026/12/6 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "動物はなぜ死体を調べるのか？馬の研究が驚くべき答えを示唆する。",
+      "enTitle": "Why do animals investigate their dead? Horse study suggests a surprising answer",
+      "url": "https://phys.org/news/2026-12-animals-dead-horse.html",
+      "date": "2026/12/6 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "2026年の人気スポットページ トップ10",
+      "enTitle": "The Top 10 New Place Pages of 2026",
+      "url": "https://www.atlasobscura.com/articles/the-top-10-new-place-pages-of-2026",
+      "date": "2026/12/6 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "「暴徒たちは殺戮に執念を燃やしていた」：白人と中国人の炭鉱労働者間の緊張の高まりが、血塗られたロック・スプリングス虐殺事件へと繋がった経緯",
+      "enTitle": "‘The Mob Were Bent On Killing’: How Escalating Tensions Between White And Chinese Coal Miners Led To The Bloody Rock Springs Massacre",
+      "url": "https://allthatsinteresting.com/rock-springs-massacre",
+      "date": "2026/12/6 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "この25ドルのダウンロードでDVDをMP4に変換して、DVD棚の容量を節約しましょう。",
+      "enTitle": "Back up your DVD shelf by turning them into MP4s with this $25 download",
+      "url": "https://boingboing.net/2026/12/05/back-up-your-dvd-shelf-by-turning-them-into-mp4s-with-this-25-download.html",
+      "date": "2026/12/6 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "ジェームズ・アキャスターの新作スペシャルには、ジェームズ・アキャスターのトリビュート・アクトが出演する。",
+      "enTitle": "James Acaster's new special stars a James Acaster tribute act",
+      "url": "https://boingboing.net/2026/12/05/james-acasters-new-special-stars-a-james-acaster-tribute-act.html",
+      "date": "2026/12/6 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "カール・バークスの『ドナルドダック：クリスマス・チアーズ』が発売中",
+      "enTitle": "Carl Barks's Donald Duck: Christmas Cheers is out now",
+      "url": "https://boingboing.net/2026/12/05/carl-barkss-donald-duck-christmas-cheers-is-out-now.html",
+      "date": "2026/12/6 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "米国政府が公開した新たなビッグフット関連ファイルには何が書かれているのか？",
+      "enTitle": "What's in new Bigfoot files released by US government?",
+      "url": "https://www.snopes.com/fact-check/bigfoot-files-government/",
+      "date": "2026/12/6 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "アイオワ州での陸軍によるアジ化鉛爆発に関する5つの主張について調査が行われた。",
+      "enTitle": "5 claims about Army's lead azide detonation in Iowa, investigated",
+      "url": "https://www.snopes.com/collections/lead-azide-detonation-rumors/",
+      "date": "2026/12/6 12:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1087,118 +1199,6 @@
       "title": "毛髪の成長メカニズムを理解することで、薄毛を最終的に克服できる可能性がある。",
       "enTitle": "Understanding how hair grows could help us finally reverse balding",
       "url": "https://www.newscientist.com/article/2599737-understanding-how-hair-grows-could-help-us-finally-reverse-balding/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/2 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "SATテストを運営する企業がAI搭載ハッカーの攻撃を受け、高校生たちは歓喜に沸く",
-      "enTitle": "High Schoolers Rejoice as the Company Responsible for SAT Tests Is Attacked by AI-Powered Hackers",
-      "url": "https://futurism.com/future-society/college-board-ai-hack",
-      "date": "2026/12/2 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "学者たちは、まさに今、AIバブルが崩壊しつつあると述べている。",
-      "enTitle": "Academics Say AI Bubble May Be Bursting at This Exact Moment",
-      "url": "https://futurism.com/future-society/academic-economists-ai-bubble-bursting-finance-journalism",
-      "date": "2026/12/2 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "Nvidiaは、GPUをゲーマーに売るくらいなら宇宙に打ち上げる方がましだと考えている。",
-      "enTitle": "Nvidia Would Rather Blast Its GPUs Into Space Than Sell Them to Gamers",
-      "url": "https://futurism.com/artificial-intelligence/nvidia-blast-gpus-space-spacex-orbital-data-centers",
-      "date": "2026/12/2 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "炭素価格設定：船舶評価における新たな市場シグナル",
-      "enTitle": "Carbon pricing: A new market signal for vessel valuation",
-      "url": "https://phys.org/news/2026-12-carbon-pricing-vessel-valuation.html",
-      "date": "2026/12/2 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "マイクロRNAは歯周幹細胞の運命を決定し、骨再生に影響を与える",
-      "enTitle": "MicroRNAs shape periodontal stem cell fate and influence bone regeneration",
-      "url": "https://phys.org/news/2026-12-micrornas-periodontal-stem-cell-fate.html",
-      "date": "2026/12/2 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "化石燃料の終焉がCOPの合意を必要としない理由",
-      "enTitle": "Why the fossil fuel endgame doesn't require a COP consensus",
-      "url": "https://phys.org/news/2026-12-fossil-fuel-endgame-doesnt-require.html",
-      "date": "2026/12/2 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "オクラホマ州マスコギーにあるロキシー劇場",
-      "enTitle": "The Roxy Theater in Muskogee, Oklahoma",
-      "url": "https://www.atlasobscura.com/places/the-roxy-theater-muskogee",
-      "date": "2026/12/2 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "フランス、トレオランテュックにある聖杯教会（Église du Graal）",
-      "enTitle": "Église du Graal (Church of the Grail) in Tréhorenteuc, France",
-      "url": "https://www.atlasobscura.com/places/eglise-du-graal-church-of-the-grail",
-      "date": "2026/12/2 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "アメリカの定番料理を提供するレトロなダイナー13軒",
-      "enTitle": "13 Retro Diners Serving Up Classic Americana",
-      "url": "https://www.atlasobscura.com/articles/retro-diners-classic-americana",
-      "date": "2026/12/2 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "考古学者たちがアヤソフィアの真下に広がる古代のトンネル網を発見した",
-      "enTitle": "Archaeologists Just Uncovered A Sprawling System Of Ancient Tunnels Right Beneath The Hagia Sophia",
-      "url": "https://allthatsinteresting.com/turkey-hagia-sophia-underground-tunnels",
-      "date": "2026/12/2 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "歴史上最も勇敢な女性戦士と女性ファイター11人",
-      "enTitle": "11 Of The Fiercest Women Warriors And Female Fighters Throughout History",
-      "url": "https://allthatsinteresting.com/women-warriors",
-      "date": "2026/12/2 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "Microsoftアプリの利用料を払うのはもうやめよう：OfficeとWindows 11 Proを永久ライセンスで21.97ドルで入手",
-      "enTitle": "Stop paying rent on Microsoft apps: get Office and Windows 11 Pro for life $21.97",
-      "url": "https://boingboing.net/2026/12/01/stop-paying-rent-on-microsoft-apps-get-office-and-windows-11-pro-for-life-21-97.html",
-      "date": "2026/12/2 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "Nvidiaは、軌道上のデータセンターに投資する人々向けに、特別な宇宙用コンピューターを販売する予定だ。",
-      "enTitle": "Nvidia will sell special space computers to folks betting on orbital data centers",
-      "url": "https://boingboing.net/2026/12/01/nvidia-space-computers.html",
-      "date": "2026/12/2 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "監督が麻薬密輸で逮捕された日本のクリスマス恐竜映画",
-      "enTitle": "The Japanese Christmas dinosaur movie whose director was arrested for cocaine smuggling",
-      "url": "https://boingboing.net/2026/12/01/rex-a-dinosaurs-story.html",
       "date": "2026/12/2 12:21"
     }
   ]
