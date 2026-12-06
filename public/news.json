@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026/12/06 12:22",
+  "updatedAt": "2026/12/07 00:21",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "科学者たちが老化卵子の生存能力を回復させるための分子レベルの「接着剤」を発明",
+      "enTitle": "Scientists invent a molecular 'glue' to help restore viability of aging eggs",
+      "url": "https://www.livescience.com/health/reproductive-health/scientists-invent-a-molecular-glue-to-help-restore-viability-of-aging-eggs",
+      "date": "2026/12/7 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "地球に最も近いブラックホールが、ガイア望遠鏡による天の川銀河の記録的な星図で発見された。",
+      "enTitle": "Closest black hole to Earth uncovered in Gaia telescope's record-breaking map of Milky Way stars",
+      "url": "https://www.livescience.com/space/black-holes/closest-black-hole-to-earth-uncovered-in-record-breaking-map-of-milky-way-stars-space-photo-of-the-week",
+      "date": "2026/12/7 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "天の川銀河にはブラックホールがいくつ存在するのか？",
+      "enTitle": "How many black holes are in the Milky Way?",
+      "url": "https://www.livescience.com/space/black-holes/how-many-black-holes-are-in-the-milky-way",
+      "date": "2026/12/7 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "中国の次世代電動飛行機がワシントンDCを震撼させている",
+      "enTitle": "China’s Next-Gen Electric Airplanes Have Washington DC Trembling",
+      "url": "https://futurism.com/advanced-transport/china-electric-airplanes-aviation-washington",
+      "date": "2026/12/7 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "中国人経営者、AIが全雇用の40％以上を代替すると発言",
+      "enTitle": "Chinese Boss Says AI Will Replace Over 40 Percent of All Jobs",
+      "url": "https://futurism.com/future-society/china-boss-ai-executive-replace-all-jobs",
+      "date": "2026/12/7 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "イーロン・マスク氏、議会に召喚されたら壮大な下品な皮肉を披露すると発言",
+      "enTitle": "Elon Musk Says That When He’s Hauled in Front of Congress, He Will Bring Le Epic Vulgar Roasts",
+      "url": "https://futurism.com/future-society/elon-musk-congress-hearings-plan",
+      "date": "2026/12/7 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "キリンの頭蓋骨からは、彼らの健康状態や社会生活に関する驚くほど多くの手がかりが明らかになる。",
+      "enTitle": "Giraffe skulls reveal a surprising number of clues about their health and social life",
+      "url": "https://phys.org/news/2026-12-giraffe-skulls-reveal-clues-health.html",
+      "date": "2026/12/7 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "テキサスのバイソンが飛び跳ねる珍しい光景は、南部平原のハンターたちが3000年もの間、同じ崖から群れを追い落としていたことを示している。",
+      "enTitle": "Rare Texas bison jump shows Southern Plains hunters drove herds off the same cliff for 3,000 years",
+      "url": "https://phys.org/news/2026-11-rare-texas-bison-southern-plains.html",
+      "date": "2026/12/7 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "小さな胸板が、ムチグモ科の既知の化石の中で最初のものであることを明らかにした。",
+      "enTitle": "Tiny chest plates identify a whip spider family's first known fossils",
+      "url": "https://phys.org/news/2026-12-tiny-chest-plates-spider-family.html",
+      "date": "2026/12/7 0:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1128,78 +1200,6 @@
       "enTitle": "Flessenscheepjes Museum in Enkhuizen, Netherlands",
       "url": "https://www.atlasobscura.com/places/flessenscheepjes-museum",
       "date": "2026/12/3 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "ニクソン大統領は1971年に麻薬撲滅戦争を宣言した。それ以来、どのような成果が得られたのだろうか？",
-      "enTitle": "President Nixon Declared A War On Drugs In 1971. What Has It Done Since Then?",
-      "url": "https://allthatsinteresting.com/war-on-drugs",
-      "date": "2026/12/3 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "リンダ・マクマホン教育長官は「親が一番よく分かっている」という投稿をしたのか？",
-      "enTitle": "Did Education Secretary Linda McMahon post 'Parents, know best'?",
-      "url": "https://www.snopes.com/fact-check/linda-mcmahon-parents-know-best/",
-      "date": "2026/12/3 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "アブドゥル・エル・サイードは、女性スタッフにヒジャブの着用を強制していない、という主張にもかかわらず。",
-      "enTitle": "Abdul El-Sayed doesn't make female staffers wear hijab, despite claims",
-      "url": "https://www.snopes.com/fact-check/abdul-el-sayed-women-office-hijab/",
-      "date": "2026/12/3 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "肋骨に矢じりが刺さったままの3600年前の骨格は、青銅器時代の埋葬としては「非常に注目すべき稀有な事例」だと考古学者たちは述べている。",
-      "enTitle": "3,600-year-old skeleton with arrowhead lodged in ribs is a 'highly remarkable and rare' Bronze Age burial, archaeologists say",
-      "url": "https://www.livescience.com/archaeology/3-600-year-old-skeleton-with-arrowhead-lodged-in-ribs-is-a-highly-remarkable-and-rare-bronze-age-burial-archaeologists-say",
-      "date": "2026/12/2 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "新たな腫瘍凍結療法は、早期乳がんの治療において手術と同等の効果がある可能性がある。",
-      "enTitle": "New tumor-freezing procedure may be as effective as surgery for early breast cancer",
-      "url": "https://www.livescience.com/health/cancer/new-tumor-freezing-procedure-may-be-as-effective-as-surgery-for-early-breast-cancer",
-      "date": "2026/12/2 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "アレクサンドリアでアレクサンドロス大王の墓群が発見されたと考古学者が主張",
-      "enTitle": "Alexander the Great's tomb complex has been found in Alexandria, archaeologist claims",
-      "url": "https://www.livescience.com/archaeology/ancient-egyptians/alexander-the-greats-tomb-complex-has-been-found-in-alexandria-archaeologist-claims",
-      "date": "2026/12/2 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "原子論の大論争は古代ギリシャ時代から続いてきた。",
-      "enTitle": "The Great Atom Debate has been raging since ancient Greece",
-      "url": "https://www.newscientist.com/article/2601885-the-great-atom-debate-has-been-raging-since-ancient-greece/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/2 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "2026年12月のおすすめ新刊科学啓蒙書",
-      "enTitle": "The best new popular science books of December 2026",
-      "url": "https://www.newscientist.com/article/2601770-the-best-new-popular-science-books-of-december-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/2 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "毛髪の成長メカニズムを理解することで、薄毛を最終的に克服できる可能性がある。",
-      "enTitle": "Understanding how hair grows could help us finally reverse balding",
-      "url": "https://www.newscientist.com/article/2599737-understanding-how-hair-grows-could-help-us-finally-reverse-balding/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/2 12:21"
     }
   ]
 }
