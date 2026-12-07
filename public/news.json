@@ -1,6 +1,110 @@
 {
-  "updatedAt": "2026/12/07 12:21",
+  "updatedAt": "2026/12/08 00:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "ホルス神の絵が描かれたミイラのラベル：防腐処理業者から墓地までミイラに付けられていた、2000年前の「足のタグ」",
+      "enTitle": "Mummy label with drawing of Horus: A 2,000-year-old 'toe tag' that accompanied a mummy from the embalmer to the cemetery",
+      "url": "https://www.livescience.com/archaeology/ancient-egyptians/mummy-label-with-drawing-of-horus-a-2-000-year-old-toe-tag-that-accompanied-a-mummy-from-the-embalmer-to-the-cemetery",
+      "date": "2026/12/8 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "ポッサムとオポッサムの違いは何ですか？",
+      "enTitle": "What's the difference between a possum and an opossum?",
+      "url": "https://www.livescience.com/animals/land-mammals/whats-the-difference-between-a-possum-and-an-opossum",
+      "date": "2026/12/8 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "量子物理学と古典物理学は、結局のところそれほど違いはないのかもしれない。",
+      "enTitle": "Quantum and classical physics may not be that different, after all",
+      "url": "https://www.newscientist.com/article/2602523-quantum-and-classical-physics-may-not-be-that-different-after-all/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/8 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "スーパーエルニーニョ現象は地球温暖化の速度を低下させるだろう",
+      "enTitle": "Super El Niño will reduce the rate at which the planet is warming",
+      "url": "https://www.newscientist.com/article/2602586-super-el-nino-will-reduce-the-rate-at-which-the-planet-is-warming/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/8 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "2026年にストーンヘンジと古代ブリトン人について驚くべき発見をした",
+      "enTitle": "We made startling discoveries about Stonehenge and ancient Britons in 2026",
+      "url": "https://www.newscientist.com/article/2597264-we-made-startling-discoveries-about-stonehenge-and-ancient-britons-in-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/8 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "本研究は、東南アジア産マツの高密度遺伝子型解析のための初のリソースを提供する。",
+      "enTitle": "Study provides first high-density genotyping resource for Southeast Asian pines",
+      "url": "https://phys.org/news/2026-12-high-density-genotyping-resource-southeast.html",
+      "date": "2026/12/8 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "音波が太陽風に最初の熱の爆発をもたらす可能性がある",
+      "enTitle": "Sound waves may give solar wind its first burst of heat",
+      "url": "https://phys.org/news/2026-12-solar.html",
+      "date": "2026/12/8 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "若い男性が一部の女性蔑視的なメッセージを拒否する一方で、他のメッセージを受け入れる理由",
+      "enTitle": "Why young men reject some misogynistic messages but accept others",
+      "url": "https://phys.org/news/2026-12-young-men-misogynistic-messages.html",
+      "date": "2026/12/8 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "ポルトガル、ミランダ・ド・ドウロのカパ・デ・ホンラス記念碑",
+      "enTitle": "Monument to the Capa de Honras in Miranda do Douro, Portugal",
+      "url": "https://www.atlasobscura.com/places/monument-to-the-capa-de-honras",
+      "date": "2026/12/8 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "サーカスの見世物小屋からトラファルガー広場まで、カンガルーのボクシング試合を捉えた20枚の衝撃的な写真",
+      "enTitle": "20 Wild Photos Of Kangaroo Boxing Matches, From Circus Sideshows To Trafalgar Square",
+      "url": "https://allthatsinteresting.com/kangaroo-boxing",
+      "date": "2026/12/8 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "USAIDに関する13の噂の真相を解明する",
+      "enTitle": "Uncovering the facts behind 13 USAID rumors",
+      "url": "https://www.snopes.com/collections/usaid-rumors-trump-collection/",
+      "date": "2026/12/8 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "マムダニ市長は、120億ドルの財政赤字にもかかわらず、市役所職員の85万ドルの昇給を承認したのか？",
+      "enTitle": "Did Mamdani approve $850K in raises for City Hall staff despite $12B budget deficit?",
+      "url": "https://www.snopes.com/news/2026/12/07/mamdani-raises-city-hall/",
+      "date": "2026/12/8 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "レーガンはよく「誰でもアメリカ人になれる」と書かれた手紙の話をしていた。彼が言ったのは以下の通りだ。",
+      "enTitle": "Reagan often told story of letter saying anyone can 'become an American.' Here's what he said",
+      "url": "https://www.snopes.com/articles/474557/reagan-become-an-american/",
+      "date": "2026/12/8 0:21"
+    },
     {
       "category": "科学",
       "source": "Futurism",
@@ -1095,110 +1199,6 @@
       "title": "言い方が重要：海藻飼育牛肉を宣伝するメッセージを評価した新たな研究",
       "enTitle": "How you say it matters: New study evaluates messages promoting seaweed-fed beef",
       "url": "https://phys.org/news/2026-12-messages-seaweed-fed-beef.html",
-      "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "ノースカロライナ州ローリーにあるイェーツ・ミル",
-      "enTitle": "Yates Mill in Raleigh, North Carolina",
-      "url": "https://www.atlasobscura.com/places/yates-mill",
-      "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "イタリア、ベッラーノのオーリード ディ ベッラーノ",
-      "enTitle": "Orrido di Bellano in Bellano, Italy",
-      "url": "https://www.atlasobscura.com/places/orrido-di-bellano",
-      "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "スペイン、マドリードで開催される「愛し合う二つの文化」展",
-      "enTitle": "‘Two Cultures in Love’ in Madrid, Spain",
-      "url": "https://www.atlasobscura.com/places/two-cultures-in-love",
-      "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "考古学者が、兵馬俑が納められた有名な中国の墓から、2200年前の鉄製の鎧を発見",
-      "enTitle": "Archaeologists Uncover 2,200-Year-Old Iron Armor In The Renowned Chinese Tomb Containing Terracotta Warriors",
-      "url": "https://allthatsinteresting.com/china-qin-shi-huang-tomb-ancient-armor",
-      "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "誘拐され生き埋めにされた20歳の令嬢、バーバラ・マックルの身の毛もよだつ物語",
-      "enTitle": "The Chilling Story Of Barbara Mackle, The 20-Year-Old Heiress Who Was Kidnapped And Buried Alive",
-      "url": "https://allthatsinteresting.com/barbara-mackle",
-      "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Cult of Weird",
-      "title": "ベスビオ山の犠牲者の脳がガラス状になる",
-      "enTitle": "Mt. Vesuvius Victim’s Brain Turned to Glass",
-      "url": "https://www.cultofweird.com/news/vesuvius-glass-brain/",
-      "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Cult of Weird",
-      "title": "動画：エド・ゲインによるウィスコンシン州プレインフィールドのツアー",
-      "enTitle": "VIDEO: Ed Gein Tour of Plainfield, WI",
-      "url": "https://www.cultofweird.com/blog/ed-gein-plainfield-tour/",
-      "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "サイバーマンデー特別価格が延長されました。わずか64.97ドルで、GPT、Claude、Geminiを生涯にわたって一つのプラットフォームで利用できます。",
-      "enTitle": "Cyber Monday pricing is extended — just $64.97 puts GPT, Claude, and Gemini under one roof for life",
-      "url": "https://boingboing.net/2026/12/02/cyber-monday-pricing-is-extended-just-64-97-puts-gpt-claude-and-gemini-under-one-roof-for-life.html",
-      "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "「こんにちは、アビーです。」電話も女性も同じ、上司が変わっただけ。",
-      "enTitle": "\"Hi, this is Abby.\" Same phone, same lady, new supervisor.",
-      "url": "https://boingboing.net/2026/12/02/hi-this-is-abby.html",
-      "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "大統領の弾劾を求めた罪で、3ヶ月の独房監禁。",
-      "enTitle": "Three months in solitary for asking that the president be impeached",
-      "url": "https://boingboing.net/2026/12/02/watson-solitary-impeachment.html",
-      "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "独立系ジャーナリストのニック・シャーリーが、米国国際開発庁（USAID）のメディア資金に関する誤った数字を拡散",
-      "enTitle": "Independent journalist Nick Shirley spreads debunked USAID media funding figures",
-      "url": "https://www.snopes.com/fact-check/nick-shirley-media-funding-usaid/",
-      "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "トランプ氏は大統領図書館のために赤十字の土地を購入しているのか？分かっていること",
-      "enTitle": "Is Trump buying Red Cross property for his presidential library? What we know",
-      "url": "https://www.snopes.com/news/2026/12/02/trump-red-cross-presidential-library/",
-      "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "ICEはAIを使ってソーシャルメディアを監視しているのか？",
-      "enTitle": "Is ICE monitoring social media using AI?",
-      "url": "https://www.snopes.com/fact-check/ice-plan-monitor-social-media-ai/",
       "date": "2026/12/3 12:21"
     }
   ]
