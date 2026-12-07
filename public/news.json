@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026/12/07 00:21",
+  "updatedAt": "2026/12/07 12:21",
   "items": [
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "スタートアップ企業が深海火山から初めて発電に成功",
+      "enTitle": "Startup Generates Electricity From Deep Sea Volcano for the First Time",
+      "url": "https://futurism.com/science-energy/startup-generates-elecricity-deep-sea-volcano",
+      "date": "2026/12/7 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "市マネージャーがChatGPTに「法律違反のように聞こえないように言い換えてください」と促しながら、とびきり面白いことをする",
+      "enTitle": "City Manager Prompts ChatGPT “Reword This Without Sound[ing] Like We Broke the Law” While Doing the Funniest Possible Thing",
+      "url": "https://futurism.com/artificial-intelligence/city-manager-chatgpt-ordinance-draft-ai-chatbot",
+      "date": "2026/12/7 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "中国、AIのずさんな開発に宣戦布告、1年分のマイクロドラマを削除",
+      "enTitle": "China Declares War on AI Slop, Deletes a Year’s Worth of Microdramas",
+      "url": "https://futurism.com/artificial-intelligence/china-removes-ai-microdramas",
+      "date": "2026/12/7 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "AIが警察報告書を作成しているが、研究によると、時間の節約にはならず、レビュー後でも誤りが生じる可能性があることが判明している。",
+      "enTitle": "AI is writing police reports, but studies find it doesn't save time and can introduce errors even when reviewed",
+      "url": "https://phys.org/news/2026-12-ai-police-doesnt-errors.html",
+      "date": "2026/12/7 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "ゾウアザラシの追跡調査によると、鳥類はアザラシのコロニー間で鳥インフルエンザを媒介する可能性が高いことが示唆されている。",
+      "enTitle": "Elephant seal tracking suggests birds are more likely to carry bird flu between seal colonies",
+      "url": "https://phys.org/news/2026-12-elephant-tracking-birds-bird-flu.html",
+      "date": "2026/12/7 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "ガイアは数百万光年離れた銀河の動きを観測する",
+      "enTitle": "Gaia observes the movements of galaxies—millions of light-years away",
+      "url": "https://phys.org/news/2026-12-gaia-movements-galaxies-millions-years.html",
+      "date": "2026/12/7 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Improbable Research",
+      "title": "キャシー・キャスパーが科学者のための豊かで美しい髪のクラブ（LFHCfS）に入会",
+      "enTitle": "Kathi Kasper joins the Luxuriant Flowing Hair Club for Scientists (LFHCfS)",
+      "url": "https://improbable.com/2026/12/06/kathi-kasper-joins-the-luxuriant-flowing-hair-club-for-scientists-lfhcfs/",
+      "date": "2026/12/7 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "史上最も常軌を逸したマフィアのヒットマンたち ― そして彼らにまつわる恐ろしい物語",
+      "enTitle": "The Most Unhinged Mafia Hitmen In History — And The Gruesome Stories Behind Them",
+      "url": "https://allthatsinteresting.com/mafia-hitmen",
+      "date": "2026/12/7 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "この100ドルのSkooveピアノレッスン生涯購読で、ホリデー気分を盛り上げましょう。",
+      "enTitle": "Spread the holiday cheer with this $100 Skoove Piano Lessons lifetime subscription",
+      "url": "https://boingboing.net/2026/12/06/spread-the-holiday-cheer-with-this-100-skoove-piano-lessons-lifetime-subscription.html",
+      "date": "2026/12/7 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "MSペイントで間取り図を作成するのはもうやめましょう。AutoCAD LTが144.97ドルで販売中です。",
+      "enTitle": "Stop drafting floor plans in MS Paint: AutoCAD LT is on sale for $144.97",
+      "url": "https://boingboing.net/2026/12/06/stop-drafting-floor-plans-in-ms-paint-autocad-lt-is-on-sale-for-144-97.html",
+      "date": "2026/12/7 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "トランプ大統領は「エプスタイン」という言葉の使用を禁止する大統領令に署名したのか？",
+      "enTitle": "Did Trump sign executive order banning word 'Epstein'?",
+      "url": "https://www.snopes.com/fact-check/trump-epstein-executive-order/",
+      "date": "2026/12/7 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "Snopesのホリデープレイリスト：クリスマスソングに関する主張の事実確認",
+      "enTitle": "Snopes' holiday playlist: Fact-checking claims about Christmas tunes",
+      "url": "https://www.snopes.com/collections/snopes-holiday-christmas-tunes/",
+      "date": "2026/12/7 12:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1104,102 +1200,6 @@
       "enTitle": "Is ICE monitoring social media using AI?",
       "url": "https://www.snopes.com/fact-check/ice-plan-monitor-social-media-ai/",
       "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "アンモニアのような臭いを放つ「毒女」を治療していた医師や看護師が体調を崩したが、その理由は謎のままだ。",
-      "enTitle": "Doctors and nurses fell ill while treating 'Toxic Lady' with ammonia-like smell, and the reason why is a mystery",
-      "url": "https://www.livescience.com/health/doctors-and-nurses-fell-ill-while-treating-toxic-lady-with-ammonia-like-smell-and-the-reason-why-is-a-mystery-diagnostic-dilemma",
-      "date": "2026/12/3 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "ADHDの子どもたちのための教室での配慮は、実際には役に立っていない。私たちは彼らにもっと良い環境を提供するべきだ。",
-      "enTitle": "Classroom accommodations for kids with ADHD aren't actually helpful. We owe them better.",
-      "url": "https://www.livescience.com/human-behavior/education/classroom-accommodations-for-kids-with-adhd-arent-actually-helpful-we-owe-them-better-opinion",
-      "date": "2026/12/3 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "NASAの火星偵察オービターが軌道上で20周年を迎えました。その驚くべき発見を写真でご覧ください。",
-      "enTitle": "NASA's Mars Reconnaissance Orbiter completes 20th year in orbit: See its amazing discoveries in photos",
-      "url": "https://www.livescience.com/space/mars/nasas-mars-reconnaissance-orbiter-reaches-20th-year-milestone-see-its-amazing-discoveries-in-photos",
-      "date": "2026/12/3 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "「マッハ6まで加速できる」：大砲で貨物を宇宙に打ち上げる競争",
-      "enTitle": "‘We could goose it up to Mach 6’: The race to shoot cargo into space with cannons",
-      "url": "https://www.newscientist.com/article/2598899-we-could-goose-it-up-to-mach-6-the-race-to-shoot-cargo-into-space-with-cannons/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/3 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "GPUチップは量子コンピューティングやAIにとって不可欠となる可能性がある。",
-      "enTitle": "GPU chips could be vital for quantum computing as well as AI",
-      "url": "https://www.newscientist.com/article/2601901-gpu-chips-could-be-vital-for-quantum-computing-as-well-as-ai/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/3 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "2026年はテクノロジー映画にとって豊作の年だった。では、実際に観るべき作品はどれだろうか？",
-      "enTitle": "2026 was a bumper year for tech films. But which ones should you actually watch?",
-      "url": "https://www.newscientist.com/article/2601223-2026-was-a-bumper-year-for-tech-films-but-which-ones-should-you-actually-watch/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/3 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "ジェンセン・フアン氏、長年にわたる強硬な否定の後、宣誓供述で中国へのAIチップ販売を認める",
-      "enTitle": "Jensen Huang Admits Selling AI Chips to China Under Oath, After Years of Forceful Denials",
-      "url": "https://futurism.com/artificial-intelligence/jensen-huang-admits-selling-ai-chips-to-china",
-      "date": "2026/12/3 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "8年前のこの動画では、イーロン・マスクはほとんど別人に見える。",
-      "enTitle": "Elon Musk Is Almost Unrecognizable in This Video From Eight Years Ago",
-      "url": "https://futurism.com/future-society/elon-musk-unrecognizable-video",
-      "date": "2026/12/3 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "X線によって、単結晶における双変磁磁性の証拠が明らかになった。",
-      "enTitle": "X-rays uncover evidence of bi-altermagnetism in a single crystal",
-      "url": "https://phys.org/news/2026-12-rays-uncover-evidence-bi-altermagnetism.html",
-      "date": "2026/12/3 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "家族連れが休暇旅行に車を選ぶ理由",
-      "enTitle": "Why families opt for the car on holiday outings",
-      "url": "https://phys.org/news/2026-12-families-opt-car-holiday-outings.html",
-      "date": "2026/12/3 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "気温上昇が免疫系（私たちの免疫系を含む）に及ぼす影響",
-      "enTitle": "How warming temperatures affect immune systems—including ours",
-      "url": "https://phys.org/news/2026-12-temperatures-affect-immune.html",
-      "date": "2026/12/3 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "エンクハイゼン（オランダ）のフレッセンシェープヘス博物館",
-      "enTitle": "Flessenscheepjes Museum in Enkhuizen, Netherlands",
-      "url": "https://www.atlasobscura.com/places/flessenscheepjes-museum",
-      "date": "2026/12/3 0:21"
     }
   ]
 }
