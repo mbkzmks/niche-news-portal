@@ -1,6 +1,182 @@
 {
-  "updatedAt": "2026/12/08 00:22",
+  "updatedAt": "2026/12/08 12:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "ルーマニアにあるサッカー場ほどの長さの、2200年前の豪華な墳丘墓から、金で覆われた花輪が発見された。",
+      "enTitle": "Gold-covered wreaths discovered in lavish 2,200-year-old burial mound the length of a football field in Romania",
+      "url": "https://www.livescience.com/archaeology/gold-covered-wreaths-discovered-in-lavish-2-200-year-old-burial-mound-the-length-of-a-football-field-in-romania",
+      "date": "2026/12/8 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "ナンシー・グレース・ローマン望遠鏡が、宇宙の驚くべきデビュー写真でその「超能力」を披露",
+      "enTitle": "Nancy Grace Roman telescope shows off its 'superpowers' with stunning debut photos of the universe",
+      "url": "https://www.livescience.com/space/astronomy/nancy-grace-roman-telescope-shows-off-its-superpowers-in-stunning-debut-photos-of-the-universe",
+      "date": "2026/12/8 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "アタカマ砂漠で発見された暗闇で光るサソリは、これまで知られていなかった種である。",
+      "enTitle": "Glow-in-the-dark scorpion found in the Atacama Desert is a never-before-seen species",
+      "url": "https://www.livescience.com/animals/spiders-arachnids/glow-in-the-dark-scorpion-found-in-the-atacama-desert-is-a-never-before-seen-species",
+      "date": "2026/12/8 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "倫理委員会は、胚研究の14日間という制限を30日間に延長すべきだと提言した。",
+      "enTitle": "Extend 14-day limit on embryo research to 30 days, says ethics body",
+      "url": "https://www.newscientist.com/article/2602919-extend-14-day-limit-on-embryo-research-to-30-days-says-ethics-body/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/8 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "ローマの宇宙望遠鏡が驚くべき最初の画像を公開した",
+      "enTitle": "The Roman space telescope has released astounding first images",
+      "url": "https://www.newscientist.com/article/2603044-the-roman-space-telescope-has-released-astounding-first-images/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/8 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "人類はいつ頃からお土産や記念品を集め始めたのでしょうか？",
+      "enTitle": "When did humans first start collecting souvenirs and mementoes?",
+      "url": "https://www.newscientist.com/article/2602538-when-did-humans-first-start-collecting-souvenirs-and-mementoes/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/8 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "億万長者が平手打ちされる！",
+      "enTitle": "Billionaire Slapped!",
+      "url": "https://futurism.com/future-society/billionaire-slapped",
+      "date": "2026/12/8 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "Nvidiaではない大手テクノロジー企業が、部下と不倫したCEOを解雇",
+      "enTitle": "Major Tech Company That’s Not Nvidia Fires CEO for Sleeping With His Subordinate",
+      "url": "https://futurism.com/future-society/major-tech-company-nvidia-fires-ceo-sleeping-subordinate",
+      "date": "2026/12/8 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "イーロン・マスクは、確執のある特定のユーチューバーに頭を剃らせるため、テスラの事業を急いでいる。",
+      "enTitle": "Elon Musk Is Rushing a Tesla Business Move in an Effort to Force a Specific YouTuber He Has Beef With to Shave His Head",
+      "url": "https://futurism.com/advanced-transport/elon-musk-rushing-business-youtuber-beef",
+      "date": "2026/12/8 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "天文学者たちは、高速電波バーストの発生頻度と放出されるエネルギー量の推定値をより精緻化している。",
+      "enTitle": "Astronomers refine estimates of how often fast radio bursts occur and how much energy they release",
+      "url": "https://phys.org/news/2026-12-astronomers-refine-fast-radio-energy.html",
+      "date": "2026/12/8 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "研究：多言語合唱団は言語学習、社会参加、積極的な市民参加を促進する可能性がある",
+      "enTitle": "Study: Multilingual choirs can foster language learning, social inclusion and active citizenship",
+      "url": "https://phys.org/news/2026-12-multilingual-choirs-foster-language-social.html",
+      "date": "2026/12/8 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "3つの水分子が水和プロトンの中心を形成する可能性がある。",
+      "enTitle": "Three water molecules may form the core of a hydrated proton",
+      "url": "https://phys.org/news/2026-12-molecules-core-hydrated-proton.html",
+      "date": "2026/12/8 12:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Mysterious Universe",
+      "title": "物体が去った後、彼らのラジオは再び使えるようになった。",
+      "enTitle": "Their Radios Worked Again When the Objects Left",
+      "url": "https://mysteriousuniverse.org/2026/12/Their-Radios-Worked-Again-When-the-Objects-Left/",
+      "date": "2026/12/8 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "シンガポールのスチームパンク風ライチの木",
+      "enTitle": "Steampunk Lychee Tree in Singapore, Singapore",
+      "url": "https://www.atlasobscura.com/places/steampunk-lychee-tree",
+      "date": "2026/12/8 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "シンガポールのコルバー",
+      "enTitle": "Colbar in Singapore, Singapore",
+      "url": "https://www.atlasobscura.com/places/colbar",
+      "date": "2026/12/8 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "スペイン、アリカンテのポソス デ ガリゴス (ガリゴス井戸)",
+      "enTitle": "Pozos de Garrigós (Garrigós Wells) in Alicante, Spain",
+      "url": "https://www.atlasobscura.com/places/pozos-de-garrigos",
+      "date": "2026/12/8 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "元NASA契約社員が月面探査車の車輪を盗み、Facebookマーケットプレイスで売ろうとしたことを自白した。",
+      "enTitle": "A Former NASA Contractor Just Confessed To Stealing A Lunar Rover Wheel — And Trying To Sell It On Facebook Marketplace",
+      "url": "https://allthatsinteresting.com/nasa-lunar-rover-wheel-stolen",
+      "date": "2026/12/8 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "合併交渉は決裂。テスラは二足歩行の人型ロボットを「未来」と位置づけ、賭けに出る。",
+      "enTitle": "Merger talks over; Tesla bets on its bipedal humanoid puppet as 'the future'",
+      "url": "https://boingboing.net/2026/12/07/tesla-spacex-merger-talks-over-optimus.html",
+      "date": "2026/12/8 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "NASAの最新望遠鏡からの最初の7枚の画像",
+      "enTitle": "Seven first images from NASA's newest telescope",
+      "url": "https://boingboing.net/2026/12/07/roman-space-telescope-first-images-carina.html",
+      "date": "2026/12/8 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "Windows 10を解約して、Windows 11 Proを10ドルで手に入れよう",
+      "enTitle": "Cut the cord on Windows 10 and get Windows 11 Pro for $10",
+      "url": "https://boingboing.net/2026/12/07/cut-the-cord-on-windows-10-and-get-windows-11-pro-for-10.html",
+      "date": "2026/12/8 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "ホワイトハウスと国会議事堂の周囲に「突破不可能な」フェンスが現れたのか？その主張を検証する",
+      "enTitle": "Did 'impenetrable' fence appear around White House, Capitol? Picking apart claim",
+      "url": "https://www.snopes.com/fact-check/fence-white-house-capitol/",
+      "date": "2026/12/8 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "ジョン・ディア社はトランプ大統領の関税措置を理由に、米国から撤退してカナダへ移転するのだろうか？",
+      "enTitle": "Is John Deere exiting US and moving to Canada, citing Trump's tariffs?",
+      "url": "https://www.snopes.com/fact-check/john-deere-moving-to-canada/",
+      "date": "2026/12/8 12:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1024,182 +1200,6 @@
       "enTitle": "Mountain Dew $1 Million Bigfoot Bounty",
       "url": "https://cryptomundo.com/bigfoot-report/mountain-dew-bigfoot-bounty/",
       "date": "2026/12/4 0:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "Cryptomundo",
-      "title": "ビッグフットの生息地で迷子に：太平洋岸北西部とアラスカで起きた、最も大きな航空機失踪事件10選",
-      "enTitle": "Lost in Bigfoot Country: The 10 Greatest Missing Aircraft Mysteries of the Pacific Northwest and Alaska",
-      "url": "https://cryptomundo.com/bigfoot-report/lost-in-bigfoot-country-the-10-greatest-missing-aircraft-mysteries-of-the-pacific-northwest-and-alaska/",
-      "date": "2026/12/4 0:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "Cryptomundo",
-      "title": "霧の中の獣たち",
-      "enTitle": "Beasts in the Mist",
-      "url": "https://cryptomundo.com/bigfoot-report/beasts-in-the-mist/",
-      "date": "2026/12/4 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "ペンシルベニア州ベッドフォードの養豚場",
-      "enTitle": "The Swinery in Bedford, Pennsylvania",
-      "url": "https://www.atlasobscura.com/places/the-swinery",
-      "date": "2026/12/4 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "トランプ一家に何が起こったのか？オーストラリア警察を困惑させた奇妙な事件の真相",
-      "enTitle": "What Happened To The Tromp Family? Inside The Strange Case That Baffled Australian Police",
-      "url": "https://allthatsinteresting.com/tromp-family",
-      "date": "2026/12/4 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Messy Nessy Chic",
-      "title": "今日インターネットで見つけた13のこと（第784回）",
-      "enTitle": "13 Things I Found on the Internet Today (Vol. 784)",
-      "url": "https://www.messynessychic.com/2026/12/03/13-things-i-found-on-the-internet-today-vol-784/",
-      "date": "2026/12/4 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Messy Nessy Chic",
-      "title": "今日インターネットで見つけた13のこと（第783回）",
-      "enTitle": "13 Things I Found on the Internet Today (Vol. 783)",
-      "url": "https://www.messynessychic.com/2026/11/17/13-things-i-found-on-the-internet-today-vol-783/",
-      "date": "2026/12/4 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Messy Nessy Chic",
-      "title": "今日インターネットで見つけた13のこと（第782回）",
-      "enTitle": "13 Things I Found on the Internet Today (Vol.782)",
-      "url": "https://www.messynessychic.com/2026/11/03/13-things-i-found-on-the-internet-today-vol-782/",
-      "date": "2026/12/4 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Cult of Weird",
-      "title": "最初のミレニアル世代の聖人が、デジタル時代に私たちを祝福するためにここにいる",
-      "enTitle": "The First Millennial Saint is Here to Bless Us in the Digital Age",
-      "url": "https://www.cultofweird.com/death/carlo-acutis-millennial-saint/",
-      "date": "2026/12/4 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "ミネアポリスは倉庫をホームレスのための100戸の小さな家に改造したのか？",
-      "enTitle": "Did Minneapolis turn warehouse into 100 tiny houses for homeless people?",
-      "url": "https://www.snopes.com/fact-check/minneapolis-tiny-houses-homeless-people/",
-      "date": "2026/12/4 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "スパイと諜報活動に関する20の噂を調査",
-      "enTitle": "20 rumors about spies and espionage we've investigated",
-      "url": "https://www.snopes.com/collections/spies-espionage-rumors/",
-      "date": "2026/12/4 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "イスラエルで発見された1000年前の「魔法の」鉢には、邪視を避けるための偽アラビア文字が刻まれている。",
-      "enTitle": "1,000-year-old 'magic' bowls discovered in Israel are covered with pseudo-Arabic writing meant to ward off the evil eye",
-      "url": "https://www.livescience.com/archaeology/middle-east/1-000-year-old-magic-bowls-discovered-in-israel-are-covered-with-pseudo-arabic-writing-meant-to-ward-off-the-evil-eye",
-      "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "ガイア宇宙望遠鏡が、数十億個の星、惑星、ブラックホールを網羅した、天の川銀河史上最大の地図を公開",
-      "enTitle": "Gaia spacecraft reveals largest-ever map of the Milky Way, charting billions of stars, planets and black holes",
-      "url": "https://www.livescience.com/space/astronomy/gaia-spacecrafts-largest-ever-map-of-the-milky-way-reveals-billions-of-stars-planets-and-black-holes-never-seen-before",
-      "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "フランスで発見された2万3000年前の女性の骨格は、シベリア人、そしてネアンデルタール人との遺伝的つながりを示している。",
-      "enTitle": "23,000-year-old skeleton of woman found in France reveals genetic ties with Siberians — and Neanderthals",
-      "url": "https://www.livescience.com/archaeology/human-evolution/23-000-year-old-skeleton-of-woman-found-in-france-reveals-genetic-ties-with-siberians-and-neanderthals",
-      "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "ウェゴビーは来年、重度の肝疾患患者向けに国民保健サービス（NHS）で利用可能になる予定です。",
-      "enTitle": "Wegovy will be available on the NHS for severe liver disease next year",
-      "url": "https://www.newscientist.com/article/2602080-wegovy-will-be-available-on-the-nhs-for-severe-liver-disease-next-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "40歳以上の女性がクレアチン摂取を検討すべき理由",
-      "enTitle": "Why women over the age of 40 should consider taking creatine",
-      "url": "https://www.newscientist.com/article/2602149-why-women-over-the-age-of-40-should-consider-taking-creatine/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "夏の暑さは運動を難しくするため、肥満を助長する可能性がある。",
-      "enTitle": "Hotter summers may drive obesity by making it harder to exercise",
-      "url": "https://www.newscientist.com/article/2601866-hotter-summers-may-drive-obesity-by-making-it-harder-to-exercise/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "アマゾン、映画「チャッキー」を彷彿とさせる事件が相次いだことを受け、AI搭載玩具の販売を中止",
-      "enTitle": "Amazon Removing AI-Powered Toys After Series of “Chucky”-Like Incidents",
-      "url": "https://futurism.com/artificial-intelligence/amazon-removing-ai-powered-toys-incidents",
-      "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "ICEはソーシャルメディアを常時監視するための技術を導入",
-      "enTitle": "ICE Deploying Tech to Monitor Social Media Constantly",
-      "url": "https://futurism.com/future-society/ice-dhs-monitor-social-media-privacy",
-      "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "OpenAIが深刻な財政難に陥っている",
-      "enTitle": "OpenAI Is Hitting Serious Financial Trouble",
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "Q&A：都市には生きた土壌が必要だ",
-      "enTitle": "Q&A: Cities need living soils",
-      "url": "https://phys.org/news/2026-12-qa-cities-soils.html",
-      "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "銅と酸素は、アルツハイマー病に関連するアミロイドの凝集を防ぐタンパク質を損傷する。",
-      "enTitle": "Copper and oxygen damage a protein that normally keeps amyloid linked to Alzheimer's from clumping",
-      "url": "https://phys.org/news/2026-12-copper-oxygen-protein-amyloid-linked.html",
-      "date": "2026/12/3 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "言い方が重要：海藻飼育牛肉を宣伝するメッセージを評価した新たな研究",
-      "enTitle": "How you say it matters: New study evaluates messages promoting seaweed-fed beef",
-      "url": "https://phys.org/news/2026-12-messages-seaweed-fed-beef.html",
-      "date": "2026/12/3 12:21"
     }
   ]
 }
