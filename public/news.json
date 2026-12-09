@@ -1,6 +1,150 @@
 {
-  "updatedAt": "2026/12/09 12:22",
+  "updatedAt": "2026/12/10 00:24",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "実験的な抗体ワクチンがCOVID-19の予防に役立つ可能性――その仕組みは？",
+      "enTitle": "Experimental antibody shot could help prevent COVID-19 — how does it work?",
+      "url": "https://www.livescience.com/health/medicine-drugs/experimental-antibody-shot-could-help-prevent-covid-19-how-does-it-work",
+      "date": "2026/12/10 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "ある女性がハサミを飲み込み、それが5年間腸内に留まっていた。",
+      "enTitle": "A woman swallowed a pair of scissors that lodged in her intestines for 5 years",
+      "url": "https://www.livescience.com/health/a-woman-swallowed-a-pair-of-scissors-that-lodged-in-her-intestines-for-5-years-diagnostic-dilemma",
+      "date": "2026/12/10 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "PFASの危険性について描いた、暗くも感動的なドキュメンタリーをお見逃しなく。",
+      "enTitle": "Don’t miss this bleak but inspiring documentary about the dangers of PFAS",
+      "url": "https://www.newscientist.com/article/2601056-dont-miss-this-bleak-but-inspiring-documentary-about-the-dangers-of-pfas/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/10 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "私たちは人工生命の構築にこれまで以上に近づいている",
+      "enTitle": "We are closer than ever to building synthetic life",
+      "url": "https://www.newscientist.com/article/2596077-we-are-closer-than-ever-to-building-synthetic-life/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/10 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "AMOCがすでに弱体化しているという証拠が増えつつある",
+      "enTitle": "There is growing evidence that the AMOC is already weakening",
+      "url": "https://www.newscientist.com/article/2596817-there-is-growing-evidence-that-the-amoc-is-already-weakening/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/10 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "大量殺人犯の恐ろしいChatGPTログが、OpenAIが隠蔽しようと奮闘した後に明らかになった。",
+      "enTitle": "Mass Murderer’s Chilling ChatGPT Logs Revealed After OpenAI Fought to Keep Them Hidden",
+      "url": "https://futurism.com/artificial-intelligence/mass-murderer-chatgpt-logs-revealed-openai",
+      "date": "2026/12/10 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "ジム・クレイマーが生放送中に大爆発を起こした",
+      "enTitle": "Jim Cramer Just Had an Epic On-Air Meltdown",
+      "url": "https://futurism.com/artificial-intelligence/jim-cramer-nvidia-meltdown",
+      "date": "2026/12/10 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "海洋の薄い膜の中で生きる生命：人工海は、海と空気が出会う場所で何が起こるかを明らかにするのに役立つ",
+      "enTitle": "Life in the thin skin of the oceans: An artificial sea helps reveal what happens where ocean meets air",
+      "url": "https://phys.org/news/2026-12-life-thin-skin-oceans-artificial.html",
+      "date": "2026/12/10 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "幼い数学学習者のための拡張現実の探求",
+      "enTitle": "Exploring augmented reality for young math learners",
+      "url": "https://phys.org/news/2026-12-exploring-augmented-reality-young-math.html",
+      "date": "2026/12/10 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "地球に近い星形成領域で、天文学者たちは3つの生まれたばかりの衛星の兆候を検出した。",
+      "enTitle": "In a star nursery close to Earth, astronomers detect signs of three newborn moons",
+      "url": "https://phys.org/news/2026-12-star-nursery-earth-astronomers-newborn.html",
+      "date": "2026/12/10 0:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Mysterious Universe",
+      "title": "大阪の紫色の空は物語の一部に過ぎなかった",
+      "enTitle": "Osaka’s Purple Sky Was Only Part of the Story",
+      "url": "https://mysteriousuniverse.org/2026/12/Osaka-s-Purple-Sky-Was-Only-Part-of-the-Story/",
+      "date": "2026/12/10 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "ベトナム、クイニョンのツインチャンパタワー (Tháp Đôi)",
+      "enTitle": "Twin Champa Towers (Tháp Đôi) in Quy Nhon, Vietnam",
+      "url": "https://www.atlasobscura.com/places/twin-champa-towers-thap-doi",
+      "date": "2026/12/10 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "学校では習わなかった、知られざる公民権運動の指導者9人",
+      "enTitle": "9 Unsung Civil Rights Leaders That You Didn’t Learn About In School",
+      "url": "https://allthatsinteresting.com/civil-rights-leaders",
+      "date": "2026/12/10 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "コナンを初めて登場させたパルプ雑誌が10万9800ドルで落札された。",
+      "enTitle": "The pulp magazine that introduced Conan just sold for $109,800",
+      "url": "https://boingboing.net/2026/12/09/heritage-conan-tarzan-pulps.html",
+      "date": "2026/12/10 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "ECコミックスの歴代表紙すべてを収録した2巻セット",
+      "enTitle": "Every EC comic book cover ever in this 2-volume set",
+      "url": "https://boingboing.net/2026/12/09/ec-crypt-of-covers.html",
+      "date": "2026/12/10 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "世界最小のタコベルがサンディエゴの駐車場に電気設備ボックスを隠している",
+      "enTitle": "The world's tiniest Taco Bell hides a utility box in a San Diego parking lot",
+      "url": "https://boingboing.net/2026/12/09/tiniest-taco-bell-san-diego.html",
+      "date": "2026/12/10 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "「Whamageddon」を演奏することは、慈善団体に悪影響を与えるのか？",
+      "enTitle": "Does playing 'Whamageddon' harm charities?",
+      "url": "https://www.snopes.com/fact-check/last-christmas-charities-whamageddon/",
+      "date": "2026/12/10 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "ケネディセンターに関する13の噂を調査",
+      "enTitle": "13 rumors about the Kennedy Center, investigated",
+      "url": "https://www.snopes.com/collections/kennedy-center-rumors/",
+      "date": "2026/12/10 0:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1056,150 +1200,6 @@
       "enTitle": "Bird flu infects five dairy workers in Oregon and Washington",
       "url": "https://phys.org/news/2026-12-bird-flu-infects-dairy-workers.html",
       "date": "2026/12/5 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "ハリウッドが繰り返し取り上げる4つのサメ神話",
-      "enTitle": "4 shark myths Hollywood keeps swimming back to",
-      "url": "https://phys.org/news/2026-12-shark-myths-hollywood.html",
-      "date": "2026/12/5 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "イングランド、トールシュント・ナイツにある聖ソフロニーの地下聖堂",
-      "enTitle": "Crypt of St. Sophrony in Tolleshunt Knights, England",
-      "url": "https://www.atlasobscura.com/places/crypt-of-st-sophrony",
-      "date": "2026/12/5 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "ベトナム、クイニョンのソンロンパゴダ",
-      "enTitle": "Son Long Pagoda in Quy Nhơn, Vietnam",
-      "url": "https://www.atlasobscura.com/places/son-long-pagoda",
-      "date": "2026/12/5 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "マサチューセッツ州スターブリッジのタンティウスケス",
-      "enTitle": "Tantiusques in Sturbridge, Massachusetts",
-      "url": "https://www.atlasobscura.com/places/tantiusques",
-      "date": "2026/12/5 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "研究者らがイタリアで発見した2100年前の石板に刻まれた恐ろしい呪いの言葉を発見",
-      "enTitle": "Researchers Just Identified A 2,100-Year-Old Stone Tablet From Italy That Features A Chilling Curse",
-      "url": "https://allthatsinteresting.com/italy-ancient-messapian-curse-tablet",
-      "date": "2026/12/5 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "さあ、2004年のようにソフトウェアを買おう。Office 2024とWindows 11 Proが45ドルだ。",
-      "enTitle": "Go on, buy software like it's 2004. Office 2024 + Windows 11 Pro are $45.",
-      "url": "https://boingboing.net/2026/12/04/go-on-buy-software-like-its-2004-office-2024-windows-11-pro-are-45.html",
-      "date": "2026/12/5 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "NASAの請負業者が盗難された探査車のホイールを格安で提供",
-      "enTitle": "NASA contractor offers great deal on stolen rover wheel",
-      "url": "https://boingboing.net/2026/12/04/stolen-nasa-viper-rover-wheel-facebook-marketplace.html",
-      "date": "2026/12/5 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "ボードゲームはビデオゲームと同じように新しいプレイヤーに教えるべきだ",
-      "enTitle": "Board games should teach new players the way video games do",
-      "url": "https://boingboing.net/2026/12/04/learn-boardgames.html",
-      "date": "2026/12/5 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "NBCは『フロスティ・ザ・スノーマン』の放送からクリストファー・コロンブスの名前を削除したのか？",
-      "enTitle": "Did NBC remove Christopher Columbus' name from 'Frosty the Snowman' broadcast?",
-      "url": "https://www.snopes.com/fact-check/nbc-remove-columbus-frosty-snowman/",
-      "date": "2026/12/5 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "トランプ氏は、ウォーレン・バフェット氏の人生を「無駄にした」と呼ぶ投稿を共有したのか？",
-      "enTitle": "Did Trump share post calling Warren Buffett's life 'wasted'?",
-      "url": "https://www.snopes.com/fact-check/trump-warren-buffett-overrated-post/",
-      "date": "2026/12/5 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "リード・ティマーが語る、30年にわたる嵐の追跡、竜巻科学の最後のフロンティア、そして彼が最も激しい竜巻を「空飛ぶ円盤」の中で乗り切りたい理由",
-      "enTitle": "Reed Timmer on 30 years chasing storms, the last frontier of tornado science — and why he wants to ride out the most violent twisters inside a 'flying saucer'",
-      "url": "https://www.livescience.com/planet-earth/weather/reed-timmer-on-30-years-chasing-storms-the-last-frontier-of-tornado-science-and-why-he-wants-to-ride-out-the-most-violent-twisters-inside-a-flying-saucer",
-      "date": "2026/12/5 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "あなたの腸内細菌叢は、群衆の中であなたを際立たせるほどユニークかもしれません。",
-      "enTitle": "Your gut microbiome may be unique enough to single you out in a crowd",
-      "url": "https://www.newscientist.com/article/2602609-your-gut-microbiome-may-be-unique-enough-to-single-you-out-in-a-crowd/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/5 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "ニュー・サイエンティスト誌は、レディオヘッドの楽曲を加えた現代版ハムレットを推奨している。",
-      "enTitle": "New Scientist recommends a modern take on Hamlet, with added Radiohead",
-      "url": "https://www.newscientist.com/article/2602642-new-scientist-recommends-a-modern-take-on-hamlet-with-added-radiohead/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/5 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "OpenAIはコンピュータサイエンスにおける大きな問題を解決したが、それに気付かなかった",
-      "enTitle": "OpenAI solved a huge problem in computer science and didn’t even notice",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/5 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "トランプ氏のハニードーム事件は「ウォーターゲート事件のようになるだろう」とFOXニュース特派員が嘆く",
-      "enTitle": "Trump’s Honeypot Dome Scandal “Will Be Like Watergate,” Fox News Correspondent Laments",
-      "url": "https://futurism.com/artificial-intelligence/trump-nvidia-scandal-watergate-fox-news",
-      "date": "2026/12/5 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "Meta社は、元従業員が同社の暗い秘密を暴露するのを法的に阻止した。",
-      "enTitle": "Meta Has Legally Gagged a Former Employee From Spilling Its Dark Secrets",
-      "url": "https://futurism.com/artificial-intelligence/meta-legally-gagged-wynn-williams-dark-secrets",
-      "date": "2026/12/5 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "イーロン・マスクが壮絶な癇癪を起こす",
-      "enTitle": "Elon Musk Throws Epic Tantrum",
-      "url": "https://futurism.com/future-society/elon-musk-tantrum-usaid",
-      "date": "2026/12/5 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "Q&A：研究者らがAI時代の査読制度として二段階システムを提案",
-      "enTitle": "Q&A: Researchers propose two-tier system for AI-era peer review",
-      "url": "https://phys.org/news/2026-12-qa-tier-ai-era-peer.html",
-      "date": "2026/12/5 0:21"
     }
   ]
 }
