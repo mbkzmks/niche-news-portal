@@ -1,6 +1,198 @@
 {
-  "updatedAt": "2026/12/09 00:22",
+  "updatedAt": "2026/12/09 12:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "深海に生息する「黒い悪魔」アンコウが獲物をむさぼり食う様子を捉えた、世界初公開の映像をご覧ください。",
+      "enTitle": "Watch a deep-sea 'black devil' anglerfish slurp up its prey in first-of-its-kind footage",
+      "url": "https://www.livescience.com/animals/fish/watch-a-deep-sea-black-devil-anglerfish-slurp-up-its-prey-in-first-of-its-kind-footage",
+      "date": "2026/12/9 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "NASAの探査機エウロパ・クリッパーが地球への最後のフライバイを行い、2030年の木星到着が確定した。",
+      "enTitle": "NASA's Europa Clipper spacecraft makes final flyby of Earth, locking in 2030 arrival at Jupiter",
+      "url": "https://www.livescience.com/space/jupiter/nasas-europa-clipper-spacecraft-makes-final-flyby-of-earth-locking-in-2030-arrival-at-jupiter",
+      "date": "2026/12/9 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "科学者たちが、体内でアルコールを分解するのを助ける小さな錠剤を発表した。彼らはそれを「禁酒回復用電気カプセル」と呼んでいる。",
+      "enTitle": "Scientists unveil a tiny pill that helps the body break down booze — they call it a 'sober-recovery electrocapsule'",
+      "url": "https://www.livescience.com/health/medicine-drugs/scientists-invent-an-experimental-pill-that-breaks-down-alcohol-in-the-body",
+      "date": "2026/12/9 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "ペリジョーブのような新型コロナウイルス変異株は、持続感染者の間で出現する。",
+      "enTitle": "Covid variants like perijove emerge in people with persistent infections",
+      "url": "https://www.newscientist.com/article/2603239-covid-variants-like-perijove-emerge-in-people-with-persistent-infections/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/9 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "人工的な冬眠は脳を「再起動」させ、てんかん発作を予防する可能性がある",
+      "enTitle": "Artificial hibernation could ‘reboot’ the brain to prevent epilepsy",
+      "url": "https://www.newscientist.com/article/2603288-artificial-hibernation-could-reboot-the-brain-to-prevent-epilepsy/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/9 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "数学者が、キャリアを決定づける8つのAI支援ソリューションを報告",
+      "enTitle": "Mathematician reports eight ‘career-defining’ AI-assisted solutions",
+      "url": "https://www.newscientist.com/article/2603171-mathematician-reports-eight-career-defining-ai-assisted-solutions/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/9 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "新興企業がスペリオル湖に軍事攻撃ドローンを発射するという奇妙な計画を発表",
+      "enTitle": "Startup Announces Bizarre Plan to Launch Military Attack Drones Into Lake Superior",
+      "url": "https://futurism.com/robots-and-machines/startup-announces-plan-military-drones-lake-superior",
+      "date": "2026/12/9 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "富の格差がアメリカ史上最悪の水準に達する",
+      "enTitle": "Wealth Inequality Hits Worst Point in American History",
+      "url": "https://futurism.com/future-society/wealth-inequality-american-history-tech-billionaires",
+      "date": "2026/12/9 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "トランプ氏のTruth Socialはビットコインに関して驚くほど悪い賭けをした",
+      "enTitle": "Trump’s Truth Social Made a Staggeringly Bad Bet on Bitcoin",
+      "url": "https://futurism.com/future-society/trumps-truth-social-made-a-staggeringly-bad-bet-on-bitcoin",
+      "date": "2026/12/9 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "エルニーニョ現象が猛威を振るっているのに、なぜオーストラリアはこんなに雨が多いのでしょうか？",
+      "enTitle": "We're in an intense El Niño—so why has Australia been so rainy?",
+      "url": "https://phys.org/news/2026-12-intense-el-nio-australia-rainy.html",
+      "date": "2026/12/9 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "クリーンテクノロジーがほとんどの国で労働者一人当たりの排出量を削減できていない理由",
+      "enTitle": "Why cleaner technology hasn't cut emissions per worker in most countries",
+      "url": "https://phys.org/news/2026-12-cleaner-technology-hasnt-emissions-worker.html",
+      "date": "2026/12/9 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "研究者たちは、農薬への依存から脱却する方法を提案している。",
+      "enTitle": "Researchers propose ways to move away from pesticide dependency",
+      "url": "https://phys.org/news/2026-12-ways-pesticide.html",
+      "date": "2026/12/9 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "クロアチア、ザグレブにある聖ディスマス礼拝堂",
+      "enTitle": "Chapel of St. Dismas in Zagreb, Croatia",
+      "url": "https://www.atlasobscura.com/places/chapel-of-st-dismas",
+      "date": "2026/12/9 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "メイン州バーハーバーにある巨大なアディロンダックチェア",
+      "enTitle": "Giant Novelty Adirondack Chairs in Bar Harbor, Maine",
+      "url": "https://www.atlasobscura.com/places/giant-novelty-adirondack-chairs-of-bar-harbor",
+      "date": "2026/12/9 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "エストニアのタリンにあるショーン・コネリーの胸像",
+      "enTitle": "Sean Connery Bust in Tallinn, Estonia",
+      "url": "https://www.atlasobscura.com/places/sean-connery-bust",
+      "date": "2026/12/9 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "ハリウッド・テンの物語：共産主義について証言することを拒否したために映画業界から追放された人々",
+      "enTitle": "The Story Of The Hollywood Ten, Blacklisted From The Film Industry For Refusing To Testify About Communism",
+      "url": "https://allthatsinteresting.com/hollywood-ten",
+      "date": "2026/12/9 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "国立公文書館文書調査班の特別捜査官が、真珠湾攻撃に関するワシントン宛ての電報を回収した。",
+      "enTitle": "Special Agents From The National Archives’ Document Squad Just Recovered The Telegram Sent To Washington About The Pearl Harbor Attack",
+      "url": "https://allthatsinteresting.com/pearl-harbor-attack-telegram",
+      "date": "2026/12/9 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "歴史上最も凄惨な家族間の確執9件の背景にある物語",
+      "enTitle": "The Stories Behind 9 Of History’s Deadliest Family Feuds",
+      "url": "https://allthatsinteresting.com/family-feuds",
+      "date": "2026/12/9 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "トランプ氏のエプスタイン記念ボールルームとギフトショップにはトイレは設置されない。",
+      "enTitle": "Trump's Epstein Memorial Ballroom and gift shop will have no bathrooms",
+      "url": "https://boingboing.net/2026/12/08/trump-ballroom-gift-shop-no-bathrooms.html",
+      "date": "2026/12/9 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "コモドールがインターネット接続を遮断する349ドルの折りたたみ式携帯電話で復活",
+      "enTitle": "Commodore is back with a $349 flip phone that blocks the internet",
+      "url": "https://boingboing.net/2026/12/08/commodore-callback-8020-retro-flip-phone.html",
+      "date": "2026/12/9 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "旅行中のプライバシーを守るための、33ドルの多機能隠しカメラ兼盗聴器探知機",
+      "enTitle": "Protect your privacy while traveling with this $33 multi-threat hidden camera and bug detector",
+      "url": "https://boingboing.net/2026/12/08/protect-your-privacy-while-traveling-with-this-33-multi-threat-hidden-camera-and-bug-detector.html",
+      "date": "2026/12/9 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "トランプ氏の宴会場はトイレなしで設計されたのか？噂の真相を検証する",
+      "enTitle": "Was Trump's ballroom designed without bathrooms? Unpacking rumor",
+      "url": "https://www.snopes.com/news/2026/12/08/trump-ballroom-bathrooms/",
+      "date": "2026/12/9 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "バンス氏は、政府が「不正行為に真剣に取り組む」ことが「重要」だと述べた。以下にその背景を説明する。",
+      "enTitle": "Vance said it's 'important' to have a government 'committed to fraud.' Here's the context",
+      "url": "https://www.snopes.com/fact-check/vance-government-fraud/",
+      "date": "2026/12/9 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "トランプ氏は、2026年の中間選挙がすでに終わったことを忘れたのだろうか？",
+      "enTitle": "Did Trump forget 2026 midterms were already held?",
+      "url": "https://www.snopes.com/fact-check/trump-forgot-midterms/",
+      "date": "2026/12/9 12:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1008,198 +1200,6 @@
       "enTitle": "Q&A: Researchers propose two-tier system for AI-era peer review",
       "url": "https://phys.org/news/2026-12-qa-tier-ai-era-peer.html",
       "date": "2026/12/5 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "数学者はどのように証明を検証するのか？人工知能の発展は、何世紀にもわたって続いてきたプロセスを根本から変えつつある。",
-      "enTitle": "How do mathematicians verify a proof? Developments in AI are disrupting a centuries‑old process",
-      "url": "https://phys.org/news/2026-12-mathematicians-proof-ai-disrupting-centuriesold.html",
-      "date": "2026/12/5 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "気候変動対策に取り組むことが住宅価格の手頃さにどのような影響を与えるか",
-      "enTitle": "How working toward climate goals might affect housing affordability",
-      "url": "https://phys.org/news/2026-12-climate-goals-affect-housing.html",
-      "date": "2026/12/5 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "ジュディ・ガーランドとミッキー・ディーンズの短命な結婚生活、そして薬物過剰摂取で亡くなった彼女を発見した夫",
-      "enTitle": "The Short-Lived Marriage Of Judy Garland And Mickey Deans, The Husband Who Found Her Dead From An Overdose",
-      "url": "https://allthatsinteresting.com/mickey-deans",
-      "date": "2026/12/5 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "トランプ大統領は、大統領執務室にあるアンティークのジョージ・ワシントン像を金色に塗り替えたのか？調べてみた。",
-      "enTitle": "Did Trump paint antique George Washington statue in Oval Office gold? We took a look",
-      "url": "https://www.snopes.com/news/2026/12/04/trump-george-washington-statue-gold/",
-      "date": "2026/12/5 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "デンマークは公共の場でのブルカとニカブを禁止したが、2018年に法律が可決された。",
-      "enTitle": "Denmark banned burqas and niqabs in public, but law was passed in 2018",
-      "url": "https://www.snopes.com/fact-check/denmark-burqa-niqab-ban/",
-      "date": "2026/12/5 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "「凄惨な暴力の出来事」：スペインの古代ローマ円形劇場の下から発見された約400個の人骨は、ポエニ戦争時代のものかもしれない",
-      "enTitle": "An episode of immense violence': Nearly 400 human skulls found under ancient Roman amphitheater in Spain may be from Punic Wars",
-      "url": "https://www.livescience.com/archaeology/romans/an-episode-of-immense-violence-nearly-400-human-skulls-found-under-ancient-roman-amphitheater-in-spain-may-be-from-punic-wars",
-      "date": "2026/12/4 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "イカの赤ちゃんの脳細胞は意外な場所で成長することが判明",
-      "enTitle": "The brain cells of baby squid grow in an unexpected place, study finds",
-      "url": "https://www.livescience.com/animals/squids/the-brain-cells-of-baby-squid-grow-in-an-unexpected-place-study-finds",
-      "date": "2026/12/4 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "4万2000年前、人類は「新鮮な肉の供給源」としてワラビーをインドネシアの離島に持ち込んだことが、発掘された骨から明らかになった。",
-      "enTitle": "42,000 years ago, humans brought wallabies to a remote Indonesian island as 'a supply of fresh meat,' unearthed bones reveal",
-      "url": "https://www.livescience.com/archaeology/42-000-years-ago-humans-brought-wallabies-to-a-remote-indonesian-island-as-a-supply-of-fresh-meat-unearthed-bones-reveal",
-      "date": "2026/12/4 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "人類が動物を移動させた最古の証拠が孤島で発見された",
-      "enTitle": "Oldest evidence of humans relocating animals found on remote island",
-      "url": "https://www.newscientist.com/article/2601615-oldest-evidence-of-humans-relocating-animals-found-on-remote-island/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/4 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "再帰的自己改善とは何か？そして、AIは既にそれを実現しているのか？",
-      "enTitle": "What is recursive self-improvement – and is AI already doing it?",
-      "url": "https://www.newscientist.com/article/2602440-what-is-recursive-self-improvement-and-is-ai-already-doing-it/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/4 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "植物は音を聞くことができる――そして、植物の音楽の好みは人間とは全く異なる。",
-      "enTitle": "Plants can hear – and their music tastes are very different from yours",
-      "url": "https://www.newscientist.com/article/2599091-plants-can-hear-and-their-music-tastes-are-very-different-from-yours/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/4 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "テクノロジー企業は、CEOが問題を起こすまでは、彼らをかけがえのない天才だと主張するが、問題が起こると、彼らは何も知らない愚か者だという話に一変する。",
-      "enTitle": "Tech Companies Say Their CEOs Are Irreplaceable Geniuses Until They Get in Trouble, When the Story Shifts That They’re Buffoons Who Know Nothing",
-      "url": "https://futurism.com/future-society/tech-ceos-buffoons-in-trouble",
-      "date": "2026/12/4 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "議会は明らかに苛立ちを募らせているが、窮地に立たされたNvidiaのCEOはとぼけている。",
-      "enTitle": "Congress Clearly Frustrated as Embattled Nvidia Chief Plays Dumb",
-      "url": "https://futurism.com/artificial-intelligence/lawmakers-frustrated-nvidia-chief-plays-dumb",
-      "date": "2026/12/4 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "CloudflareのCEOが「インターネットの終焉について曖昧な投稿」をし、恐ろしい何かについて説明を受けたと述べている。",
-      "enTitle": "The CEO of Cloudflare Is “Vagueposting About the End of the Internet,” Saying He’s Been Briefed on Something Terrifying",
-      "url": "https://futurism.com/future-society/cloudflare-vagueposting-end-of-internet",
-      "date": "2026/12/4 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "教育における持続的な変化には、熱心な個人だけでは不十分である。",
-      "enTitle": "Sustainable change in teaching takes more than dedicated individuals",
-      "url": "https://phys.org/news/2026-12-sustainable-dedicated-individuals.html",
-      "date": "2026/12/4 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "気候は植物の特性と生育時期の関係を逆転させる可能性がある",
-      "enTitle": "Climate can flip the link between plant traits and growing season timing",
-      "url": "https://phys.org/news/2026-12-climate-flip-link-traits-season.html",
-      "date": "2026/12/4 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "古代の小惑星が星間化学物質を加熱した後、イギリスの私道に衝突した経緯",
-      "enTitle": "How an ancient asteroid cooked interstellar chemicals before crashing onto a UK driveway",
-      "url": "https://phys.org/news/2026-12-ancient-asteroid-cooked-interstellar-chemicals.html",
-      "date": "2026/12/4 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "イングランド、アルクバラにあるジュリアンズ・バウアー中世迷宮",
-      "enTitle": "Julian’s Bower Medieval Labyrinth in Alkborough, England",
-      "url": "https://www.atlasobscura.com/places/julian-s-bower-medieval-labyrinth",
-      "date": "2026/12/4 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "アラスカ州ケチカンにあるドリーの家",
-      "enTitle": "Dolly’s House in Ketchikan, Alaska",
-      "url": "https://www.atlasobscura.com/places/dollys-house",
-      "date": "2026/12/4 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "スイス、ジュネーブにあるオテル コルナヴァンの巨大振り子時計",
-      "enTitle": "Hôtel Cornavin’s Giant Pendulum Clock in Geneva, Switzerland",
-      "url": "https://www.atlasobscura.com/places/hotel-cornavins-giant-pendulum-clock",
-      "date": "2026/12/4 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "古生物学者たちが、体高10フィート（約3メートル）、牙の長さ2インチ（約5センチ）の先史時代の「吸血ラクダ」を発見した。",
-      "enTitle": "Paleontologists Just Discovered A Prehistoric ‘Vampire Camel’ That Stood 10 Feet Tall And Sported Two-Inch Fangs",
-      "url": "https://allthatsinteresting.com/vampyrocamelus-welshi-vampire-camel",
-      "date": "2026/12/4 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "ウェブサイトのホスティングに毎月料金を支払うのはもうやめて、130ドルですべてのウェブサイトを永久に利用できるようにしましょう。",
-      "enTitle": "Stop paying monthly to host your websites and set them all up for life for $130",
-      "url": "https://boingboing.net/2026/12/03/stop-paying-monthly-to-host-your-websites-and-set-them-all-up-for-life-for-130.html",
-      "date": "2026/12/4 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "NVIDIAのA800チップは、イランによる米軍基地攻撃の背後にあるAIの訓練に使用された。",
-      "enTitle": "Nvidia's A800 chips trained the AI behind Iranian attacks on US bases",
-      "url": "https://boingboing.net/2026/12/03/trump-nvidia-chips-watergate-panic.html",
-      "date": "2026/12/4 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "Atari Gamestation Megaは、レトロゲームに求める多くの要素を満たしている。",
-      "enTitle": "The Atari Gamestation Mega ticks a lot of retro gaming boxes",
-      "url": "https://boingboing.net/2026/12/03/the-atari-gamestation-mega-ticks-a-lot-of-retro-gaming-boxes.html",
-      "date": "2026/12/4 12:21"
     }
   ]
 }
