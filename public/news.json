@@ -1,6 +1,182 @@
 {
-  "updatedAt": "2026/12/10 00:24",
+  "updatedAt": "2026/12/10 12:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "獰猛なスピノサウルス恐竜は互いの顔を噛み合っていたことが、噛み跡だらけの珍しい顎骨から明らかになった。",
+      "enTitle": "Fierce Spinosaurus dinosaurs bit each other's faces, rare jawbone riddled with bite marks reveals",
+      "url": "https://www.livescience.com/animals/dinosaurs/fierce-spinosaurus-dinosaurs-bit-each-others-faces-rare-jawbone-riddled-with-bite-marks-reveals",
+      "date": "2026/12/10 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "中国の秘密宇宙機が米国の衛星に発見され、内部構造が初めて明らかになった。",
+      "enTitle": "China's secret space plane spotted by US satellite — revealing first view of its interior",
+      "url": "https://www.livescience.com/space/space-exploration/chinas-secret-space-plane-was-just-spotted-by-a-us-satellite-revealing-the-first-interior-view",
+      "date": "2026/12/10 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "mRNAワクチンを「若々しく」見せることで、高齢の免疫系を騙してより効果的に機能させることができる。",
+      "enTitle": "Making mRNA vaccines look 'young' can trick older immune systems into working better",
+      "url": "https://www.livescience.com/health/medicine-drugs/making-mrna-vaccines-look-young-can-trick-older-immune-systems-into-working-better",
+      "date": "2026/12/10 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "ショウジョウバエの幼虫はワイン造りに不可欠な存在かもしれない",
+      "enTitle": "Fruit fly maggots may be a vital part of wine-making",
+      "url": "https://www.newscientist.com/article/2603572-fruit-fly-maggots-may-be-a-vital-part-of-winemaking/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/10 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "ギフト用の安全ラベルに描かれたツイステッドドゥードル",
+      "enTitle": "Twisteddoodles on safety labels for gifts",
+      "url": "https://www.newscientist.com/article/2603561-twisteddoodles-on-safety-labels-for-gifts/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/10 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "トム・ガウルドが語る謎めいた科学者の集まり",
+      "enTitle": "Tom Gauld on a mysterious scientific gathering",
+      "url": "https://www.newscientist.com/article/2603541-tom-gauld-on-a-mysterious-scientific-gathering/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/10 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "Amazonの配送ロボットがトラックに戻る方法、あなたは絶対に想像もつかないでしょう",
+      "enTitle": "You Will Never Guess How Amazon’s Delivery Robot Gets Back Inside the Truck",
+      "url": "https://futurism.com/future-society/amazon-delivery-robot-back-inside-truck",
+      "date": "2026/12/10 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "世論調査によると、アメリカ人は年々AIを嫌悪する傾向が強まっている。",
+      "enTitle": "Polling Shows That Americans Despise AI More With Every Passing Year",
+      "url": "https://futurism.com/artificial-intelligence/polling-americans-ai-survey-despise",
+      "date": "2026/12/10 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "MITの論文によると、AIは確かに雇用市場を破壊しているが、それは考えうる限り最も愚かな方法である。",
+      "enTitle": "MIT Paper Finds That Yes, AI Is Destroying the Job Market, in the Dumbest Way Possible",
+      "url": "https://futurism.com/artificial-intelligence/mit-study-ai-job-market-hiring",
+      "date": "2026/12/10 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "知識のギャップは自然保護を危うくする可能性がある",
+      "enTitle": "Knowledge gaps may jeopardize nature conservation",
+      "url": "https://phys.org/news/2026-12-knowledge-gaps-jeopardize-nature.html",
+      "date": "2026/12/10 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "研究者らが、おがくずからプラスチック原料を製造する大気圧プロセスを開発",
+      "enTitle": "Researchers develop atmospheric-pressure process to produce plastic feedstock from sawdust",
+      "url": "https://phys.org/news/2026-12-atmospheric-pressure-plastic-feedstock-sawdust.html",
+      "date": "2026/12/10 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "混雑履歴は筋芽細胞における集団力学と筋形成を制御する",
+      "enTitle": "Crowding history controls collective mechanics and muscle formation in myoblasts",
+      "url": "https://phys.org/news/2026-12-crowding-history-mechanics-muscle-formation.html",
+      "date": "2026/12/10 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "ノースカロライナ州チャペルヒルにあるストーンノールヘンジ",
+      "enTitle": "Stone Knoll Henge in Chapel Hill, North Carolina",
+      "url": "https://www.atlasobscura.com/places/stone-knoll-henge",
+      "date": "2026/12/10 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "「血塗られたカンザス」の悲惨な歴史：準州を奴隷州にするための7年間にわたる闘い",
+      "enTitle": "The Grim History Of ‘Bleeding Kansas,’ The Seven-Year Fight To Make The Territory A Slave State",
+      "url": "https://allthatsinteresting.com/bleeding-kansas",
+      "date": "2026/12/10 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "ジョン・クインシー・アダムズの子孫の一人が屋根裏部屋を整理していたところ、1843年に撮影された、これまで知られていなかったアダムズの写真を発見した。",
+      "enTitle": "One Of John Quincy Adams’ Descendants Was Going Through Her Attic When She Found A Previously-Unknown Photo Of Him From 1843",
+      "url": "https://allthatsinteresting.com/john-quincy-adams-1843-daguerreotype-discovered",
+      "date": "2026/12/10 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "ジョージア州の高校教師、タラ・グリンステッドの失踪事件は、10年以上も未解決のままだった。",
+      "enTitle": "The Haunting Story Of Tara Grinstead, The Georgia High School Teacher Whose Disappearance Went Unsolved For More Than A Decade",
+      "url": "https://allthatsinteresting.com/tara-grinstead",
+      "date": "2026/12/10 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "みすぼらしいキッチンナイフはもうおしまい！この110ドルのシェフナイフセットで、キッチンナイフを一掃しましょう。",
+      "enTitle": "Give your sad kitchen knives the boot with this $110 chef's knife set",
+      "url": "https://boingboing.net/2026/12/09/give-your-sad-kitchen-knives-the-boot-with-this-110-chefs-knife-set.html",
+      "date": "2026/12/10 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "ロサンゼルス市議会議員が公共公園への人工芝設置を承認したが、その件について有権者と面会することを拒否している。",
+      "enTitle": "A Los Angeles City Councilmember greenlit astroturfing a public park and won't meet with her constituents about it",
+      "url": "https://boingboing.net/2026/12/09/la-councilmember-astroturfing-park-turf.html",
+      "date": "2026/12/10 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "ミッチ・マコーネル上院議員の数か月ぶりの上院演説は、彼が生きていることを証明するには至らなかった。",
+      "enTitle": "Mitch McConnell's first Senate speech in months fails to prove he is alive",
+      "url": "https://boingboing.net/2026/12/09/mcconnell-first-senate-speech-thanks-barrasso.html",
+      "date": "2026/12/10 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "その男性はロウズのブラックフライデーの賞品を別の家族に譲ったのか？",
+      "enTitle": "Did man give Lowe's Black Friday prize to another family?",
+      "url": "https://www.snopes.com/news/2026/12/09/lowes-black-friday-arizona/",
+      "date": "2026/12/10 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "MMRワクチンはノースカロライナ州の麻疹「アウトブレイク」の原因ではなかった。何が起こったのか。",
+      "enTitle": "MMR vaccine didn't cause North Carolina measles 'outbreak.' Here's what happened",
+      "url": "https://www.snopes.com/fact-check/nc-measles-outbreak-vaccine/",
+      "date": "2026/12/10 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "マイクロソフトの社長は、人間が理解できないAI言語について警告したのか？",
+      "enTitle": "Did Microsoft president warn about AI language that humans can't understand?",
+      "url": "https://www.snopes.com/fact-check/microsoft-warning-ai-language/",
+      "date": "2026/12/10 12:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1024,182 +1200,6 @@
       "enTitle": "James Acaster's new special stars a James Acaster tribute act",
       "url": "https://boingboing.net/2026/12/05/james-acasters-new-special-stars-a-james-acaster-tribute-act.html",
       "date": "2026/12/6 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "カール・バークスの『ドナルドダック：クリスマス・チアーズ』が発売中",
-      "enTitle": "Carl Barks's Donald Duck: Christmas Cheers is out now",
-      "url": "https://boingboing.net/2026/12/05/carl-barkss-donald-duck-christmas-cheers-is-out-now.html",
-      "date": "2026/12/6 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "米国政府が公開した新たなビッグフット関連ファイルには何が書かれているのか？",
-      "enTitle": "What's in new Bigfoot files released by US government?",
-      "url": "https://www.snopes.com/fact-check/bigfoot-files-government/",
-      "date": "2026/12/6 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "アイオワ州での陸軍によるアジ化鉛爆発に関する5つの主張について調査が行われた。",
-      "enTitle": "5 claims about Army's lead azide detonation in Iowa, investigated",
-      "url": "https://www.snopes.com/collections/lead-azide-detonation-rumors/",
-      "date": "2026/12/6 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "南アフリカの地溝帯は1億年間凍結していたが、つい最近目覚めた。",
-      "enTitle": "A rift system in southern Africa was frozen for 100 million years — it just woke up",
-      "url": "https://www.livescience.com/planet-earth/geology/a-rift-system-in-southern-africa-was-frozen-for-100-million-years-it-just-woke-up",
-      "date": "2026/12/6 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "「彼は過去の悪行をほぼ正そうとしている」：考古学者が略奪者が掘ったトンネルを利用してグアテマラでマヤ王家の墓を発見",
-      "enTitle": "He's almost remedying a past evil': Archaeologist uses tunnels made by looters to find royal Maya tombs in Guatemala",
-      "url": "https://www.livescience.com/archaeology/americas/hes-almost-remedying-a-past-evil-archaeologist-uses-tunnels-made-by-looters-to-find-royal-maya-tombs-in-guatemala",
-      "date": "2026/12/6 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "なぜげっ歯類は嘔吐できないのか？",
-      "enTitle": "Why can't rodents vomit?",
-      "url": "https://www.livescience.com/animals/land-mammals/why-cant-rodents-vomit",
-      "date": "2026/12/6 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "科学者たちは、マリファナ喫煙者の精神状態が著しく鋭敏であるという証拠を発見し困惑している。",
-      "enTitle": "Scientists Puzzled to Find Evidence That Weed Smokers Are Significantly More Mentally Sharp",
-      "url": "https://futurism.com/health-medicine/weed-heals-brain",
-      "date": "2026/12/6 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "地元住民がイランに対し、近隣のデータセンターを爆破するよう懇願",
-      "enTitle": "Local Americans Beg Iran to Blow Up the Data Centers in Their Neighborhoods",
-      "url": "https://futurism.com/artificial-intelligence/local-americans-beg-iran-to-blow-up-the-data-centers-in-their-neighborhoods",
-      "date": "2026/12/6 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "トランプでさえ太陽エネルギーの津波を止めることはできない",
-      "enTitle": "Not Even Trump Can Stop the Tidal Wave of Solar Energy",
-      "url": "https://futurism.com/science-energy/donald-trump-solar-energy-record-infrastructure-installation",
-      "date": "2026/12/6 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "中国南西部の「失われた数千年」は、証拠の欠如によるものであり、存在しないことの証拠によるものではないのかもしれない。",
-      "enTitle": "Southwest China's 'missing millennia' may be due to absence of evidence, not evidence of absence",
-      "url": "https://phys.org/news/2026-12-southwest-china-millennia-due-absence.html",
-      "date": "2026/12/6 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "コンゴ盆地の熱帯雨林をアマゾンの森林火災の運命から救う方法",
-      "enTitle": "How to save the Congo Basin's tropical forests from the wildfire fate of the Amazon",
-      "url": "https://phys.org/news/2026-12-congo-basin-tropical-forests-wildfire.html",
-      "date": "2026/12/6 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "微生物群集を遺伝子操作することで、バイオマスをプラットフォーム化学物質に変換することに成功した。",
-      "enTitle": "Microbial community successfully engineered to convert biomass into platform chemicals",
-      "url": "https://phys.org/news/2026-12-microbial-community-successfully-biomass-platform.html",
-      "date": "2026/12/6 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Improbable Research",
-      "title": "イグノーベル賞がラジオ番組「サイエンス・フライデー」で放送される",
-      "enTitle": "Ig Nobel Prizes broadcast on the Science Friday radio program",
-      "url": "https://improbable.com/2026/11/25/ig-nobel-prizes-broadcast-on-the-science-friday-radio-program/",
-      "date": "2026/12/6 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "第一次世界大戦で亡くなった人数は？答えは2200万人にも上るかもしれない。",
-      "enTitle": "How Many People Died In World War 1? The Answer May Be As High As 22 Million",
-      "url": "https://allthatsinteresting.com/how-many-people-died-in-world-war-1",
-      "date": "2026/12/6 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "麻疹の追加接種は必要ですか？専門家によると、一部の成人は接種を受けるべきだそうです。",
-      "enTitle": "Do you need a measles booster? Experts say some adults should get one.",
-      "url": "https://www.livescience.com/health/viruses-infections-disease/do-you-need-a-measles-booster-experts-say-some-adults-should-get-one",
-      "date": "2026/12/5 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "CERNの物理学者たちが、50年前に予測された奇妙な「量子トンネル効果」の最初の証拠を垣間見る",
-      "enTitle": "CERN physicists glimpse first evidence of bizarre 'quantum tunneling' events predicted 50 years ago",
-      "url": "https://www.livescience.com/physics-mathematics/particle-physics/cern-physicists-glimpse-first-evidence-of-instantons-bizarre-quantum-tunneling-events-predicted-50-years-ago",
-      "date": "2026/12/5 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "自然再生には都市部の生物多様性管理が必要である",
-      "enTitle": "Nature recovery needs urban biodiversity management",
-      "url": "https://www.newscientist.com/article/2602733-nature-recovery-needs-urban-biodiversity-management/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/5 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "OpenAIの収益は、まさに成長が切実に必要な時期に横ばい状態になっている。",
-      "enTitle": "OpenAI’s Revenue Is Flattening Out Right When It Desperately Needs Growth",
-      "url": "https://futurism.com/artificial-intelligence/openai-revenue-desperate-growth",
-      "date": "2026/12/5 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "世界を恐怖に陥れているあの恐ろしいAIハッカーをご存知ですか？研究者たちがそのAIに自らをハッキングするように指示したところ、とんでもなく面白いことが起こりました。",
-      "enTitle": "You Know the Fearsome AI Hacker That’s Terrorizing the World Right Now? Researchers Told It to Hack Itself and the Funniest Possible Thing Happened",
-      "url": "https://futurism.com/artificial-intelligence/artex-hacking-ai-attacks-itself",
-      "date": "2026/12/5 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "ジェンセン・フアンは、スパイ疑惑が発覚した当時、Qレベルの核セキュリティクリアランスを保持していたと報じられている。",
-      "enTitle": "Jensen Huang Reportedly Had a Q-Level Nuclear Security Clearance While Alleged Spy Affair Was Unfolding",
-      "url": "https://futurism.com/artificial-intelligence/jensen-huang-nuclear-security-clearance-spy",
-      "date": "2026/12/5 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "地震救助の現場試験にサイボーグ昆虫が選定される",
-      "enTitle": "Cyborg insects selected for earthquake rescue field trials",
-      "url": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
-      "date": "2026/12/5 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "オレゴン州とワシントン州で、5人の酪農労働者が鳥インフルエンザに感染。",
-      "enTitle": "Bird flu infects five dairy workers in Oregon and Washington",
-      "url": "https://phys.org/news/2026-12-bird-flu-infects-dairy-workers.html",
-      "date": "2026/12/5 12:21"
     }
   ]
 }
