@@ -1,6 +1,182 @@
 {
-  "updatedAt": "2026/12/11 00:22",
+  "updatedAt": "2026/12/11 12:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "NASAは太陽系の端に未知の構造物を発見した可能性がある。",
+      "enTitle": "NASA may have just discovered an unknown structure at the edge of the solar system",
+      "url": "https://www.livescience.com/space/astronomy/nasa-may-have-just-discovered-an-unknown-structure-at-the-edge-of-the-solar-system-and-its-protecting-us-from-deep-space",
+      "date": "2026/12/11 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "特殊なDNA検査によって、てんかんを患う多くの乳児のてんかんの原因を特定できる可能性があることが研究で判明",
+      "enTitle": "Special DNA test could help find cause of epilepsy in many babies with the disorder, study finds",
+      "url": "https://www.livescience.com/health/genetics/special-dna-test-could-help-find-cause-of-epilepsy-in-many-babies-with-the-disorder-study-finds",
+      "date": "2026/12/11 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "チェコ共和国で、カール大帝による9世紀のボヘミア侵攻の貴重な痕跡が発見された。",
+      "enTitle": "Rare traces of Charlemagne's ninth-century invasions of Bohemia discovered in Czech Republic",
+      "url": "https://www.livescience.com/archaeology/rare-traces-of-charlemagnes-ninth-century-invasions-of-bohemia-discovered-in-czech-republic",
+      "date": "2026/12/11 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "ザトウクジラは、巨大なヒレを放熱器として利用し、体温の上昇を防いでいる。",
+      "enTitle": "Humpback whales use their huge fins as radiators to avoid overheating",
+      "url": "https://www.newscientist.com/article/2603452-humpback-whales-use-their-huge-fins-as-radiators-to-avoid-overheating/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/11 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "天の川銀河はアンドロメダ銀河と衝突しないかもしれない。",
+      "enTitle": "The Milky Way might not collide with the Andromeda galaxy, after all",
+      "url": "https://www.newscientist.com/article/2603862-the-milky-way-might-not-collide-with-the-andromeda-galaxy-after-all/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/11 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "暗号化へのリスクを理由に、オープンなAIモデルが違法化される可能性はあるのだろうか？",
+      "enTitle": "Could open AI models be made illegal due to the risks to cryptography?",
+      "url": "https://www.newscientist.com/article/2603997-could-open-ai-models-be-made-illegal-due-to-the-risks-to-cryptography/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/11 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "複数の政府訴訟に直面した怪しい仮想通貨カジノが閉鎖、これはPolymarketの将来を暗示する兆候となるかもしれない",
+      "enTitle": "Shady Crypto Casino Closes Up Shop After Facing Multiple Government Lawsuits, in a Sign of What Could Lie Ahead for Polymarket",
+      "url": "https://futurism.com/future-society/crypto-casino-closes-lawsuits-polymarket",
+      "date": "2026/12/11 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "Nvidia、経営難に直面する中、またもや新たなスキャンダルに見舞われる",
+      "enTitle": "Nvidia Now Has ANOTHER Scandal in the Face of Its Ballooning Troubles",
+      "url": "https://futurism.com/artificial-intelligence/nvidia-another-scandal-ballooning",
+      "date": "2026/12/11 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "ペンタゴンがハッキングされた",
+      "enTitle": "The Pentagon Has Been Hacked",
+      "url": "https://futurism.com/future-society/pentagon-cyber-command-hacked",
+      "date": "2026/12/11 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "NASAの宇宙ステーション研究は、将来の月面・火星インフラ整備を促進する",
+      "enTitle": "NASA's space station research advances future moon, Mars infrastructure",
+      "url": "https://phys.org/news/2026-12-nasa-space-station-advances-future.html",
+      "date": "2026/12/11 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "NASAのIMAPが注目を集め、太陽圏の新たな構造を明らかにする",
+      "enTitle": "NASA's IMAP takes its turn in the spotlight, reveals new structures in the heliosphere",
+      "url": "https://phys.org/news/2026-12-nasa-imap-spotlight-reveals-heliosphere.html",
+      "date": "2026/12/11 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "電子顕微鏡観察により、キラル金ナノ粒子上に螺旋状の溝がどのように形成されるかが明らかになった。",
+      "enTitle": "Electron microscopy reveals how spiral grooves emerge on chiral gold nanoparticles",
+      "url": "https://phys.org/news/2026-12-electron-microscopy-reveals-spiral-grooves.html",
+      "date": "2026/12/11 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "ウィスコンシン州フレドニアにあるストーニーヒル・スクール",
+      "enTitle": "Stoney Hill School in Fredonia, Wisconsin",
+      "url": "https://www.atlasobscura.com/places/stoney-hill-school",
+      "date": "2026/12/11 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "ネバダ州リノにあるライトサーカス・ネバダ・ネオンミュージアム",
+      "enTitle": "Light Circus Nevada Neon Museum in Reno, Nevada",
+      "url": "https://www.atlasobscura.com/places/light-circus-nevada-neon-museum",
+      "date": "2026/12/11 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "クロアチア、マリヤ・ビストリツァのマリヤ・ビストリツァの黒い聖母",
+      "enTitle": "The Black Madonna of Marija Bistrica in Marija Bistrica, Croatia",
+      "url": "https://www.atlasobscura.com/places/the-black-madonna-of-marija-bistrica",
+      "date": "2026/12/11 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "サウジアラビアの考古学者たちが、約7000年前まで遡る、これまで知られている中で最も古い香焚きの証拠を発見した。",
+      "enTitle": "Archaeologists In Saudi Arabia Just Discovered The Oldest-Known Evidence Of Incense Burning — Dating Back Nearly 7,000 Years",
+      "url": "https://allthatsinteresting.com/saudi-arabia-oldest-incense",
+      "date": "2026/12/11 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "普段使っているスマホが面倒な夜のために、NanoPhoneを手に入れよう。今ならたったの84.97ドル！",
+      "enTitle": "Get a NanoPhone for nights when your regular phone is a whole ordeal — just $84.97 right now",
+      "url": "https://boingboing.net/2026/12/10/get-a-nanophone-for-nights-when-your-regular-phone-is-a-whole-ordeal-just-84-97-right-now.html",
+      "date": "2026/12/11 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "『スペースボール2』の予告編が公開された。",
+      "enTitle": "Spaceballs 2 has a teaser trailer",
+      "url": "https://boingboing.net/2026/12/10/spaceballs-2-has-a-teaser-trailer.html",
+      "date": "2026/12/11 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "ソニーは2021年にKOTORのリメイクを発表した。マイクロソフトは予告編をリークしたばかりだ。",
+      "enTitle": "Sony announced the KOTOR remake in 2021. Microsoft just leaked the trailer",
+      "url": "https://boingboing.net/2026/12/10/kotor-remake-trailer-leak-game-awards.html",
+      "date": "2026/12/11 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "ジャッキー・チェンは、ニューヨーク地下鉄襲撃事件後、梁傑才さんの家族に援助を申し出たのか？",
+      "enTitle": "Did Jackie Chan offer to help Liang Jiecai's family after NYC subway attack?",
+      "url": "https://www.snopes.com/fact-check/jackie-chan-liang-jiecai-jacky/",
+      "date": "2026/12/11 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "トランプ大統領は、ニューヨーク地下鉄殺人事件の容疑者の両親を国外追放するよう命じたのか？",
+      "enTitle": "Did Trump order deportations for parents of suspects in NYC subway killing?",
+      "url": "https://www.snopes.com/fact-check/trump-deport-parents-subway/",
+      "date": "2026/12/11 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "コストコではハラール肉を販売しています。それはどういう意味ですか？",
+      "enTitle": "Costco sells halal meat. What does that mean?",
+      "url": "https://www.snopes.com/fact-check/costco-halal-meat/",
+      "date": "2026/12/11 12:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1024,182 +1200,6 @@
       "enTitle": "Why young men reject some misogynistic messages but accept others",
       "url": "https://phys.org/news/2026-12-young-men-misogynistic-messages.html",
       "date": "2026/12/8 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "ポルトガル、ミランダ・ド・ドウロのカパ・デ・ホンラス記念碑",
-      "enTitle": "Monument to the Capa de Honras in Miranda do Douro, Portugal",
-      "url": "https://www.atlasobscura.com/places/monument-to-the-capa-de-honras",
-      "date": "2026/12/8 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "サーカスの見世物小屋からトラファルガー広場まで、カンガルーのボクシング試合を捉えた20枚の衝撃的な写真",
-      "enTitle": "20 Wild Photos Of Kangaroo Boxing Matches, From Circus Sideshows To Trafalgar Square",
-      "url": "https://allthatsinteresting.com/kangaroo-boxing",
-      "date": "2026/12/8 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "USAIDに関する13の噂の真相を解明する",
-      "enTitle": "Uncovering the facts behind 13 USAID rumors",
-      "url": "https://www.snopes.com/collections/usaid-rumors-trump-collection/",
-      "date": "2026/12/8 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "マムダニ市長は、120億ドルの財政赤字にもかかわらず、市役所職員の85万ドルの昇給を承認したのか？",
-      "enTitle": "Did Mamdani approve $850K in raises for City Hall staff despite $12B budget deficit?",
-      "url": "https://www.snopes.com/news/2026/12/07/mamdani-raises-city-hall/",
-      "date": "2026/12/8 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "レーガンはよく「誰でもアメリカ人になれる」と書かれた手紙の話をしていた。彼が言ったのは以下の通りだ。",
-      "enTitle": "Reagan often told story of letter saying anyone can 'become an American.' Here's what he said",
-      "url": "https://www.snopes.com/articles/474557/reagan-become-an-american/",
-      "date": "2026/12/8 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "スタートアップ企業が深海火山から初めて発電に成功",
-      "enTitle": "Startup Generates Electricity From Deep Sea Volcano for the First Time",
-      "url": "https://futurism.com/science-energy/startup-generates-elecricity-deep-sea-volcano",
-      "date": "2026/12/7 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "市マネージャーがChatGPTに「法律違反のように聞こえないように言い換えてください」と促しながら、とびきり面白いことをする",
-      "enTitle": "City Manager Prompts ChatGPT “Reword This Without Sound[ing] Like We Broke the Law” While Doing the Funniest Possible Thing",
-      "url": "https://futurism.com/artificial-intelligence/city-manager-chatgpt-ordinance-draft-ai-chatbot",
-      "date": "2026/12/7 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "中国、AIのずさんな開発に宣戦布告、1年分のマイクロドラマを削除",
-      "enTitle": "China Declares War on AI Slop, Deletes a Year’s Worth of Microdramas",
-      "url": "https://futurism.com/artificial-intelligence/china-removes-ai-microdramas",
-      "date": "2026/12/7 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "AIが警察報告書を作成しているが、研究によると、時間の節約にはならず、レビュー後でも誤りが生じる可能性があることが判明している。",
-      "enTitle": "AI is writing police reports, but studies find it doesn't save time and can introduce errors even when reviewed",
-      "url": "https://phys.org/news/2026-12-ai-police-doesnt-errors.html",
-      "date": "2026/12/7 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "ゾウアザラシの追跡調査によると、鳥類はアザラシのコロニー間で鳥インフルエンザを媒介する可能性が高いことが示唆されている。",
-      "enTitle": "Elephant seal tracking suggests birds are more likely to carry bird flu between seal colonies",
-      "url": "https://phys.org/news/2026-12-elephant-tracking-birds-bird-flu.html",
-      "date": "2026/12/7 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "ガイアは数百万光年離れた銀河の動きを観測する",
-      "enTitle": "Gaia observes the movements of galaxies—millions of light-years away",
-      "url": "https://phys.org/news/2026-12-gaia-movements-galaxies-millions-years.html",
-      "date": "2026/12/7 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Improbable Research",
-      "title": "キャシー・キャスパーが科学者のための豊かで美しい髪のクラブ（LFHCfS）に入会",
-      "enTitle": "Kathi Kasper joins the Luxuriant Flowing Hair Club for Scientists (LFHCfS)",
-      "url": "https://improbable.com/2026/12/06/kathi-kasper-joins-the-luxuriant-flowing-hair-club-for-scientists-lfhcfs/",
-      "date": "2026/12/7 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "史上最も常軌を逸したマフィアのヒットマンたち ― そして彼らにまつわる恐ろしい物語",
-      "enTitle": "The Most Unhinged Mafia Hitmen In History — And The Gruesome Stories Behind Them",
-      "url": "https://allthatsinteresting.com/mafia-hitmen",
-      "date": "2026/12/7 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "この100ドルのSkooveピアノレッスン生涯購読で、ホリデー気分を盛り上げましょう。",
-      "enTitle": "Spread the holiday cheer with this $100 Skoove Piano Lessons lifetime subscription",
-      "url": "https://boingboing.net/2026/12/06/spread-the-holiday-cheer-with-this-100-skoove-piano-lessons-lifetime-subscription.html",
-      "date": "2026/12/7 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "MSペイントで間取り図を作成するのはもうやめましょう。AutoCAD LTが144.97ドルで販売中です。",
-      "enTitle": "Stop drafting floor plans in MS Paint: AutoCAD LT is on sale for $144.97",
-      "url": "https://boingboing.net/2026/12/06/stop-drafting-floor-plans-in-ms-paint-autocad-lt-is-on-sale-for-144-97.html",
-      "date": "2026/12/7 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "トランプ大統領は「エプスタイン」という言葉の使用を禁止する大統領令に署名したのか？",
-      "enTitle": "Did Trump sign executive order banning word 'Epstein'?",
-      "url": "https://www.snopes.com/fact-check/trump-epstein-executive-order/",
-      "date": "2026/12/7 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "Snopesのホリデープレイリスト：クリスマスソングに関する主張の事実確認",
-      "enTitle": "Snopes' holiday playlist: Fact-checking claims about Christmas tunes",
-      "url": "https://www.snopes.com/collections/snopes-holiday-christmas-tunes/",
-      "date": "2026/12/7 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "科学者たちが老化卵子の生存能力を回復させるための分子レベルの「接着剤」を発明",
-      "enTitle": "Scientists invent a molecular 'glue' to help restore viability of aging eggs",
-      "url": "https://www.livescience.com/health/reproductive-health/scientists-invent-a-molecular-glue-to-help-restore-viability-of-aging-eggs",
-      "date": "2026/12/7 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "地球に最も近いブラックホールが、ガイア望遠鏡による天の川銀河の記録的な星図で発見された。",
-      "enTitle": "Closest black hole to Earth uncovered in Gaia telescope's record-breaking map of Milky Way stars",
-      "url": "https://www.livescience.com/space/black-holes/closest-black-hole-to-earth-uncovered-in-record-breaking-map-of-milky-way-stars-space-photo-of-the-week",
-      "date": "2026/12/7 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "天の川銀河にはブラックホールがいくつ存在するのか？",
-      "enTitle": "How many black holes are in the Milky Way?",
-      "url": "https://www.livescience.com/space/black-holes/how-many-black-holes-are-in-the-milky-way",
-      "date": "2026/12/7 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "中国の次世代電動飛行機がワシントンDCを震撼させている",
-      "enTitle": "China’s Next-Gen Electric Airplanes Have Washington DC Trembling",
-      "url": "https://futurism.com/advanced-transport/china-electric-airplanes-aviation-washington",
-      "date": "2026/12/7 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "中国人経営者、AIが全雇用の40％以上を代替すると発言",
-      "enTitle": "Chinese Boss Says AI Will Replace Over 40 Percent of All Jobs",
-      "url": "https://futurism.com/future-society/china-boss-ai-executive-replace-all-jobs",
-      "date": "2026/12/7 0:21"
     }
   ]
 }
