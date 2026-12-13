@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026/12/13 00:22",
+  "updatedAt": "2026/12/13 12:21",
   "items": [
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "AI搭載の配送ロボットに銃器を与えると、恐ろしい行動を引き起こす",
+      "enTitle": "Giving AI Delivery Robots Firearms Results in Terrifying Behavior",
+      "url": "https://futurism.com/artificial-intelligence/giving-ai-delivery-robots-firearms-terrifying-behavior",
+      "date": "2026/12/13 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "OpenAIが水使用量について正直に公表",
+      "enTitle": "OpenAI Comes Clean About Its Water Usage",
+      "url": "https://futurism.com/artificial-intelligence/openai-water-usage-report",
+      "date": "2026/12/13 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "気候危機の深刻化に伴い、作物の不作が深刻化している。",
+      "enTitle": "Crops Are Failing as the Climate Crisis Intensifies",
+      "url": "https://futurism.com/science-energy/crops-failing-climate-crisis-low-yields",
+      "date": "2026/12/13 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "偽情報が気候変動対策を遅らせている。大学はどのようにしてこれに対抗できるのか？",
+      "enTitle": "Disinformation is delaying climate action. How can universities help fight back?",
+      "url": "https://phys.org/news/2026-12-disinformation-delaying-climate-action-universities.html",
+      "date": "2026/12/13 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "そっくりなカエルが、それぞれ異なる進化上の起源を明らかに",
+      "enTitle": "Doppelgänger frogs reveal separate evolutionary origins",
+      "url": "https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html",
+      "date": "2026/12/13 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "新しいバイオセンサーは数百万羽の鳥を救い、鳥インフルエンザの動物から人間への感染拡大を阻止する可能性がある。",
+      "enTitle": "New biosensor could save millions of birds and halt the animal-to-human spread of avian influenza",
+      "url": "https://phys.org/news/2026-12-biosensor-millions-birds-halt-animal.html",
+      "date": "2026/12/13 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "Surfshark VPNの3年間サブスクリプション（通常430ドル）が、本日限り84ドル！",
+      "enTitle": "Surfshark VPN's $430 3-year subscription is only $84 today",
+      "url": "https://boingboing.net/2026/12/12/surfshark-vpns-430-3-year-subscription-is-only-84-today.html",
+      "date": "2026/12/13 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "Nature's Ownのパンはスポンジのように使えるのか？その主張を検証してみた。",
+      "enTitle": "Can Nature's Own bread work as a sponge? We put claim to the test",
+      "url": "https://www.snopes.com/fact-check/natures-own-bread-sponge/",
+      "date": "2026/12/13 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "麻疹に関する5つの主張とその誤り",
+      "enTitle": "5 claims about measles, debunked",
+      "url": "https://www.snopes.com/collections/5-claims-about-measles-debunked/",
+      "date": "2026/12/13 12:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1127,78 +1199,6 @@
       "title": "科学者たちが、体内でアルコールを分解するのを助ける小さな錠剤を発表した。彼らはそれを「禁酒回復用電気カプセル」と呼んでいる。",
       "enTitle": "Scientists unveil a tiny pill that helps the body break down booze — they call it a 'sober-recovery electrocapsule'",
       "url": "https://www.livescience.com/health/medicine-drugs/scientists-invent-an-experimental-pill-that-breaks-down-alcohol-in-the-body",
-      "date": "2026/12/9 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "ペリジョーブのような新型コロナウイルス変異株は、持続感染者の間で出現する。",
-      "enTitle": "Covid variants like perijove emerge in people with persistent infections",
-      "url": "https://www.newscientist.com/article/2603239-covid-variants-like-perijove-emerge-in-people-with-persistent-infections/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/9 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "人工的な冬眠は脳を「再起動」させ、てんかん発作を予防する可能性がある",
-      "enTitle": "Artificial hibernation could ‘reboot’ the brain to prevent epilepsy",
-      "url": "https://www.newscientist.com/article/2603288-artificial-hibernation-could-reboot-the-brain-to-prevent-epilepsy/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/9 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "数学者が、キャリアを決定づける8つのAI支援ソリューションを報告",
-      "enTitle": "Mathematician reports eight ‘career-defining’ AI-assisted solutions",
-      "url": "https://www.newscientist.com/article/2603171-mathematician-reports-eight-career-defining-ai-assisted-solutions/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/9 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "新興企業がスペリオル湖に軍事攻撃ドローンを発射するという奇妙な計画を発表",
-      "enTitle": "Startup Announces Bizarre Plan to Launch Military Attack Drones Into Lake Superior",
-      "url": "https://futurism.com/robots-and-machines/startup-announces-plan-military-drones-lake-superior",
-      "date": "2026/12/9 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "富の格差がアメリカ史上最悪の水準に達する",
-      "enTitle": "Wealth Inequality Hits Worst Point in American History",
-      "url": "https://futurism.com/future-society/wealth-inequality-american-history-tech-billionaires",
-      "date": "2026/12/9 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "トランプ氏のTruth Socialはビットコインに関して驚くほど悪い賭けをした",
-      "enTitle": "Trump’s Truth Social Made a Staggeringly Bad Bet on Bitcoin",
-      "url": "https://futurism.com/future-society/trumps-truth-social-made-a-staggeringly-bad-bet-on-bitcoin",
-      "date": "2026/12/9 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "エルニーニョ現象が猛威を振るっているのに、なぜオーストラリアはこんなに雨が多いのでしょうか？",
-      "enTitle": "We're in an intense El Niño—so why has Australia been so rainy?",
-      "url": "https://phys.org/news/2026-12-intense-el-nio-australia-rainy.html",
-      "date": "2026/12/9 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "クリーンテクノロジーがほとんどの国で労働者一人当たりの排出量を削減できていない理由",
-      "enTitle": "Why cleaner technology hasn't cut emissions per worker in most countries",
-      "url": "https://phys.org/news/2026-12-cleaner-technology-hasnt-emissions-worker.html",
-      "date": "2026/12/9 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "研究者たちは、農薬への依存から脱却する方法を提案している。",
-      "enTitle": "Researchers propose ways to move away from pesticide dependency",
-      "url": "https://phys.org/news/2026-12-ways-pesticide.html",
       "date": "2026/12/9 12:21"
     }
   ]
