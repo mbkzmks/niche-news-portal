@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026/12/13 12:21",
+  "updatedAt": "2026/12/14 00:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "アルバート・アインシュタインは、現実の本質をめぐるニールス・ボーアとの戦いで、いかにしてキャリア最大の敗北を喫したのか。",
+      "enTitle": "How Albert Einstein lost the biggest fight of his career to Neils Bohr — over the nature of reality",
+      "url": "https://www.livescience.com/health/how-albert-einstein-lost-the-biggest-fight-of-his-career-to-neils-bohr-over-the-nature-of-reality",
+      "date": "2026/12/14 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "NASAのローマ望遠鏡は、この星がちりばめられた画像から10万個の新しい惑星を発見する可能性がある。",
+      "enTitle": "NASA's Roman telescope could find 100,000 new planets in this star-studded image",
+      "url": "https://www.livescience.com/space/astronomy/nasas-roman-telescope-could-find-100-000-new-planets-in-this-star-studded-image-space-photo-of-the-week",
+      "date": "2026/12/14 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "ふたご座流星群が月明かりのない夜空でピークを迎える：1時間に最大120個もの流れ星を見つける方法",
+      "enTitle": "Geminid meteor shower peaks under moonless skies: How to spot up to 120 shooting stars per hour",
+      "url": "https://www.livescience.com/space/meteoroids/geminid-meteor-shower-peaks-under-moonless-skies-how-to-spot-up-to-120-shooting-stars-per-hour",
+      "date": "2026/12/14 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "ボリビアの道路で、珍しい新種のネコが野良猫と間違えられた。",
+      "enTitle": "Extraordinary new cat species was mistaken as a stray on Bolivian road",
+      "url": "https://www.newscientist.com/article/2598235-see-some-of-the-incredible-species-that-were-new-to-science-in-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/14 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "「放火犯から消火器を買うようなものだ」：銀行は、暗号化を破ろうとするAI企業に激怒",
+      "enTitle": "“Buying a Fire Extinguisher From the Arsonists”: Banks Furious at AI Companies Working to Shred Their Encryption",
+      "url": "https://futurism.com/artificial-intelligence/banks-furious-ai-companies-shred-encryption",
+      "date": "2026/12/14 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "ダンキンが宇宙に向けてドーナツフランチャイズの開業方法を指示するメッセージを発信。科学者たちは懸念を表明している。",
+      "enTitle": "Dunkin’ Is Blasting a Message to the Stars Giving Aliens Instructions for Opening a Donut Franchise. Scientists Have Concerns.",
+      "url": "https://futurism.com/space/dunkin-donuts-message-aliens",
+      "date": "2026/12/14 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "科学者たちが、人間の細胞が放送されたメッセージを受信して​​いる証拠を発見",
+      "enTitle": "Scientists Find Evidence That Human Cells Are Tuning Into Broadcasted Messages",
+      "url": "https://futurism.com/science-energy/scientists-research-evidence-human-cells-radio-waves",
+      "date": "2026/12/14 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "異例のガンマ線バーストが、長時間のバーストと短時間のバーストの区別を覆す",
+      "enTitle": "An unusual gamma-ray burst challenges the distinction between long and short bursts",
+      "url": "https://phys.org/news/2026-12-unusual-gamma-ray-distinction-short.html",
+      "date": "2026/12/14 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "エルニーニョ現象による重く湿った雪は危険な雪崩を引き起こす可能性がある――雪の科学者がその理由を解説し、スキーヤーのための安全対策も紹介する。",
+      "enTitle": "El Niño's heavy, wet snow can trigger dangerous avalanches—a snow scientist explains why, with safety tips for skiers",
+      "url": "https://phys.org/news/2026-12-el-nio-heavy-trigger-dangerous.html",
+      "date": "2026/12/14 0:21"
+    },
     {
       "category": "科学",
       "source": "Futurism",
@@ -1128,78 +1200,6 @@
       "enTitle": "Twin Champa Towers (Tháp Đôi) in Quy Nhon, Vietnam",
       "url": "https://www.atlasobscura.com/places/twin-champa-towers-thap-doi",
       "date": "2026/12/10 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "学校では習わなかった、知られざる公民権運動の指導者9人",
-      "enTitle": "9 Unsung Civil Rights Leaders That You Didn’t Learn About In School",
-      "url": "https://allthatsinteresting.com/civil-rights-leaders",
-      "date": "2026/12/10 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "コナンを初めて登場させたパルプ雑誌が10万9800ドルで落札された。",
-      "enTitle": "The pulp magazine that introduced Conan just sold for $109,800",
-      "url": "https://boingboing.net/2026/12/09/heritage-conan-tarzan-pulps.html",
-      "date": "2026/12/10 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "ECコミックスの歴代表紙すべてを収録した2巻セット",
-      "enTitle": "Every EC comic book cover ever in this 2-volume set",
-      "url": "https://boingboing.net/2026/12/09/ec-crypt-of-covers.html",
-      "date": "2026/12/10 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "世界最小のタコベルがサンディエゴの駐車場に電気設備ボックスを隠している",
-      "enTitle": "The world's tiniest Taco Bell hides a utility box in a San Diego parking lot",
-      "url": "https://boingboing.net/2026/12/09/tiniest-taco-bell-san-diego.html",
-      "date": "2026/12/10 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "「Whamageddon」を演奏することは、慈善団体に悪影響を与えるのか？",
-      "enTitle": "Does playing 'Whamageddon' harm charities?",
-      "url": "https://www.snopes.com/fact-check/last-christmas-charities-whamageddon/",
-      "date": "2026/12/10 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "ケネディセンターに関する13の噂を調査",
-      "enTitle": "13 rumors about the Kennedy Center, investigated",
-      "url": "https://www.snopes.com/collections/kennedy-center-rumors/",
-      "date": "2026/12/10 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "深海に生息する「黒い悪魔」アンコウが獲物をむさぼり食う様子を捉えた、世界初公開の映像をご覧ください。",
-      "enTitle": "Watch a deep-sea 'black devil' anglerfish slurp up its prey in first-of-its-kind footage",
-      "url": "https://www.livescience.com/animals/fish/watch-a-deep-sea-black-devil-anglerfish-slurp-up-its-prey-in-first-of-its-kind-footage",
-      "date": "2026/12/9 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "NASAの探査機エウロパ・クリッパーが地球への最後のフライバイを行い、2030年の木星到着が確定した。",
-      "enTitle": "NASA's Europa Clipper spacecraft makes final flyby of Earth, locking in 2030 arrival at Jupiter",
-      "url": "https://www.livescience.com/space/jupiter/nasas-europa-clipper-spacecraft-makes-final-flyby-of-earth-locking-in-2030-arrival-at-jupiter",
-      "date": "2026/12/9 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "科学者たちが、体内でアルコールを分解するのを助ける小さな錠剤を発表した。彼らはそれを「禁酒回復用電気カプセル」と呼んでいる。",
-      "enTitle": "Scientists unveil a tiny pill that helps the body break down booze — they call it a 'sober-recovery electrocapsule'",
-      "url": "https://www.livescience.com/health/medicine-drugs/scientists-invent-an-experimental-pill-that-breaks-down-alcohol-in-the-body",
-      "date": "2026/12/9 12:21"
     }
   ]
 }
