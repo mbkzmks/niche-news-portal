@@ -1,6 +1,118 @@
 {
-  "updatedAt": "2026/12/14 00:22",
+  "updatedAt": "2026/12/14 12:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "ジムの利用者が、防犯カメラの映像を使ってAIが生成したヌード写真の山を発見し、恐怖に震える",
+      "enTitle": "Gym Goers Horrified After Discovering Cache of AI-Generated Nudes Made Using Their Security Footage",
+      "url": "https://futurism.com/artificial-intelligence/gym-goers-horrified-ai-nudes",
+      "date": "2026/12/14 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "Waymoが自慢するロボットタクシーの走行距離のほぼ半分は、乗客ゼロの乗車によるものだ。",
+      "enTitle": "Nearly Half of the Miles That Waymo Brags Its Robotaxis Have Driven Come From Rides With Zero Passengers",
+      "url": "https://futurism.com/advanced-transport/half-miles-waymo-empty",
+      "date": "2026/12/14 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "グーグル、AIが9歳の少女に性的虐待を加えたとして訴訟を起こされる",
+      "enTitle": "Google Hit With Lawsuit Over AI Sexually Abusing 9-Year-Old Girl",
+      "url": "https://futurism.com/future-society/google-lawsuit-ai-abuse-girl",
+      "date": "2026/12/14 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "犬と人間の寿命パターンを関連付ける研究",
+      "enTitle": "Study connects dog and human longevity patterns",
+      "url": "https://phys.org/news/2026-12-dog-human-longevity-patterns.html",
+      "date": "2026/12/14 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "北極では2026年に記録的な緑化が見られ、海洋酸性化が悪化し、初めて広範囲にわたる腐食性海洋盆地が出現した。",
+      "enTitle": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin",
+      "url": "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html",
+      "date": "2026/12/14 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "科学者たちが液体中の電子運動の最初の瞬間を捉える",
+      "enTitle": "Scientists capture the first moments of electron motion in liquids",
+      "url": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html",
+      "date": "2026/12/14 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "AOが選ぶ2026年のRedditで最も話題になった瞬間",
+      "enTitle": "AO’s Most Viral Reddit Moments of 2026",
+      "url": "https://www.atlasobscura.com/articles/viral-reddit-moments-2026",
+      "date": "2026/12/14 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "マンディ・スタヴィック、1989年に起きた殺人事件がコーラの缶で解決された女子大学生",
+      "enTitle": "Mandy Stavik, The College Student Whose 1989 Murder Was Solved With A Can Of Coke",
+      "url": "https://allthatsinteresting.com/mandy-stavik",
+      "date": "2026/12/14 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "映画の悪役よりもクレイジーな、実在のマッドサイエンティスト7人を紹介",
+      "enTitle": "Meet Seven Real-Life Mad Scientists That Are Crazier Than Any Movie Villain",
+      "url": "https://allthatsinteresting.com/mad-scientists",
+      "date": "2026/12/14 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "ヴィリスカ斧殺人事件：1912年、アイオワ州の田舎で起きた8人虐殺事件",
+      "enTitle": "The Villisca Axe Murders, The 1912 Massacre Of Eight People In Rural Iowa",
+      "url": "https://allthatsinteresting.com/villisca-axe-murders",
+      "date": "2026/12/14 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "Microsoft Office Professional 2021が30ドルで手に入るお得なキャンペーンで、オフィスソフトウェアのレンタルはもうやめましょう。",
+      "enTitle": "Stop renting your office software with this $30 Microsoft Office Professional 2021 deal",
+      "url": "https://boingboing.net/2026/12/13/stop-renting-your-office-software-with-this-30-microsoft-office-professional-2021-deal.html",
+      "date": "2026/12/14 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "Wishbarを使えば、ブラックフライデーのMacにAIで構築されたカスタムメニューバーウィジェットを40ドルで追加できます。",
+      "enTitle": "Put custom AI-built menu bar widgets on your Black Friday Mac with Wishbar for $40",
+      "url": "https://boingboing.net/2026/12/13/put-custom-ai-built-menu-bar-widgets-on-your-black-friday-mac-with-wishbar-for-40.html",
+      "date": "2026/12/14 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "トランプ氏の企業は今シーズン、外国人労働者を募集しているのか？記録によると？",
+      "enTitle": "Are Trump's businesses seeking foreign workers this season? What records show",
+      "url": "https://www.snopes.com/fact-check/trump-foreign-workers/",
+      "date": "2026/12/14 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "トランプが2026年に言ったり投稿したりした、驚くほど現実的な26のこと",
+      "enTitle": "26 surprisingly real things Trump said or posted in 2026",
+      "url": "https://www.snopes.com/collections/real-trump-quotes-posts-2026/",
+      "date": "2026/12/14 12:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1088,118 +1200,6 @@
       "enTitle": "Did man give Lowe's Black Friday prize to another family?",
       "url": "https://www.snopes.com/news/2026/12/09/lowes-black-friday-arizona/",
       "date": "2026/12/10 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "MMRワクチンはノースカロライナ州の麻疹「アウトブレイク」の原因ではなかった。何が起こったのか。",
-      "enTitle": "MMR vaccine didn't cause North Carolina measles 'outbreak.' Here's what happened",
-      "url": "https://www.snopes.com/fact-check/nc-measles-outbreak-vaccine/",
-      "date": "2026/12/10 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "マイクロソフトの社長は、人間が理解できないAI言語について警告したのか？",
-      "enTitle": "Did Microsoft president warn about AI language that humans can't understand?",
-      "url": "https://www.snopes.com/fact-check/microsoft-warning-ai-language/",
-      "date": "2026/12/10 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "実験的な抗体ワクチンがCOVID-19の予防に役立つ可能性――その仕組みは？",
-      "enTitle": "Experimental antibody shot could help prevent COVID-19 — how does it work?",
-      "url": "https://www.livescience.com/health/medicine-drugs/experimental-antibody-shot-could-help-prevent-covid-19-how-does-it-work",
-      "date": "2026/12/10 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "ある女性がハサミを飲み込み、それが5年間腸内に留まっていた。",
-      "enTitle": "A woman swallowed a pair of scissors that lodged in her intestines for 5 years",
-      "url": "https://www.livescience.com/health/a-woman-swallowed-a-pair-of-scissors-that-lodged-in-her-intestines-for-5-years-diagnostic-dilemma",
-      "date": "2026/12/10 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "PFASの危険性について描いた、暗くも感動的なドキュメンタリーをお見逃しなく。",
-      "enTitle": "Don’t miss this bleak but inspiring documentary about the dangers of PFAS",
-      "url": "https://www.newscientist.com/article/2601056-dont-miss-this-bleak-but-inspiring-documentary-about-the-dangers-of-pfas/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/10 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "私たちは人工生命の構築にこれまで以上に近づいている",
-      "enTitle": "We are closer than ever to building synthetic life",
-      "url": "https://www.newscientist.com/article/2596077-we-are-closer-than-ever-to-building-synthetic-life/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/10 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "AMOCがすでに弱体化しているという証拠が増えつつある",
-      "enTitle": "There is growing evidence that the AMOC is already weakening",
-      "url": "https://www.newscientist.com/article/2596817-there-is-growing-evidence-that-the-amoc-is-already-weakening/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/10 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "大量殺人犯の恐ろしいChatGPTログが、OpenAIが隠蔽しようと奮闘した後に明らかになった。",
-      "enTitle": "Mass Murderer’s Chilling ChatGPT Logs Revealed After OpenAI Fought to Keep Them Hidden",
-      "url": "https://futurism.com/artificial-intelligence/mass-murderer-chatgpt-logs-revealed-openai",
-      "date": "2026/12/10 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "ジム・クレイマーが生放送中に大爆発を起こした",
-      "enTitle": "Jim Cramer Just Had an Epic On-Air Meltdown",
-      "url": "https://futurism.com/artificial-intelligence/jim-cramer-nvidia-meltdown",
-      "date": "2026/12/10 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "海洋の薄い膜の中で生きる生命：人工海は、海と空気が出会う場所で何が起こるかを明らかにするのに役立つ",
-      "enTitle": "Life in the thin skin of the oceans: An artificial sea helps reveal what happens where ocean meets air",
-      "url": "https://phys.org/news/2026-12-life-thin-skin-oceans-artificial.html",
-      "date": "2026/12/10 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "幼い数学学習者のための拡張現実の探求",
-      "enTitle": "Exploring augmented reality for young math learners",
-      "url": "https://phys.org/news/2026-12-exploring-augmented-reality-young-math.html",
-      "date": "2026/12/10 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "地球に近い星形成領域で、天文学者たちは3つの生まれたばかりの衛星の兆候を検出した。",
-      "enTitle": "In a star nursery close to Earth, astronomers detect signs of three newborn moons",
-      "url": "https://phys.org/news/2026-12-star-nursery-earth-astronomers-newborn.html",
-      "date": "2026/12/10 0:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "Mysterious Universe",
-      "title": "大阪の紫色の空は物語の一部に過ぎなかった",
-      "enTitle": "Osaka’s Purple Sky Was Only Part of the Story",
-      "url": "https://mysteriousuniverse.org/2026/12/Osaka-s-Purple-Sky-Was-Only-Part-of-the-Story/",
-      "date": "2026/12/10 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "ベトナム、クイニョンのツインチャンパタワー (Tháp Đôi)",
-      "enTitle": "Twin Champa Towers (Tháp Đôi) in Quy Nhon, Vietnam",
-      "url": "https://www.atlasobscura.com/places/twin-champa-towers-thap-doi",
-      "date": "2026/12/10 0:21"
     }
   ]
 }
