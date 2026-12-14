@@ -1,6 +1,110 @@
 {
-  "updatedAt": "2026/12/14 12:22",
+  "updatedAt": "2026/12/15 00:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "自動スパゲッティフォーク？遠心分離式分娩装置？これらの発明品が設計図から実用化されなかったのも無理はない。",
+      "enTitle": "An automated spaghetti fork? A centrifugal birthing device? No wonder these inventions never made it off the drawing board",
+      "url": "https://www.livescience.com/technology/engineering/the-black-book-interview",
+      "date": "2026/12/15 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "グスタフソンのそり：バイキングの女王にふさわしい、1200年前の荘厳な雪上交通手段",
+      "enTitle": "Gustafson's sleigh: 1,200-year-old majestic snow transportation fit for a Viking queen",
+      "url": "https://www.livescience.com/archaeology/vikings/gustafsons-sleigh-1-200-year-old-majestic-snow-transportation-fit-for-a-viking-queen",
+      "date": "2026/12/15 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "ガラスと液体の水はなぜ透明なのか？",
+      "enTitle": "Why are glass and liquid water transparent?",
+      "url": "https://www.livescience.com/chemistry/why-are-glass-and-liquid-water-transparent",
+      "date": "2026/12/15 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "失われた世界ジーランディアでは、小惑星衝突後も恐竜が繁栄していた。",
+      "enTitle": "In the lost world of Zealandia, dinosaurs thrived long after the asteroid impact",
+      "url": "https://www.newscientist.com/article/2593174-in-the-lost-world-of-zealandia-dinosaurs-thrived-long-after-the-asteroid-impact/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/15 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "キム・スタンリー・ロビンソンが2033年の南極大陸を想像する",
+      "enTitle": "Kim Stanley Robinson imagines Antarctica in 2033",
+      "url": "https://www.newscientist.com/article/2601200-kim-stanley-robinson-imagines-antarctica-in-2033/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/15 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "キム・スタンリー・ロビンソンが語る、今世紀における南極の重要な役割",
+      "enTitle": "Kim Stanley Robinson on Antarctica’s crucial role this century",
+      "url": "https://www.newscientist.com/article/2600325-kim-stanley-robinson-on-antarcticas-crucial-role-this-century/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/15 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "OpenAIの第4四半期の収益は惨憺たる結果だった",
+      "enTitle": "OpenAI’s Fourth-Quarter Revenue Is a Disaster",
+      "url": "https://futurism.com/artificial-intelligence/openai-fourth-quarter-revenue-disaster",
+      "date": "2026/12/15 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "クリスマス野菜に新しい遺伝子が必要な理由",
+      "enTitle": "Why Christmas vegetables need new genes",
+      "url": "https://phys.org/news/2026-12-christmas-vegetables-genes.html",
+      "date": "2026/12/15 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "顔を作る：ビタミンAシグナル伝達が顔の発達をどのように導くか",
+      "enTitle": "Making faces: How vitamin A signaling guides facial development",
+      "url": "https://phys.org/news/2026-12-vitamin-facial.html",
+      "date": "2026/12/15 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "ロマンティックコメディから心理スリラーまで、映画の選択は性格特性を反映する",
+      "enTitle": "From rom-coms to psychological thrillers, movie choices reflect personality traits",
+      "url": "https://phys.org/news/2026-12-rom-coms-psychological-thrillers-movie.html",
+      "date": "2026/12/15 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "バーモント州ウッドストックにある歴史的なタフツビル屋根付き橋",
+      "enTitle": "Historic Taftsville Covered Bridge in Woodstock, Vermont",
+      "url": "https://www.atlasobscura.com/places/historic-taftsville-covered-bridge",
+      "date": "2026/12/15 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "マーゴット・ロビーは映画『バービー』の収益でコーヒーショップを購入し、困っている人々のための無料カフェにしたのだろうか？",
+      "enTitle": "Did Margot Robbie use 'Barbie' earnings to buy coffee shop, make it free cafe for people in need?",
+      "url": "https://www.snopes.com/fact-check/margot-robbie-coffee-shop-cafe/",
+      "date": "2026/12/15 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "ジェフリー・エプスタインは、噂されている写真とは異なり、テルアビブを歩き回っているわけではない。",
+      "enTitle": "Jeffrey Epstein isn't walking around Tel Aviv, despite purported images",
+      "url": "https://www.snopes.com/fact-check/epstein-tel-aviv-fake/",
+      "date": "2026/12/15 0:21"
+    },
     {
       "category": "科学",
       "source": "Futurism",
@@ -1095,110 +1199,6 @@
       "title": "Amazonの配送ロボットがトラックに戻る方法、あなたは絶対に想像もつかないでしょう",
       "enTitle": "You Will Never Guess How Amazon’s Delivery Robot Gets Back Inside the Truck",
       "url": "https://futurism.com/future-society/amazon-delivery-robot-back-inside-truck",
-      "date": "2026/12/10 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "世論調査によると、アメリカ人は年々AIを嫌悪する傾向が強まっている。",
-      "enTitle": "Polling Shows That Americans Despise AI More With Every Passing Year",
-      "url": "https://futurism.com/artificial-intelligence/polling-americans-ai-survey-despise",
-      "date": "2026/12/10 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "MITの論文によると、AIは確かに雇用市場を破壊しているが、それは考えうる限り最も愚かな方法である。",
-      "enTitle": "MIT Paper Finds That Yes, AI Is Destroying the Job Market, in the Dumbest Way Possible",
-      "url": "https://futurism.com/artificial-intelligence/mit-study-ai-job-market-hiring",
-      "date": "2026/12/10 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "知識のギャップは自然保護を危うくする可能性がある",
-      "enTitle": "Knowledge gaps may jeopardize nature conservation",
-      "url": "https://phys.org/news/2026-12-knowledge-gaps-jeopardize-nature.html",
-      "date": "2026/12/10 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "研究者らが、おがくずからプラスチック原料を製造する大気圧プロセスを開発",
-      "enTitle": "Researchers develop atmospheric-pressure process to produce plastic feedstock from sawdust",
-      "url": "https://phys.org/news/2026-12-atmospheric-pressure-plastic-feedstock-sawdust.html",
-      "date": "2026/12/10 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "混雑履歴は筋芽細胞における集団力学と筋形成を制御する",
-      "enTitle": "Crowding history controls collective mechanics and muscle formation in myoblasts",
-      "url": "https://phys.org/news/2026-12-crowding-history-mechanics-muscle-formation.html",
-      "date": "2026/12/10 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "ノースカロライナ州チャペルヒルにあるストーンノールヘンジ",
-      "enTitle": "Stone Knoll Henge in Chapel Hill, North Carolina",
-      "url": "https://www.atlasobscura.com/places/stone-knoll-henge",
-      "date": "2026/12/10 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "「血塗られたカンザス」の悲惨な歴史：準州を奴隷州にするための7年間にわたる闘い",
-      "enTitle": "The Grim History Of ‘Bleeding Kansas,’ The Seven-Year Fight To Make The Territory A Slave State",
-      "url": "https://allthatsinteresting.com/bleeding-kansas",
-      "date": "2026/12/10 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "ジョン・クインシー・アダムズの子孫の一人が屋根裏部屋を整理していたところ、1843年に撮影された、これまで知られていなかったアダムズの写真を発見した。",
-      "enTitle": "One Of John Quincy Adams’ Descendants Was Going Through Her Attic When She Found A Previously-Unknown Photo Of Him From 1843",
-      "url": "https://allthatsinteresting.com/john-quincy-adams-1843-daguerreotype-discovered",
-      "date": "2026/12/10 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "ジョージア州の高校教師、タラ・グリンステッドの失踪事件は、10年以上も未解決のままだった。",
-      "enTitle": "The Haunting Story Of Tara Grinstead, The Georgia High School Teacher Whose Disappearance Went Unsolved For More Than A Decade",
-      "url": "https://allthatsinteresting.com/tara-grinstead",
-      "date": "2026/12/10 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "みすぼらしいキッチンナイフはもうおしまい！この110ドルのシェフナイフセットで、キッチンナイフを一掃しましょう。",
-      "enTitle": "Give your sad kitchen knives the boot with this $110 chef's knife set",
-      "url": "https://boingboing.net/2026/12/09/give-your-sad-kitchen-knives-the-boot-with-this-110-chefs-knife-set.html",
-      "date": "2026/12/10 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "ロサンゼルス市議会議員が公共公園への人工芝設置を承認したが、その件について有権者と面会することを拒否している。",
-      "enTitle": "A Los Angeles City Councilmember greenlit astroturfing a public park and won't meet with her constituents about it",
-      "url": "https://boingboing.net/2026/12/09/la-councilmember-astroturfing-park-turf.html",
-      "date": "2026/12/10 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "ミッチ・マコーネル上院議員の数か月ぶりの上院演説は、彼が生きていることを証明するには至らなかった。",
-      "enTitle": "Mitch McConnell's first Senate speech in months fails to prove he is alive",
-      "url": "https://boingboing.net/2026/12/09/mcconnell-first-senate-speech-thanks-barrasso.html",
-      "date": "2026/12/10 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "その男性はロウズのブラックフライデーの賞品を別の家族に譲ったのか？",
-      "enTitle": "Did man give Lowe's Black Friday prize to another family?",
-      "url": "https://www.snopes.com/news/2026/12/09/lowes-black-friday-arizona/",
       "date": "2026/12/10 12:21"
     }
   ]
