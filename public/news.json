@@ -1,6 +1,166 @@
 {
-  "updatedAt": "2026/12/15 12:23",
+  "updatedAt": "2026/12/16 00:25",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "DNAの発見は、ワトソンとクリックよりも前にロザリンド・フランクリンによってなされた。",
+      "enTitle": "The DNA discovery Rosalind Franklin made before Watson and Crick",
+      "url": "https://www.livescience.com/chemistry/the-dna-discovery-rosalind-franklin-made-before-watson-and-crick",
+      "date": "2026/12/16 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "生と死の狭間にある「黄昏時」に記録された脳波データは、私たちが死ぬときに何が起こるのかについて、より多くのことを明らかにしている。",
+      "enTitle": "Brain recordings captured in the 'twilight' between life and death are revealing more about what happens when we die",
+      "url": "https://www.livescience.com/health/neuroscience/brain-recordings-captured-in-the-twilight-between-life-and-death-are-revealing-more-about-what-happens-when-we-die",
+      "date": "2026/12/16 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "12月のクリスマスイブに見られる「コールドムーン」は、2018年以来最大かつ最も明るいスーパームーンとなる。",
+      "enTitle": "December's Christmas Eve 'Cold Moon' will be the biggest and brightest supermoon since 2018",
+      "url": "https://www.livescience.com/space/the-moon/decembers-full-cold-moon-arrives-just-in-time-for-christmas-how-to-see-the-biggest-and-brightest-supermoon-since-2018",
+      "date": "2026/12/16 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "2026年には、猛暑と連鎖的な災害がますます常態化していった。",
+      "enTitle": "Intense heat and rolling catastrophes became increasingly normal in 2026",
+      "url": "https://www.newscientist.com/article/2604095-intense-heat-and-rolling-catastrophes-became-increasingly-normal-in-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/16 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "チャールズ・ダーウィンのソーホー・クリスマス",
+      "enTitle": "Charles Darwin’s Soho Christmas",
+      "url": "https://www.newscientist.com/article/2588586-charles-darwins-soho-christmas/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/16 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "宇宙で最も小さなものはブラックホールかもしれない",
+      "enTitle": "The smallest thing in the universe could be a black hole",
+      "url": "https://www.newscientist.com/article/2604035-the-smallest-thing-in-the-universe-could-be-a-black-hole/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/16 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "2人の伝説的なAI科学者がステージに上がり、サム・アルトマンとダリオ・アモデイを、テクノロジーを「奪い取り」、自分たちの目的のために歪曲した詐欺師だと徹底的に批判する。",
+      "enTitle": "Two Legendary AI Scientists Go Onstage and Demolish Sam Altman and Dario Amodei as Charlatans Who Have “Grabbed” the Tech and Warped It to Their Own Purposes",
+      "url": "https://futurism.com/artificial-intelligence/legendary-ai-scientists-demolish-amodei-altman",
+      "date": "2026/12/16 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "CNBCは、AI搭載の「スタッフ」1名のみで構成された完全自律型のニュースルームについて言及した。",
+      "enTitle": "CNBC Cites Completely Autonomous Newsroom With a Single AI-Powered “Staff” Member",
+      "url": "https://futurism.com/artificial-intelligence/cnbc-cites-autonomous-newsroom",
+      "date": "2026/12/16 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "マイクロソフトのシステム障害が再び発生し、数百便が欠航となった。",
+      "enTitle": "Hundreds of Flights Cancelled After Yet Another Microsoft Outage",
+      "url": "https://futurism.com/future-society/hundreds-of-flights-cancelled-after-yet-another-microsoft-outage",
+      "date": "2026/12/16 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "ラスベガスの暑さに関する調査で、気温が下がっても必ずしも道路が安全になるとは限らない理由が明らかになった。",
+      "enTitle": "Las Vegas heat study shows why cooler air doesn't always mean safer streets",
+      "url": "https://phys.org/news/2026-12-las-vegas-cooler-air-doesnt.html",
+      "date": "2026/12/16 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "AIエージェントは売上は少ないものの、中国のコールセンターの人員不足を補っている。",
+      "enTitle": "AI agents make fewer sales but fill staffing gaps at a Chinese call center",
+      "url": "https://phys.org/news/2026-12-ai-agents-sales-staffing-gaps.html",
+      "date": "2026/12/16 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "モデルが、オーストラリアの混雑した沿岸沖で驚くべき「海洋気象」活動を明らかにした",
+      "enTitle": "Model reveals surprising 'ocean weather' activity off busy Australian coast",
+      "url": "https://phys.org/news/2026-12-reveals-ocean-weather-busy-australian.html",
+      "date": "2026/12/16 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Improbable Research",
+      "title": "ルベン・ガリード・イセルテが科学者のための豊かで美しい髪のクラブ（LFHCfS）に入会",
+      "enTitle": "Rubén Garrido Yserte joins the Luxuriant Flowing Hair Club for Scientists (LFHCfS)",
+      "url": "https://improbable.com/2026/12/15/ruben-garrido-yserte-joins-the-luxuriant-flowing-hair-club-for-scientists-lfhcfs/",
+      "date": "2026/12/16 0:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Cryptomundo",
+      "title": "グランド・セフト・オート6にビッグフットが登場？🫈🫈🫈🫈🫈🫈",
+      "enTitle": "Bigfoot in Grand Theft Auto 6? 🫈🫈🫈🫈🫈🫈",
+      "url": "https://cryptomundo.com/bigfoot-report/bigfoot-gta6/",
+      "date": "2026/12/16 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "イングランド、ブリストルのワッピング・ワーフ円形床モザイク",
+      "enTitle": "Wapping Wharf Round Floor Mosaics in Bristol, England",
+      "url": "https://www.atlasobscura.com/places/wapping-wharf-round-floor-mosaics",
+      "date": "2026/12/16 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "日本で最も長く未解決の謎の一つとなった世田谷一家殺人事件：四重殺人事件の真相",
+      "enTitle": "Inside The Setagaya Family Murders, The Quadruple Homicide That’s Become One Of Japan’s Most Enduring Mysteries",
+      "url": "https://allthatsinteresting.com/setagaya-family-murders",
+      "date": "2026/12/16 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "ニューロマンサーのティーザー映像がフリーサイド駅に登場",
+      "enTitle": "Neuromancer teaser heads for Freeside station",
+      "url": "https://boingboing.net/2026/12/15/neuromancer-teaser-heads-for-freeside-station.html",
+      "date": "2026/12/16 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "今後予定されている米軍の自動徴兵登録について知っておくべきこと",
+      "enTitle": "What to know about upcoming automatic US military draft registration",
+      "url": "https://www.snopes.com/fact-check/automatic-draft-registration/",
+      "date": "2026/12/16 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "トッド・ブランシュに関する7つの噂の真相を解明する",
+      "enTitle": "Uncovering the facts behind 7 Todd Blanche rumors",
+      "url": "https://www.snopes.com/collections/todd-blanche-claims-collection/",
+      "date": "2026/12/16 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "この画像はホワイトハウス周辺の有刺鉄線フェンスを写したものか？真実はこうだ",
+      "enTitle": "Does image show real barbed wire fence around White House? Here's the truth",
+      "url": "https://www.snopes.com/fact-check/white-house-barbed-wire-fence/",
+      "date": "2026/12/16 0:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1040,166 +1200,6 @@
       "enTitle": "8 claims we've fact-checked about Christmas at the White House",
       "url": "https://www.snopes.com/collections/white-house-christmas-claims/",
       "date": "2026/12/12 0:22"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "NASAは太陽系の端に未知の構造物を発見した可能性がある。",
-      "enTitle": "NASA may have just discovered an unknown structure at the edge of the solar system",
-      "url": "https://www.livescience.com/space/astronomy/nasa-may-have-just-discovered-an-unknown-structure-at-the-edge-of-the-solar-system-and-its-protecting-us-from-deep-space",
-      "date": "2026/12/11 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "特殊なDNA検査によって、てんかんを患う多くの乳児のてんかんの原因を特定できる可能性があることが研究で判明",
-      "enTitle": "Special DNA test could help find cause of epilepsy in many babies with the disorder, study finds",
-      "url": "https://www.livescience.com/health/genetics/special-dna-test-could-help-find-cause-of-epilepsy-in-many-babies-with-the-disorder-study-finds",
-      "date": "2026/12/11 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "チェコ共和国で、カール大帝による9世紀のボヘミア侵攻の貴重な痕跡が発見された。",
-      "enTitle": "Rare traces of Charlemagne's ninth-century invasions of Bohemia discovered in Czech Republic",
-      "url": "https://www.livescience.com/archaeology/rare-traces-of-charlemagnes-ninth-century-invasions-of-bohemia-discovered-in-czech-republic",
-      "date": "2026/12/11 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "ザトウクジラは、巨大なヒレを放熱器として利用し、体温の上昇を防いでいる。",
-      "enTitle": "Humpback whales use their huge fins as radiators to avoid overheating",
-      "url": "https://www.newscientist.com/article/2603452-humpback-whales-use-their-huge-fins-as-radiators-to-avoid-overheating/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/11 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "天の川銀河はアンドロメダ銀河と衝突しないかもしれない。",
-      "enTitle": "The Milky Way might not collide with the Andromeda galaxy, after all",
-      "url": "https://www.newscientist.com/article/2603862-the-milky-way-might-not-collide-with-the-andromeda-galaxy-after-all/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/11 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "暗号化へのリスクを理由に、オープンなAIモデルが違法化される可能性はあるのだろうか？",
-      "enTitle": "Could open AI models be made illegal due to the risks to cryptography?",
-      "url": "https://www.newscientist.com/article/2603997-could-open-ai-models-be-made-illegal-due-to-the-risks-to-cryptography/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/11 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "複数の政府訴訟に直面した怪しい仮想通貨カジノが閉鎖、これはPolymarketの将来を暗示する兆候となるかもしれない",
-      "enTitle": "Shady Crypto Casino Closes Up Shop After Facing Multiple Government Lawsuits, in a Sign of What Could Lie Ahead for Polymarket",
-      "url": "https://futurism.com/future-society/crypto-casino-closes-lawsuits-polymarket",
-      "date": "2026/12/11 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "Nvidia、経営難に直面する中、またもや新たなスキャンダルに見舞われる",
-      "enTitle": "Nvidia Now Has ANOTHER Scandal in the Face of Its Ballooning Troubles",
-      "url": "https://futurism.com/artificial-intelligence/nvidia-another-scandal-ballooning",
-      "date": "2026/12/11 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "ペンタゴンがハッキングされた",
-      "enTitle": "The Pentagon Has Been Hacked",
-      "url": "https://futurism.com/future-society/pentagon-cyber-command-hacked",
-      "date": "2026/12/11 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "NASAの宇宙ステーション研究は、将来の月面・火星インフラ整備を促進する",
-      "enTitle": "NASA's space station research advances future moon, Mars infrastructure",
-      "url": "https://phys.org/news/2026-12-nasa-space-station-advances-future.html",
-      "date": "2026/12/11 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "NASAのIMAPが注目を集め、太陽圏の新たな構造を明らかにする",
-      "enTitle": "NASA's IMAP takes its turn in the spotlight, reveals new structures in the heliosphere",
-      "url": "https://phys.org/news/2026-12-nasa-imap-spotlight-reveals-heliosphere.html",
-      "date": "2026/12/11 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "電子顕微鏡観察により、キラル金ナノ粒子上に螺旋状の溝がどのように形成されるかが明らかになった。",
-      "enTitle": "Electron microscopy reveals how spiral grooves emerge on chiral gold nanoparticles",
-      "url": "https://phys.org/news/2026-12-electron-microscopy-reveals-spiral-grooves.html",
-      "date": "2026/12/11 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "ウィスコンシン州フレドニアにあるストーニーヒル・スクール",
-      "enTitle": "Stoney Hill School in Fredonia, Wisconsin",
-      "url": "https://www.atlasobscura.com/places/stoney-hill-school",
-      "date": "2026/12/11 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "ネバダ州リノにあるライトサーカス・ネバダ・ネオンミュージアム",
-      "enTitle": "Light Circus Nevada Neon Museum in Reno, Nevada",
-      "url": "https://www.atlasobscura.com/places/light-circus-nevada-neon-museum",
-      "date": "2026/12/11 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "クロアチア、マリヤ・ビストリツァのマリヤ・ビストリツァの黒い聖母",
-      "enTitle": "The Black Madonna of Marija Bistrica in Marija Bistrica, Croatia",
-      "url": "https://www.atlasobscura.com/places/the-black-madonna-of-marija-bistrica",
-      "date": "2026/12/11 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "サウジアラビアの考古学者たちが、約7000年前まで遡る、これまで知られている中で最も古い香焚きの証拠を発見した。",
-      "enTitle": "Archaeologists In Saudi Arabia Just Discovered The Oldest-Known Evidence Of Incense Burning — Dating Back Nearly 7,000 Years",
-      "url": "https://allthatsinteresting.com/saudi-arabia-oldest-incense",
-      "date": "2026/12/11 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "普段使っているスマホが面倒な夜のために、NanoPhoneを手に入れよう。今ならたったの84.97ドル！",
-      "enTitle": "Get a NanoPhone for nights when your regular phone is a whole ordeal — just $84.97 right now",
-      "url": "https://boingboing.net/2026/12/10/get-a-nanophone-for-nights-when-your-regular-phone-is-a-whole-ordeal-just-84-97-right-now.html",
-      "date": "2026/12/11 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "『スペースボール2』の予告編が公開された。",
-      "enTitle": "Spaceballs 2 has a teaser trailer",
-      "url": "https://boingboing.net/2026/12/10/spaceballs-2-has-a-teaser-trailer.html",
-      "date": "2026/12/11 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "ソニーは2021年にKOTORのリメイクを発表した。マイクロソフトは予告編をリークしたばかりだ。",
-      "enTitle": "Sony announced the KOTOR remake in 2021. Microsoft just leaked the trailer",
-      "url": "https://boingboing.net/2026/12/10/kotor-remake-trailer-leak-game-awards.html",
-      "date": "2026/12/11 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "ジャッキー・チェンは、ニューヨーク地下鉄襲撃事件後、梁傑才さんの家族に援助を申し出たのか？",
-      "enTitle": "Did Jackie Chan offer to help Liang Jiecai's family after NYC subway attack?",
-      "url": "https://www.snopes.com/fact-check/jackie-chan-liang-jiecai-jacky/",
-      "date": "2026/12/11 12:21"
     }
   ]
 }
