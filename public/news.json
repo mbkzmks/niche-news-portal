@@ -1,6 +1,198 @@
 {
-  "updatedAt": "2026/12/15 00:22",
+  "updatedAt": "2026/12/15 12:23",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "エジプトのピラミッドで、4500年前のファラオの埋葬室がついに発見され、約200年にわたる誤りが正された。",
+      "enTitle": "4,500-year-old burial chamber of pharaoh finally discovered in Egyptian pyramid, fixing a nearly 200-year-old mistake",
+      "url": "https://www.livescience.com/archaeology/ancient-egyptians/4-500-year-old-burial-chamber-of-pharaoh-finally-discovered-in-egyptian-pyramid-fixing-a-nearly-200-year-old-mistake",
+      "date": "2026/12/15 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "「まるで恐竜が前日に死んだかのようだった」：新たに発見された腕の短い捕食動物は、極めて良好な状態で保存された「殺傷用の爪」を持っていた",
+      "enTitle": "Like the dinosaur had died the day before': Newfound predator with short arms had extremely well-preserved 'killing claw'",
+      "url": "https://www.livescience.com/animals/dinosaurs/like-the-dinosaur-had-died-the-day-before-newfound-predator-with-short-arms-had-extremely-well-preserved-killing-claw",
+      "date": "2026/12/15 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "NASAが初めて太陽風を3Dで捉えた衝撃的な新映像を公開",
+      "enTitle": "Electrifying new NASA video captures solar wind in 3D for the first time",
+      "url": "https://www.livescience.com/space/electrifying-new-nasa-video-captures-solar-wind-in-3d-for-the-first-time",
+      "date": "2026/12/15 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "小さな腕を持つ古代の捕食動物が恐竜進化の法則を覆す",
+      "enTitle": "Ancient predator with tiny arms tears up the rules of dinosaur evolution",
+      "url": "https://www.newscientist.com/article/2604190-ancient-predator-with-tiny-arms-tears-up-the-rules-of-dinosaur-evolution/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/15 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "新たなインセンティブによって、石油・ガス生産者はついにメタン漏洩を食い止めるようになるのだろうか？",
+      "enTitle": "Will new incentives finally force oil and gas producers to plug methane leaks?",
+      "url": "https://www.newscientist.com/article/2604536-will-new-incentives-finally-force-oil-and-gas-producers-to-plug-methane-leaks/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/15 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "鉄欠乏症は、米国における生殖年齢の女性のほぼ半数に影響を与えている。",
+      "enTitle": "Iron deficiency affects nearly half of women of reproductive age in the US",
+      "url": "https://www.newscientist.com/article/2604460-iron-deficiency-affects-nearly-half-of-women-of-reproductive-age-in-the-us/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/15 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "長年Google社内で働いていた人物が憤慨して辞職、その理由を率直に説明した手紙を公開",
+      "enTitle": "Longtime Google Insider Quits in Disgust, Posts Blunt Letter Explaining Exactly Why",
+      "url": "https://futurism.com/artificial-intelligence/google-insiders-quits-ai-development",
+      "date": "2026/12/15 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "Truth Socialの株価が、Fusion Energy Companyとの奇妙な合併を経て、史上最低水準にまで下落した。",
+      "enTitle": "Truth Social Stock Sinks to Lowest Point in History as It Undergoes Bizarre Merger With Fusion Energy Company",
+      "url": "https://futurism.com/future-society/truth-social-stock-sinks-bizarre-merger-fusion",
+      "date": "2026/12/15 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "AIのゴッドファーザーが「銀行破綻に備えよ」と警告",
+      "enTitle": "Get Ready for Banks to Collapse, Says Godfather of AI",
+      "url": "https://futurism.com/artificial-intelligence/bank-collapse-finance-geoffrey-hinton-ai-godfather",
+      "date": "2026/12/15 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "中国の探査機が岩石質の小惑星からサンプルを採取――次はどうなるのか？",
+      "enTitle": "Chinese probe collects sample from rocky asteroid—so what's next?",
+      "url": "https://phys.org/news/2026-12-chinese-probe-sample-rocky-asteroid.html",
+      "date": "2026/12/15 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "魚の光を制御する新たな技術がスマート素材の開発につながる可能性",
+      "enTitle": "Newly discovered trick for controlling light in fish could inspire smart materials",
+      "url": "https://phys.org/news/2026-12-newly-fish-smart-materials.html",
+      "date": "2026/12/15 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "反強誘電性に代わる一次分極プロセス",
+      "enTitle": "A first-order polarization process as an alternative to antiferroelectricity",
+      "url": "https://phys.org/news/2026-12-polarization-alternative-antiferroelectricity.html",
+      "date": "2026/12/15 12:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Mysterious Universe",
+      "title": "彼女のそっくりさんがドアの外にいた",
+      "enTitle": "Her Double Was Outside the Door",
+      "url": "https://mysteriousuniverse.org/2026/12/Her-Double-Was-Outside-the-Door/",
+      "date": "2026/12/15 12:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Mysterious Universe",
+      "title": "ハイカーたちの背後で何かがノックしていた",
+      "enTitle": "Something Was Knocking Behind the Hikers",
+      "url": "https://mysteriousuniverse.org/2026/12/Something-Was-Knocking-Behind-the-Hikers/",
+      "date": "2026/12/15 12:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Mysterious Universe",
+      "title": "枝の中の青い顔",
+      "enTitle": "A Blue Face in the Branches",
+      "url": "https://mysteriousuniverse.org/2026/12/A-Blue-Face-in-the-Branches/",
+      "date": "2026/12/15 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "ガーンジー島セントピーターポートでのヴィクターとの降霊会",
+      "enTitle": "A Séance With Victor in Saint Peter Port, Guernsey",
+      "url": "https://www.atlasobscura.com/places/a-seance-with-victor",
+      "date": "2026/12/15 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "ノルウェー、トロムソの Fjellet P-Hus (Fjellet パーキング ハウスまたは Fjellet パーキング トンネル)",
+      "enTitle": "Fjellet P-Hus (Fjellet Parking House or Fjellet Parking Tunnel) in Tromsø, Norway",
+      "url": "https://www.atlasobscura.com/places/fjellet-p-hus-fjellet-parking-house-or-fjellet-parking-tunnel",
+      "date": "2026/12/15 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "スコットランド、エディンバラの医師ギャラリー",
+      "enTitle": "Physicians’ Gallery in Edinburgh, Scotland",
+      "url": "https://www.atlasobscura.com/places/physicians-gallery",
+      "date": "2026/12/15 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "研究者たちが、ポンペイで発見された2000年前の忘れ去られたフレスコ画を修復した。そこにはヘラクレスの聖なる島と巨大なタコが描かれていた。",
+      "enTitle": "Researchers Just Restored A Forgotten 2,000-Year-Old Fresco From Pompeii Depicting The Sacred Island Of Hercules And A Giant Octopus",
+      "url": "https://allthatsinteresting.com/italy-pompeii-petra-herculis-octopus-fresco",
+      "date": "2026/12/15 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "一般市民が自らの手で正義を実現した、実話に基づく11の自警団物語",
+      "enTitle": "11 Real-Life Vigilante Stories Of Ordinary Citizens Taking Justice Into Their Own Hands",
+      "url": "https://allthatsinteresting.com/real-life-vigilantes",
+      "date": "2026/12/15 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "これらの3Dプリントされたおもちゃの食べ物は、市販のものよりも見栄えが良い。",
+      "enTitle": "These 3D-printed toy foods look better than store-bought ones",
+      "url": "https://boingboing.net/2026/12/14/3d-printed-play-food.html",
+      "date": "2026/12/15 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "フランス人アーティストのエステル・クレティアンが、二股に分かれた木の幹に巨大なレースの下着を着せる",
+      "enTitle": "French artist Estelle Chrétien dresses forked tree trunks in giant lace undies",
+      "url": "https://boingboing.net/2026/12/14/estelle-chretien-tree-undies.html",
+      "date": "2026/12/15 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "間近で見ると、このノミほどの大きさの赤いトビムシは、まるで歩く刺身のようだ。",
+      "enTitle": "Up close, this flea-sized red springtail looks like walking sashimi",
+      "url": "https://boingboing.net/2026/12/14/red-springtail-macro.html",
+      "date": "2026/12/15 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "民主党は2027年にトランプ大統領を弾劾する計画を立てているのか？分かっていること",
+      "enTitle": "Are Democrats planning to impeach Trump in 2027? What we know",
+      "url": "https://www.snopes.com/news/2026/12/14/democrats-trump-impeachment-2027/",
+      "date": "2026/12/15 12:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1008,198 +1200,6 @@
       "enTitle": "Did Jackie Chan offer to help Liang Jiecai's family after NYC subway attack?",
       "url": "https://www.snopes.com/fact-check/jackie-chan-liang-jiecai-jacky/",
       "date": "2026/12/11 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "トランプ大統領は、ニューヨーク地下鉄殺人事件の容疑者の両親を国外追放するよう命じたのか？",
-      "enTitle": "Did Trump order deportations for parents of suspects in NYC subway killing?",
-      "url": "https://www.snopes.com/fact-check/trump-deport-parents-subway/",
-      "date": "2026/12/11 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "コストコではハラール肉を販売しています。それはどういう意味ですか？",
-      "enTitle": "Costco sells halal meat. What does that mean?",
-      "url": "https://www.snopes.com/fact-check/costco-halal-meat/",
-      "date": "2026/12/11 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "世界最古の野生鳥類として知られるアホウドリのウィズダムが、70年連続で繁殖地に戻り、新しい恋人を連れてきた。",
-      "enTitle": "World’s oldest known wild bird, Wisdom the albatross, returns to breeding grounds for 70th year in a row with a new beau in tow",
-      "url": "https://www.livescience.com/animals/birds/worlds-oldest-known-wild-bird-wisdom-the-albatross-returns-to-breeding-grounds-for-70th-year-in-a-row-with-a-new-beau-in-tow",
-      "date": "2026/12/11 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "BMIとウエストサイズが逆方向に変化している場合は、注意が必要です。",
-      "enTitle": "BMI and waist size changing in opposite directions may be a red flag",
-      "url": "https://www.newscientist.com/article/2603401-bmi-and-waist-size-changing-in-opposite-directions-may-be-a-red-flag/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/11 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "天文学者たちは太陽系の端で奇妙なものを発見した。",
-      "enTitle": "Astronomers have found something weird at the edge of our solar system",
-      "url": "https://www.newscientist.com/article/2603644-astronomers-have-found-something-weird-at-the-edge-of-our-solar-system/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/11 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "2027年は、記録上最も暑い年となるだろう。",
-      "enTitle": "2027 will be the hottest year on record by a wide margin",
-      "url": "https://www.newscientist.com/article/2601595-2027-will-be-the-hottest-year-on-record-by-a-wide-margin/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/11 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "Nvidiaは恐ろしい現実を公表せざるを得なくなった",
-      "enTitle": "Nvidia Forced to Disclose Its Horrifying Reality",
-      "url": "https://futurism.com/artificial-intelligence/nvidia-forced-disclose-horrifying-reality",
-      "date": "2026/12/11 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "「AIゴスガールにされちゃった！」：詐欺師が女性の体を盗み、AIゴスガールインフルエンサーに変えている",
-      "enTitle": "“THEY AI-GOTH-CHICK-IFIED ME”: Scammers Are Stealing Women’s Bodies and Turning Them Into AI Goth Girl Influencers",
-      "url": "https://futurism.com/artificial-intelligence/scammers-stealing-womens-bodies-ai-goth-girl-influencers",
-      "date": "2026/12/11 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "AIスタートアップ企業が1億ドルの評価額を達成したが、その後崩壊し、完全に事業を停止した。",
-      "enTitle": "AI Startup Achieves $100 Million Valuation, Then Crumbles Into Dust, Going Out of Business Completely",
-      "url": "https://futurism.com/artificial-intelligence/ai-startup-valuation-anything-vibe-coding",
-      "date": "2026/12/11 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "あなたは自分の恋愛関係をどのように評価しますか？",
-      "enTitle": "How would you rate the kind of relationship you have?",
-      "url": "https://phys.org/news/2026-12-kind-relationship.html",
-      "date": "2026/12/11 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "遠い惑星からの偽の生命の兆候",
-      "enTitle": "Fake signs of life from faraway planets",
-      "url": "https://phys.org/news/2026-12-fake-life-faraway-planets.html",
-      "date": "2026/12/11 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "セミの13年周期と17年周期のライフサイクルは、どのようにして分岐したのでしょうか？",
-      "enTitle": "How did the cicada 13- and 17-year life cycles diverge?",
-      "url": "https://phys.org/news/2026-12-cicada-year-life-diverge.html",
-      "date": "2026/12/11 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Improbable Research",
-      "title": "チューリッヒでの2026年授賞式後、アメリカで行われたイグノーベル賞祝賀会 [動画]",
-      "enTitle": "Ig Nobel Celebration in the USA, after the 2026 ceremony in Zurich [video]",
-      "url": "https://improbable.com/2026/12/01/ig-nobel-celebration-in-the-usa-after-the-2026-ceremony-in-zurich-video/",
-      "date": "2026/12/11 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "ベトナム、ビンフー省のタイソン天地遊歩道",
-      "enTitle": "Tay Son Heaven and Earth Esplanade in Binh Phu, Vietnam",
-      "url": "https://www.atlasobscura.com/places/tay-son-heaven-and-earth-esplanade",
-      "date": "2026/12/11 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "あなたの両親や祖父母がクリスマスにもらったであろう、とんでもなく危険なおもちゃ7選",
-      "enTitle": "7 Absurdly Dangerous Toys That Your Parents And Grandparents Probably Got For Christmas",
-      "url": "https://allthatsinteresting.com/dangerous-toys",
-      "date": "2026/12/11 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "ミスター・ロジャースはKKKを訴え、勝訴した。その全容はこちら。",
-      "enTitle": "Mr. Rogers sued the KKK and won. Here's the full story",
-      "url": "https://www.snopes.com/fact-check/mr-rogers-kkk-lawsuit/",
-      "date": "2026/12/11 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "ウォーレン・バフェットは「自分の感情をコントロールできるようになるまでは、お金を管理できるとは思わない方がいい」と言ったのだろうか？",
-      "enTitle": "Did Warren Buffett say, 'Until you can manage your emotions, don't expect to manage money'?",
-      "url": "https://www.snopes.com/fact-check/warren-buffett-emotions-money/",
-      "date": "2026/12/11 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "獰猛なスピノサウルス恐竜は互いの顔を噛み合っていたことが、噛み跡だらけの珍しい顎骨から明らかになった。",
-      "enTitle": "Fierce Spinosaurus dinosaurs bit each other's faces, rare jawbone riddled with bite marks reveals",
-      "url": "https://www.livescience.com/animals/dinosaurs/fierce-spinosaurus-dinosaurs-bit-each-others-faces-rare-jawbone-riddled-with-bite-marks-reveals",
-      "date": "2026/12/10 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "中国の秘密宇宙機が米国の衛星に発見され、内部構造が初めて明らかになった。",
-      "enTitle": "China's secret space plane spotted by US satellite — revealing first view of its interior",
-      "url": "https://www.livescience.com/space/space-exploration/chinas-secret-space-plane-was-just-spotted-by-a-us-satellite-revealing-the-first-interior-view",
-      "date": "2026/12/10 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "mRNAワクチンを「若々しく」見せることで、高齢の免疫系を騙してより効果的に機能させることができる。",
-      "enTitle": "Making mRNA vaccines look 'young' can trick older immune systems into working better",
-      "url": "https://www.livescience.com/health/medicine-drugs/making-mrna-vaccines-look-young-can-trick-older-immune-systems-into-working-better",
-      "date": "2026/12/10 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "ショウジョウバエの幼虫はワイン造りに不可欠な存在かもしれない",
-      "enTitle": "Fruit fly maggots may be a vital part of wine-making",
-      "url": "https://www.newscientist.com/article/2603572-fruit-fly-maggots-may-be-a-vital-part-of-winemaking/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/10 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "ギフト用の安全ラベルに描かれたツイステッドドゥードル",
-      "enTitle": "Twisteddoodles on safety labels for gifts",
-      "url": "https://www.newscientist.com/article/2603561-twisteddoodles-on-safety-labels-for-gifts/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/10 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "トム・ガウルドが語る謎めいた科学者の集まり",
-      "enTitle": "Tom Gauld on a mysterious scientific gathering",
-      "url": "https://www.newscientist.com/article/2603541-tom-gauld-on-a-mysterious-scientific-gathering/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/10 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "Amazonの配送ロボットがトラックに戻る方法、あなたは絶対に想像もつかないでしょう",
-      "enTitle": "You Will Never Guess How Amazon’s Delivery Robot Gets Back Inside the Truck",
-      "url": "https://futurism.com/future-society/amazon-delivery-robot-back-inside-truck",
-      "date": "2026/12/10 12:21"
     }
   ]
 }
