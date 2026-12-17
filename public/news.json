@@ -1,6 +1,150 @@
 {
-  "updatedAt": "2026/12/17 12:22",
+  "updatedAt": "2026/12/18 00:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "新しいロボット心臓は、最も一般的でありながら最も理解されていない心不全の形態の一つを模倣できる。",
+      "enTitle": "New robotic heart can mimics one of the most common and least understood forms of heart failure",
+      "url": "https://www.livescience.com/health/heart-circulation/new-robotic-heart-can-mimics-one-of-the-most-common-and-least-understood-forms-of-heart-failure",
+      "date": "2026/12/18 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "NASAの望遠鏡が初期宇宙で記録破りの2つのブラックホールを発見",
+      "enTitle": "NASA telescope discovers a record-breaking pair of black holes in the early universe",
+      "url": "https://www.livescience.com/space/black-holes/nasa-telescope-discovers-a-record-breaking-pair-of-black-holes-in-the-early-universe",
+      "date": "2026/12/18 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "キューバの海岸に埋まっている可能性のあるバイキング船が歴史を書き換えるかもしれない",
+      "enTitle": "Possible Viking ship buried beneath a Cuban beach could rewrite history",
+      "url": "https://www.livescience.com/archaeology/vikings/possible-viking-ship-buried-beneath-a-cuban-beach-could-rewrite-history",
+      "date": "2026/12/18 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "新型コロナウイルス感染症対策による規制により、主要なインフルエンザ株が絶滅した。",
+      "enTitle": "Covid restrictions caused a major flu strain to go extinct",
+      "url": "https://www.newscientist.com/article/2605114-covid-restrictions-caused-a-major-flu-strain-to-go-extinct/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/18 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "FBIは、ハッカーが量子コンピューターを狙っていると警告した。",
+      "enTitle": "Hackers are coming for quantum computers, warns the FBI",
+      "url": "https://www.newscientist.com/article/2605032-hackers-are-coming-for-quantum-computers-warns-the-fbi/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/18 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "火山の噴火が古代のAMOC停止を引き起こした可能性がある",
+      "enTitle": "Explosive volcano may have caused ancient AMOC shutdown",
+      "url": "https://www.newscientist.com/article/2604869-explosive-volcano-may-have-caused-ancient-amoc-shutdown/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/18 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "OpenAIの新モデルは、親指の動きを見るだけで簡単にスマートフォンのパスワードを推測できる",
+      "enTitle": "OpenAI’s New Model Can Easily Guess Your Phone Password Just By Looking at Your Thumb Movements",
+      "url": "https://futurism.com/future-society/openai-model-phone-password",
+      "date": "2026/12/18 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "仮想通貨の暴落により、トランプ一家の資産は急速に減少している。",
+      "enTitle": "The Trump Family’s Wealth Is Rapidly Disappearing Amid the Crypto Collapse",
+      "url": "https://futurism.com/future-society/trump-family-dynasty-wealth-collapse-crypto",
+      "date": "2026/12/18 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "機密解除されたCIAの画像が、世界最大のマングローブ林の保護にどのように役立っているか",
+      "enTitle": "How declassified CIA images are helping save the world's biggest mangrove forest",
+      "url": "https://phys.org/news/2026-12-declassified-cia-images-world-biggest.html",
+      "date": "2026/12/18 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "イスラエル中部ラムラで、1000年前の珍しい「魔法の器」が発掘される",
+      "enTitle": "Rare 1,000-year-old 'magic bowls' unearthed in Ramla in central Israel",
+      "url": "https://phys.org/news/2026-12-rare-year-magic-bowls-unearthed.html",
+      "date": "2026/12/18 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "ブラインドデートを成功させる秘訣とは？リアリティ番組に出演したカップルから学んだこと",
+      "enTitle": "What makes a blind date successful? What I learned from couples on a reality TV show",
+      "url": "https://phys.org/news/2026-12-date-successful-couples-reality-tv.html",
+      "date": "2026/12/18 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Improbable Research",
+      "title": "ディミトリオス・トリポゲオルゴス氏が科学者のための豊かで美しい髪のクラブ（LFHCfS）に入会",
+      "enTitle": "Dimitrios Trypogeorgos joins the Luxuriant Flowing Hair Club for Scientists (LFHCfS)",
+      "url": "https://improbable.com/2026/12/17/dimitrios-trypogeorgos-joins-the-luxuriant-flowing-hair-club-for-scientists-lfhcfs/",
+      "date": "2026/12/18 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "メイン州コロンビアにあるカエルが描かれた岩",
+      "enTitle": "Frog Painted Rock in Columbia, Maine",
+      "url": "https://www.atlasobscura.com/places/frog-painted-rock",
+      "date": "2026/12/18 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "アトラス・オブスクラが選ぶ今年の旅行先は南極大陸",
+      "enTitle": "Atlas Obscura’s Destination of the Year Is Antarctica",
+      "url": "https://www.atlasobscura.com/articles/atlas-obscura-s-destination-of-the-year-is-antarctica",
+      "date": "2026/12/18 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "ジグソーパズルは、退屈な真ん中の部分を省いてデザインすることはできないだろうか？",
+      "enTitle": "Could jigsaw puzzles be designed without the boring middle part?",
+      "url": "https://boingboing.net/2026/12/17/jigsaw-puzzle-slog.html",
+      "date": "2026/12/18 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "リトルデビーのクリスマスツリーケーキには、塗料用漂白剤が含まれています。これはどういう意味ですか？",
+      "enTitle": "Little Debbie Christmas Tree Cakes contain paint whitener. What does that mean?",
+      "url": "https://www.snopes.com/fact-check/little-debbie-christmas-tree-cakes-paint/",
+      "date": "2026/12/18 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "米海兵隊予備役は自動的にイスラエル国防軍に編入されるのか？騙されてはいけない",
+      "enTitle": "Will US Marine Reserves be automatically enrolled in IDF? Don't be fooled",
+      "url": "https://www.snopes.com/fact-check/marine-corps-reserves-idf/",
+      "date": "2026/12/18 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "インディアナ州法はICE（移民税関執行局）の小学校への立ち入りを認めているのか？法律の内容とは？",
+      "enTitle": "Does Indiana law allow ICE into grade schools? What the legislation says",
+      "url": "https://www.snopes.com/news/2026/12/17/indiana-governor-ice-schools/",
+      "date": "2026/12/18 0:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1056,150 +1200,6 @@
       "enTitle": "AO’s Most Viral Reddit Moments of 2026",
       "url": "https://www.atlasobscura.com/articles/viral-reddit-moments-2026",
       "date": "2026/12/14 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "マンディ・スタヴィック、1989年に起きた殺人事件がコーラの缶で解決された女子大学生",
-      "enTitle": "Mandy Stavik, The College Student Whose 1989 Murder Was Solved With A Can Of Coke",
-      "url": "https://allthatsinteresting.com/mandy-stavik",
-      "date": "2026/12/14 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "映画の悪役よりもクレイジーな、実在のマッドサイエンティスト7人を紹介",
-      "enTitle": "Meet Seven Real-Life Mad Scientists That Are Crazier Than Any Movie Villain",
-      "url": "https://allthatsinteresting.com/mad-scientists",
-      "date": "2026/12/14 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "ヴィリスカ斧殺人事件：1912年、アイオワ州の田舎で起きた8人虐殺事件",
-      "enTitle": "The Villisca Axe Murders, The 1912 Massacre Of Eight People In Rural Iowa",
-      "url": "https://allthatsinteresting.com/villisca-axe-murders",
-      "date": "2026/12/14 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "Microsoft Office Professional 2021が30ドルで手に入るお得なキャンペーンで、オフィスソフトウェアのレンタルはもうやめましょう。",
-      "enTitle": "Stop renting your office software with this $30 Microsoft Office Professional 2021 deal",
-      "url": "https://boingboing.net/2026/12/13/stop-renting-your-office-software-with-this-30-microsoft-office-professional-2021-deal.html",
-      "date": "2026/12/14 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "Wishbarを使えば、ブラックフライデーのMacにAIで構築されたカスタムメニューバーウィジェットを40ドルで追加できます。",
-      "enTitle": "Put custom AI-built menu bar widgets on your Black Friday Mac with Wishbar for $40",
-      "url": "https://boingboing.net/2026/12/13/put-custom-ai-built-menu-bar-widgets-on-your-black-friday-mac-with-wishbar-for-40.html",
-      "date": "2026/12/14 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "トランプ氏の企業は今シーズン、外国人労働者を募集しているのか？記録によると？",
-      "enTitle": "Are Trump's businesses seeking foreign workers this season? What records show",
-      "url": "https://www.snopes.com/fact-check/trump-foreign-workers/",
-      "date": "2026/12/14 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "トランプが2026年に言ったり投稿したりした、驚くほど現実的な26のこと",
-      "enTitle": "26 surprisingly real things Trump said or posted in 2026",
-      "url": "https://www.snopes.com/collections/real-trump-quotes-posts-2026/",
-      "date": "2026/12/14 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "アルバート・アインシュタインは、現実の本質をめぐるニールス・ボーアとの戦いで、いかにしてキャリア最大の敗北を喫したのか。",
-      "enTitle": "How Albert Einstein lost the biggest fight of his career to Neils Bohr — over the nature of reality",
-      "url": "https://www.livescience.com/health/how-albert-einstein-lost-the-biggest-fight-of-his-career-to-neils-bohr-over-the-nature-of-reality",
-      "date": "2026/12/14 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "NASAのローマ望遠鏡は、この星がちりばめられた画像から10万個の新しい惑星を発見する可能性がある。",
-      "enTitle": "NASA's Roman telescope could find 100,000 new planets in this star-studded image",
-      "url": "https://www.livescience.com/space/astronomy/nasas-roman-telescope-could-find-100-000-new-planets-in-this-star-studded-image-space-photo-of-the-week",
-      "date": "2026/12/14 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "ふたご座流星群が月明かりのない夜空でピークを迎える：1時間に最大120個もの流れ星を見つける方法",
-      "enTitle": "Geminid meteor shower peaks under moonless skies: How to spot up to 120 shooting stars per hour",
-      "url": "https://www.livescience.com/space/meteoroids/geminid-meteor-shower-peaks-under-moonless-skies-how-to-spot-up-to-120-shooting-stars-per-hour",
-      "date": "2026/12/14 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "ボリビアの道路で、珍しい新種のネコが野良猫と間違えられた。",
-      "enTitle": "Extraordinary new cat species was mistaken as a stray on Bolivian road",
-      "url": "https://www.newscientist.com/article/2598235-see-some-of-the-incredible-species-that-were-new-to-science-in-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/14 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "「放火犯から消火器を買うようなものだ」：銀行は、暗号化を破ろうとするAI企業に激怒",
-      "enTitle": "“Buying a Fire Extinguisher From the Arsonists”: Banks Furious at AI Companies Working to Shred Their Encryption",
-      "url": "https://futurism.com/artificial-intelligence/banks-furious-ai-companies-shred-encryption",
-      "date": "2026/12/14 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "ダンキンが宇宙に向けてドーナツフランチャイズの開業方法を指示するメッセージを発信。科学者たちは懸念を表明している。",
-      "enTitle": "Dunkin’ Is Blasting a Message to the Stars Giving Aliens Instructions for Opening a Donut Franchise. Scientists Have Concerns.",
-      "url": "https://futurism.com/space/dunkin-donuts-message-aliens",
-      "date": "2026/12/14 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "科学者たちが、人間の細胞が放送されたメッセージを受信して​​いる証拠を発見",
-      "enTitle": "Scientists Find Evidence That Human Cells Are Tuning Into Broadcasted Messages",
-      "url": "https://futurism.com/science-energy/scientists-research-evidence-human-cells-radio-waves",
-      "date": "2026/12/14 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "異例のガンマ線バーストが、長時間のバーストと短時間のバーストの区別を覆す",
-      "enTitle": "An unusual gamma-ray burst challenges the distinction between long and short bursts",
-      "url": "https://phys.org/news/2026-12-unusual-gamma-ray-distinction-short.html",
-      "date": "2026/12/14 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "エルニーニョ現象による重く湿った雪は危険な雪崩を引き起こす可能性がある――雪の科学者がその理由を解説し、スキーヤーのための安全対策も紹介する。",
-      "enTitle": "El Niño's heavy, wet snow can trigger dangerous avalanches—a snow scientist explains why, with safety tips for skiers",
-      "url": "https://phys.org/news/2026-12-el-nio-heavy-trigger-dangerous.html",
-      "date": "2026/12/14 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "AI搭載の配送ロボットに銃器を与えると、恐ろしい行動を引き起こす",
-      "enTitle": "Giving AI Delivery Robots Firearms Results in Terrifying Behavior",
-      "url": "https://futurism.com/artificial-intelligence/giving-ai-delivery-robots-firearms-terrifying-behavior",
-      "date": "2026/12/13 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "OpenAIが水使用量について正直に公表",
-      "enTitle": "OpenAI Comes Clean About Its Water Usage",
-      "url": "https://futurism.com/artificial-intelligence/openai-water-usage-report",
-      "date": "2026/12/13 12:21"
     }
   ]
 }
