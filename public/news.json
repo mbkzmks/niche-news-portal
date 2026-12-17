@@ -1,6 +1,206 @@
 {
-  "updatedAt": "2026/12/17 00:22",
+  "updatedAt": "2026/12/17 12:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "ネアンデルタール人の骨に残る5万7000年前の切り傷は、単なる人食い行為よりもはるかに複雑な何かを反映している可能性がある、と研究が示唆している。",
+      "enTitle": "57,000-year-old cut marks on Neanderthal bones reflect something far more complex than cannibalism, study suggests",
+      "url": "https://www.livescience.com/archaeology/neanderthals/57-000-year-old-cut-marks-on-neanderthal-bones-reflect-something-far-more-complex-than-cannibalism-study-suggests",
+      "date": "2026/12/17 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "NASAの地図によると、前例のないエルニーニョ現象がカリフォルニアの記録的な海洋熱波を引き起こしている。",
+      "enTitle": "NASA map shows unprecedented El Niño fueling California's record marine heat wave",
+      "url": "https://www.livescience.com/planet-earth/climate-change/nasa-map-shows-unprecedented-el-nino-fueling-californias-record-marine-heat-wave",
+      "date": "2026/12/17 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "子宮内避妊器具（IUD）の挿入は、人によっては耐え難いほどの痛みを伴うことがある。新たな科学的レビューでは、実際に効果のある鎮痛法が分析されている。",
+      "enTitle": "Getting an IUD placed can be excruciating for some — new scientific reviews analyze which pain relief option actually works",
+      "url": "https://www.livescience.com/health/reproductive-health/getting-an-iud-placed-can-be-excruciating-for-some-new-scientific-reviews-analyze-which-pain-relief-option-actually-works",
+      "date": "2026/12/17 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "タミフルは、重症インフルエンザ患者の生存率を悪化させる可能性がある。",
+      "enTitle": "Tamiflu may worsen survival among people who are critically ill with flu",
+      "url": "https://www.newscientist.com/article/2604930-tamiflu-may-worsen-survival-among-people-who-are-critically-ill-with-flu/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/17 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "ネアンデルタール人は死者の肉を取り除いたが、おそらく食料のためではなかっただろう。",
+      "enTitle": "Neanderthals removed the flesh of their dead – but probably not for food",
+      "url": "https://www.newscientist.com/article/2604898-neanderthals-removed-the-flesh-of-their-dead-but-probably-not-for-food/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/17 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "トム・ガウルドが語る、宇宙生物学部門のクリスマス・ドリンクの魅力",
+      "enTitle": "Tom Gauld on the allure of the astrobiology department’s Christmas drinks",
+      "url": "https://www.newscientist.com/article/2604829-tom-gauld-on-the-allure-of-the-astrobiology-departments-christmas-drinks/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/17 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "多数の州が、人類に対する「異常に危険な」核兵器級のリスクを理由にAI業界を提訴",
+      "enTitle": "Numerous States Sue AI Industry Over “Abnormally Dangerous” Nuclear Weapon-Tier Risks to Humanity",
+      "url": "https://futurism.com/future-society/states-sue-ai-nuclear",
+      "date": "2026/12/17 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "訴訟：グーグルのAIが神経発達障害のある10代の少女に両親との関係を断ち、家出するように指示した",
+      "enTitle": "Lawsuit: Google’s AI Told a Neurodivergent Teen to Cut Off Her Parents and Run Away From Home",
+      "url": "https://futurism.com/artificial-intelligence/lawsuits-ai-teen-run-away",
+      "date": "2026/12/17 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "Googleは学生向けの検索からAIを排除することは不可能だと述べていたが、その決定を突然覆した。",
+      "enTitle": "Google Said It Was Impossible to Take AI Out of Search for Students. Now It’s Abruptly Reversed That Decision",
+      "url": "https://futurism.com/artificial-intelligence/google-impossible-ai-search-students-reversed",
+      "date": "2026/12/17 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "AIがカナダ西部1億8000万エーカーの土地の地図作成を支援し、農業手法の検証に役立てる",
+      "enTitle": "AI helps map 180 million acres of Western Canada to test farming practices",
+      "url": "https://phys.org/news/2026-12-ai-million-acres-western-canada.html",
+      "date": "2026/12/17 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "科学者たちは、光エネルギーが光化学系間でどのように漏れ出すのか、その超分子的なメカニズムを明らかにした。",
+      "enTitle": "Scientists reveal supramolecular basis for how light energy may spill between photosystems",
+      "url": "https://phys.org/news/2026-12-scientists-reveal-supramolecular-basis-energy.html",
+      "date": "2026/12/17 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "野菜の発酵に関するアドバイスについては、YouTubeの情報は鵜呑みにしないようにしましょう。",
+      "enTitle": "For guidance on fermenting vegetables, take YouTube advice with a grain of salt",
+      "url": "https://phys.org/news/2026-12-guidance-fermenting-vegetables-youtube-advice.html",
+      "date": "2026/12/17 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Improbable Research",
+      "title": "プロのサンタクロースにおける役割の典型性 [研究調査]",
+      "enTitle": "Role Prototypicality Among Professional Santas [research study]",
+      "url": "https://improbable.com/2026/12/08/role-prototypicality-among-professional-santas/",
+      "date": "2026/12/17 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "ワシントン州タムウォーターのザ・グランジ・スターバックス",
+      "enTitle": "The Grange Starbucks in Tumwater, Washington",
+      "url": "https://www.atlasobscura.com/places/the-grange-house-starbucks",
+      "date": "2026/12/17 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "インド、コタの川沿い",
+      "enTitle": "Riverfront in Kota, India",
+      "url": "https://www.atlasobscura.com/places/riverfront",
+      "date": "2026/12/17 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "ノースカロライナ州のシャックルフォード・バンクス",
+      "enTitle": "Shackleford Banks in North Carolina",
+      "url": "https://www.atlasobscura.com/places/shackleford-banks",
+      "date": "2026/12/17 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "「タイの絹王」ジム・トンプソンは1967年にマレーシアのジャングルで消息を絶ち、その後の消息は誰にも分からない。",
+      "enTitle": "‘Thai Silk King’ Jim Thompson Vanished In The Malaysian Jungle In 1967 — And Nobody Knows What Happened To Him",
+      "url": "https://allthatsinteresting.com/jim-thompson-disappearance",
+      "date": "2026/12/17 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "フィンランドで発見された1000年前のバイキングの剣は、当時最も珍重された剣の模造品であることが判明した。",
+      "enTitle": "This 1,000-Year-Old Viking Sword Found In Finland Was Just Discovered To Be A Knockoff Of The Era’s Most Desired Blade",
+      "url": "https://allthatsinteresting.com/finland-fake-ulfberht-viking-sword",
+      "date": "2026/12/17 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "歴史上最も恐ろしいミイラ9選：まだ血が血管に残っている2000年前の女性から青銅器時代の花嫁まで",
+      "enTitle": "9 Of History’s Most Chilling Mummies, From A 2,000-Year-Old Woman With Blood Still In Her Veins To A Bronze Age Bride",
+      "url": "https://allthatsinteresting.com/mummies",
+      "date": "2026/12/17 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "性労働から事務職に転職した女性は、過去が明るみに出れば解雇されるリスクがある。",
+      "enTitle": "Women who left sex work for office jobs risk being fired when their past comes out",
+      "url": "https://boingboing.net/2026/12/16/sex-workers-fired-ai.html",
+      "date": "2026/12/17 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "1985年に出版された、クラックの人生を描いた遊び心あふれるソ連の書籍。",
+      "enTitle": "A playful 1985 Soviet book about the life of a crack",
+      "url": "https://boingboing.net/2026/12/16/book-freak-portrait-of-a-crack.html",
+      "date": "2026/12/17 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "同僚の胸に廃棄肉の染料を刻印したとして解雇された食肉検査官が復職を求める訴えで敗訴",
+      "enTitle": "Meat inspector fired for stamping a colleague's chest with condemned-meat dye loses bid to get his job back",
+      "url": "https://boingboing.net/2026/12/16/condemned-meat-stamp.html",
+      "date": "2026/12/17 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "シークレットサービスは「オペレーション・グリーンキーパー」のために国境警備隊員を募集しているのか？分かっていること",
+      "enTitle": "Is Secret Service recruiting Border Patrol agents for 'Operation Greenskeeper'? What we know",
+      "url": "https://www.snopes.com/news/2026/12/16/operation-greenskeeper-border-patrol/",
+      "date": "2026/12/17 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "アレックス・プレッティ銃撃事件：我々が調査した15の主張",
+      "enTitle": "Alex Pretti shooting: 15 claims we've investigated",
+      "url": "https://www.snopes.com/collections/alex-pretti-murder-charges-filed/",
+      "date": "2026/12/17 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "トランプ大統領は2026年のG20サミットで居眠りをしたのか？",
+      "enTitle": "Did Trump fall asleep at 2026 G20 summit?",
+      "url": "https://www.snopes.com/news/2026/12/16/sleepy-trump-g20-summit/",
+      "date": "2026/12/17 12:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1000,206 +1200,6 @@
       "enTitle": "OpenAI Comes Clean About Its Water Usage",
       "url": "https://futurism.com/artificial-intelligence/openai-water-usage-report",
       "date": "2026/12/13 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "気候危機の深刻化に伴い、作物の不作が深刻化している。",
-      "enTitle": "Crops Are Failing as the Climate Crisis Intensifies",
-      "url": "https://futurism.com/science-energy/crops-failing-climate-crisis-low-yields",
-      "date": "2026/12/13 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "偽情報が気候変動対策を遅らせている。大学はどのようにしてこれに対抗できるのか？",
-      "enTitle": "Disinformation is delaying climate action. How can universities help fight back?",
-      "url": "https://phys.org/news/2026-12-disinformation-delaying-climate-action-universities.html",
-      "date": "2026/12/13 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "そっくりなカエルが、それぞれ異なる進化上の起源を明らかに",
-      "enTitle": "Doppelgänger frogs reveal separate evolutionary origins",
-      "url": "https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html",
-      "date": "2026/12/13 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "新しいバイオセンサーは数百万羽の鳥を救い、鳥インフルエンザの動物から人間への感染拡大を阻止する可能性がある。",
-      "enTitle": "New biosensor could save millions of birds and halt the animal-to-human spread of avian influenza",
-      "url": "https://phys.org/news/2026-12-biosensor-millions-birds-halt-animal.html",
-      "date": "2026/12/13 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "Surfshark VPNの3年間サブスクリプション（通常430ドル）が、本日限り84ドル！",
-      "enTitle": "Surfshark VPN's $430 3-year subscription is only $84 today",
-      "url": "https://boingboing.net/2026/12/12/surfshark-vpns-430-3-year-subscription-is-only-84-today.html",
-      "date": "2026/12/13 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "Nature's Ownのパンはスポンジのように使えるのか？その主張を検証してみた。",
-      "enTitle": "Can Nature's Own bread work as a sponge? We put claim to the test",
-      "url": "https://www.snopes.com/fact-check/natures-own-bread-sponge/",
-      "date": "2026/12/13 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "麻疹に関する5つの主張とその誤り",
-      "enTitle": "5 claims about measles, debunked",
-      "url": "https://www.snopes.com/collections/5-claims-about-measles-debunked/",
-      "date": "2026/12/13 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "物理学者たちは、重力と1950年代のエレベーターだけを使って、レンガの壁を通してメッセージを送ることに成功した。",
-      "enTitle": "Physicists just sent a message through a brick wall using only gravity and a 1950s elevator",
-      "url": "https://www.livescience.com/physics-mathematics/physicists-just-sent-a-message-through-a-brick-wall-using-only-gravity-and-a-1950s-elevator",
-      "date": "2026/12/13 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "コイにヒントを得たバイオニックアイは、ロボットがiPhone 18 Proの4倍の画素密度で物を見ることを可能にするかもしれない。",
-      "enTitle": "Bionic eyes inspired by carp could help robots see with 4 times the pixel density of an iPhone 18 Pro",
-      "url": "https://www.livescience.com/technology/computing/bionic-eyes-inspired-by-carp-could-help-robots-see-with-4-times-the-pixel-density-of-an-iphone-18-pro",
-      "date": "2026/12/13 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "2026年の冬至：北半球ではいつ冬が始まるのか？",
-      "enTitle": "Winter solstice 2026: When does winter begin in the Northern Hemisphere?",
-      "url": "https://www.livescience.com/space/winter-solstice-2026-when-does-winter-begin-in-the-northern-hemisphere",
-      "date": "2026/12/13 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "PCOSは2026年にPMOSに改名され、20億人が注目した。",
-      "enTitle": "PCOS was renamed PMOS in 2026 – and 2 billion people took note",
-      "url": "https://www.newscientist.com/article/2599160-the-pcos-to-pmos-name-change-has-been-a-huge-success/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/13 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "ビットコインに「投資」した企業は今、厳しい教訓を学んでいる。",
-      "enTitle": "Companies That “Invested” in Bitcoin Are Learning a Grim Lesson Right Now",
-      "url": "https://futurism.com/future-society/gamestop-bitcoin-losses",
-      "date": "2026/12/13 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "マイクロソフトは、AIが現実世界で恐ろしい大惨事を引き起こす可能性があると警告している。",
-      "enTitle": "Microsoft Warns That AI Is Poised to Cause a Horrendous Real-World Catastrophe",
-      "url": "https://futurism.com/artificial-intelligence/microsoft-warns-ai-real-world-catastrophe",
-      "date": "2026/12/13 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "ニューヨークの地下鉄で殺害されたジャッキー・リャン氏に関する奇妙なAIコンテンツがソーシャルメディアに溢れている。",
-      "enTitle": "Social Media Is Filling Up with Bizarre AI Content of Jacky Liang, the Man Who Was Murdered on the New York Subway",
-      "url": "https://futurism.com/artificial-intelligence/social-media-ai-content-jacky-liang-subway",
-      "date": "2026/12/13 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "この自律型ホバリングロボットは、月の溶岩洞を探査できる可能性がある。",
-      "enTitle": "This autonomous hovering robot could explore lunar lava tubes",
-      "url": "https://phys.org/news/2026-12-autonomous-robot-explore-lunar-lava.html",
-      "date": "2026/12/13 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "ミシガン州の古代湖チョウザメの驚くべき復活",
-      "enTitle": "A remarkable comeback for Michigan's ancient lake sturgeon",
-      "url": "https://phys.org/news/2026-12-remarkable-comeback-michigan-ancient-lake.html",
-      "date": "2026/12/13 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "コロラド川危機の長期的な解決策が依然として不透明な中、各都市が対策に乗り出している。",
-      "enTitle": "Cities are stepping up as a long-term solution to the Colorado River crisis remains murky",
-      "url": "https://phys.org/news/2026-12-cities-term-solution-colorado-river.html",
-      "date": "2026/12/13 0:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "Anomalien.com",
-      "title": "ヘルファイアミサイル搭載UFOの映像が議会で公開される",
-      "enTitle": "Hellfire Missile UFO Video Shown to Congres",
-      "url": "https://anomalien.com/hellfire-missile-ufo-video-shown-to-congres/?utm_source=rss&utm_medium=rss&utm_campaign=hellfire-missile-ufo-video-shown-to-congres",
-      "date": "2026/12/13 0:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "Anomalien.com",
-      "title": "USOハイウェイズ：UFOは海を利用しているのか？",
-      "enTitle": "USO Highways: Are UFOs Using the Ocean?",
-      "url": "https://anomalien.com/uso-highways-are-ufos-using-the-ocean/?utm_source=rss&utm_medium=rss&utm_campaign=uso-highways-are-ufos-using-the-ocean",
-      "date": "2026/12/13 0:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "Anomalien.com",
-      "title": "オーストリアの丘の上の聖堂で象牙製の聖体容器が発見される",
-      "enTitle": "Ivory Pyx Found in Austrian Hilltop Shrine",
-      "url": "https://anomalien.com/ivory-pyx-found-in-austrian-hilltop-shrine/?utm_source=rss&utm_medium=rss&utm_campaign=ivory-pyx-found-in-austrian-hilltop-shrine",
-      "date": "2026/12/13 0:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "Cryptomundo",
-      "title": "マウンテンデューがビッグフットに100万ドルの懸賞金をかける",
-      "enTitle": "Mountain Dew $1 Million Bigfoot Bounty",
-      "url": "https://cryptomundo.com/bigfoot-report/mountain-dew-bigfoot-bounty/",
-      "date": "2026/12/13 0:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "Cryptomundo",
-      "title": "ビッグフットの生息地で迷子に：太平洋岸北西部とアラスカで起きた、最も大きな航空機失踪事件10選",
-      "enTitle": "Lost in Bigfoot Country: The 10 Greatest Missing Aircraft Mysteries of the Pacific Northwest and Alaska",
-      "url": "https://cryptomundo.com/bigfoot-report/lost-in-bigfoot-country-the-10-greatest-missing-aircraft-mysteries-of-the-pacific-northwest-and-alaska/",
-      "date": "2026/12/13 0:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "Cryptomundo",
-      "title": "霧の中の獣たち",
-      "enTitle": "Beasts in the Mist",
-      "url": "https://cryptomundo.com/bigfoot-report/beasts-in-the-mist/",
-      "date": "2026/12/13 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "オーティス・ボイキン：24件の特許でエレクトロニクスに革命をもたらした黒人発明家",
-      "enTitle": "Otis Boykin, The Black Inventor Whose Two Dozen Patents Revolutionized Electronics",
-      "url": "https://allthatsinteresting.com/otis-boykin",
-      "date": "2026/12/13 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "ナンシー・ウェイク、第二次世界大戦の「白いネズミ」。ゲシュタポの追跡を逃れ、ナチスと戦い、フランスのレジスタンス戦士の訓練を支援した。",
-      "enTitle": "Nancy Wake, The ‘White Mouse’ Of World War II Who Eluded The Gestapo, Fought The Nazis, And Helped Train French Resistance Fighters",
-      "url": "https://allthatsinteresting.com/nancy-wake",
-      "date": "2026/12/13 0:21"
     }
   ]
 }
