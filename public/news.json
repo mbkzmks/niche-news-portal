@@ -1,6 +1,190 @@
 {
-  "updatedAt": "2026/12/18 00:22",
+  "updatedAt": "2026/12/18 12:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "天文学者が15億回の軌道観測を通して、聖書に登場する「ベツレヘムの星」の真の起源を探求",
+      "enTitle": "Astronomer searches for true source of biblical 'Star of Bethlehem' in study of 1.5 billion orbits",
+      "url": "https://www.livescience.com/space/biblical-star-of-bethlehem-couldnt-have-been-a-real-object-physicist-claims-but-not-everyone-is-convinced",
+      "date": "2026/12/18 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "7000年前の頭蓋骨から、石器時代のドイツで男性が殴打され頭皮を剥がされたことが判明",
+      "enTitle": "7,000-year-old skull reveals man was beaten and scalped in Stone Age Germany",
+      "url": "https://www.livescience.com/archaeology/7-000-year-old-skull-reveals-man-was-beaten-and-scalped-in-stone-age-germany",
+      "date": "2026/12/18 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "石器の発見から、人類は10万年以上前にアラビアに定住したと考えられているが、気候変動によって滅亡へと追いやられた。",
+      "enTitle": "Humans settled in Arabia more than 100,000 years ago, stone tools suggest — but a climatic shift doomed them to fail",
+      "url": "https://www.livescience.com/archaeology/human-evolution/humans-settled-in-arabia-more-than-100-000-years-ago-stone-tools-suggest-but-a-climatic-shift-doomed-them-to-fail",
+      "date": "2026/12/18 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "量子コンピューティングを研究室から産業へ",
+      "enTitle": "Taking quantum computing from lab into industry",
+      "url": "https://www.newscientist.com/article/2604114-taking-quantum-computing-from-lab-into-industry/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/18 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "英国が誇る半導体分野の強みをさらに拡大する",
+      "enTitle": "Scaling up the UK’s sought-after semiconductor strengths",
+      "url": "https://www.newscientist.com/article/2603562-scaling-up-the-uks-sought-after-semiconductor-strengths/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/18 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "アフリカからの初期の移住は、気候が乾燥化するにつれて停滞した可能性がある。",
+      "enTitle": "Early migration out of Africa may have stalled as the climate got drier",
+      "url": "https://www.newscientist.com/article/2605121-early-migration-out-of-africa-may-have-stalled-as-the-climate-got-drier/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/18 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "裁判所は、破産したCharacter.AIがユーザーの極めて親密な会話を中国企業に販売することを禁じ、代わりにアメリカ企業に販売しなければならないと判決を下した。",
+      "enTitle": "Court Decrees That Bankrupt Character.AI Cannot Sell Users’ Deeply Intimate Conversations to Chinese Company, Must Sell to American Company Instead",
+      "url": "https://futurism.com/artificial-intelligence/court-bankrupt-characterai-chinese-american",
+      "date": "2026/12/18 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "市当局、コカイン入り電子タバコで薬物中毒を治療する新たな計画を発表",
+      "enTitle": "City Announces New Plan to Treat Drug Addiction With Cocaine Vapes",
+      "url": "https://futurism.com/health-medicine/geneva-switzerland-cocaine-vape-drug-treatment-harm-reduction",
+      "date": "2026/12/18 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "テスラ、事業拡大からわずか2週間後にサイバーキャブがガードレールに衝突した事故を受け、対応に追われる",
+      "enTitle": "Tesla Scrambling After a Cybercab Smashed Into a Guardrail Just Two Weeks After Expanding Operations",
+      "url": "https://futurism.com/future-society/tesla-suspend-cybercab-guardrail-crash",
+      "date": "2026/12/18 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "謝罪の技術において、タイミングは重要である。",
+      "enTitle": "In the art of apologizing, timing matters",
+      "url": "https://phys.org/news/2026-12-art.html",
+      "date": "2026/12/18 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "絶滅した種を「復活」させる方法はないし、それは生きている種を救う緊急性から注意をそらすことになる。",
+      "enTitle": "There's no way to 'de‑extinct' lost species—and it distracts from the urgency of saving living ones",
+      "url": "https://phys.org/news/2026-12-deextinct-lost-species-distracts-urgency.html",
+      "date": "2026/12/18 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "学校での銃暴力事件を実際に防ぐものは何なのか？公衆衛生研究は、ドアの鍵や防犯カメラ以外にも重要な点を指摘している。",
+      "enTitle": "What actually prevents school gun violence? Public health research points beyond door locks and security cameras",
+      "url": "https://phys.org/news/2026-12-school-gun-violence-health-door.html",
+      "date": "2026/12/18 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "ペンシルベニア州パーカシーにあるパール・S・バック国定歴史建造物",
+      "enTitle": "Pearl S. Buck National Historic Landmark in Perkasie, Pennsylvania",
+      "url": "https://www.atlasobscura.com/places/pearl-s-buck-national-historic-landmark",
+      "date": "2026/12/18 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "カリフォルニア州リバーサイドのタイプライター・ミューズ",
+      "enTitle": "Typewriter Muse in Riverside, California",
+      "url": "https://www.atlasobscura.com/places/typewriter-muse",
+      "date": "2026/12/18 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "イギリス、スカーバラにあるグランドホテルの模型",
+      "enTitle": "Model of the Grand Hotel in Scarborough, England",
+      "url": "https://www.atlasobscura.com/places/model-of-the-grand-hotel",
+      "date": "2026/12/18 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "考古学者たちは、地中海南東部の水面下わずか数フィートの地点で、3200年前の沈没した町を発見した。",
+      "enTitle": "Archaeologists Uncovered A 3,200-Year-Old Submerged Town Just A Few Feet Below The Surface Of The Southeastern Mediterranean",
+      "url": "https://allthatsinteresting.com/tel-nami-submerged-ancient-settlement",
+      "date": "2026/12/18 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "殺人、自殺、そして悲劇：歴史上最も謎に包まれたクルーズ船失踪事件9選",
+      "enTitle": "Murder, Suicide, And Tragedy: 9 Of History’s Most Mysterious Cruise Ship Disappearances",
+      "url": "https://allthatsinteresting.com/cruise-ship-disappearances",
+      "date": "2026/12/18 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "28ドルで、15台のデバイスを永久に保護できます。",
+      "enTitle": "For $28, you can protect 15 devices forever",
+      "url": "https://boingboing.net/2026/12/17/for-28-you-can-protect-15-devices-forever.html",
+      "date": "2026/12/18 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "オーランドのエピック・ユニバースの隣に、新たな球体施設が建設される可能性がある。",
+      "enTitle": "A new Sphere may be built next to Epic Universe in Orlando",
+      "url": "https://boingboing.net/2026/12/17/universal-may-build-a-sphere-next-to-epic-universe-in-orlando.html",
+      "date": "2026/12/18 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "アダム・サンドラー主演の映画『ピクセル』がアートハウス映画の予告編として再編集される",
+      "enTitle": "Adam Sandler's Pixels gets recut as an arthouse movie trailer",
+      "url": "https://boingboing.net/2026/12/17/adam-sandlers-pixels-gets-recut-as-an-arthouse-movie-trailer.html",
+      "date": "2026/12/18 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "マムダニ氏が「富裕層への課税」集会への参加を促すために抗議者に金銭を支払ったという証拠はない",
+      "enTitle": "No proof Mamdani paid protesters to attend 'Tax the Rich' rally",
+      "url": "https://www.snopes.com/fact-check/mamdani-tax-the-rich-rally/",
+      "date": "2026/12/18 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "トランプ氏が名誉FBI捜査官としてエプスタイン事件のファイルから名前を削除できるという主張を調査中",
+      "enTitle": "Investigating claim Trump's name can be redacted from Epstein files as honorary FBI agent",
+      "url": "https://www.snopes.com/news/2026/12/17/trump-epstein-files-fbi-agent/",
+      "date": "2026/12/18 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "米国最高裁判所は、聖書に手を置いて宣誓しないことは「神に誓って」条項に違反すると判決を下したのか？",
+      "enTitle": "Did US Supreme Court say oaths not taken on Bible violate 'so help me God' clause?",
+      "url": "https://www.snopes.com/fact-check/supreme-court-affirm-oaths-bible/",
+      "date": "2026/12/18 12:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1016,190 +1200,6 @@
       "enTitle": "These 3D-printed toy foods look better than store-bought ones",
       "url": "https://boingboing.net/2026/12/14/3d-printed-play-food.html",
       "date": "2026/12/15 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "フランス人アーティストのエステル・クレティアンが、二股に分かれた木の幹に巨大なレースの下着を着せる",
-      "enTitle": "French artist Estelle Chrétien dresses forked tree trunks in giant lace undies",
-      "url": "https://boingboing.net/2026/12/14/estelle-chretien-tree-undies.html",
-      "date": "2026/12/15 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "間近で見ると、このノミほどの大きさの赤いトビムシは、まるで歩く刺身のようだ。",
-      "enTitle": "Up close, this flea-sized red springtail looks like walking sashimi",
-      "url": "https://boingboing.net/2026/12/14/red-springtail-macro.html",
-      "date": "2026/12/15 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "民主党は2027年にトランプ大統領を弾劾する計画を立てているのか？分かっていること",
-      "enTitle": "Are Democrats planning to impeach Trump in 2027? What we know",
-      "url": "https://www.snopes.com/news/2026/12/14/democrats-trump-impeachment-2027/",
-      "date": "2026/12/15 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "自動スパゲッティフォーク？遠心分離式分娩装置？これらの発明品が設計図から実用化されなかったのも無理はない。",
-      "enTitle": "An automated spaghetti fork? A centrifugal birthing device? No wonder these inventions never made it off the drawing board",
-      "url": "https://www.livescience.com/technology/engineering/the-black-book-interview",
-      "date": "2026/12/15 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "グスタフソンのそり：バイキングの女王にふさわしい、1200年前の荘厳な雪上交通手段",
-      "enTitle": "Gustafson's sleigh: 1,200-year-old majestic snow transportation fit for a Viking queen",
-      "url": "https://www.livescience.com/archaeology/vikings/gustafsons-sleigh-1-200-year-old-majestic-snow-transportation-fit-for-a-viking-queen",
-      "date": "2026/12/15 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "ガラスと液体の水はなぜ透明なのか？",
-      "enTitle": "Why are glass and liquid water transparent?",
-      "url": "https://www.livescience.com/chemistry/why-are-glass-and-liquid-water-transparent",
-      "date": "2026/12/15 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "失われた世界ジーランディアでは、小惑星衝突後も恐竜が繁栄していた。",
-      "enTitle": "In the lost world of Zealandia, dinosaurs thrived long after the asteroid impact",
-      "url": "https://www.newscientist.com/article/2593174-in-the-lost-world-of-zealandia-dinosaurs-thrived-long-after-the-asteroid-impact/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/15 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "キム・スタンリー・ロビンソンが2033年の南極大陸を想像する",
-      "enTitle": "Kim Stanley Robinson imagines Antarctica in 2033",
-      "url": "https://www.newscientist.com/article/2601200-kim-stanley-robinson-imagines-antarctica-in-2033/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/15 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "キム・スタンリー・ロビンソンが語る、今世紀における南極の重要な役割",
-      "enTitle": "Kim Stanley Robinson on Antarctica’s crucial role this century",
-      "url": "https://www.newscientist.com/article/2600325-kim-stanley-robinson-on-antarcticas-crucial-role-this-century/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/15 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "OpenAIの第4四半期の収益は惨憺たる結果だった",
-      "enTitle": "OpenAI’s Fourth-Quarter Revenue Is a Disaster",
-      "url": "https://futurism.com/artificial-intelligence/openai-fourth-quarter-revenue-disaster",
-      "date": "2026/12/15 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "クリスマス野菜に新しい遺伝子が必要な理由",
-      "enTitle": "Why Christmas vegetables need new genes",
-      "url": "https://phys.org/news/2026-12-christmas-vegetables-genes.html",
-      "date": "2026/12/15 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "顔を作る：ビタミンAシグナル伝達が顔の発達をどのように導くか",
-      "enTitle": "Making faces: How vitamin A signaling guides facial development",
-      "url": "https://phys.org/news/2026-12-vitamin-facial.html",
-      "date": "2026/12/15 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "ロマンティックコメディから心理スリラーまで、映画の選択は性格特性を反映する",
-      "enTitle": "From rom-coms to psychological thrillers, movie choices reflect personality traits",
-      "url": "https://phys.org/news/2026-12-rom-coms-psychological-thrillers-movie.html",
-      "date": "2026/12/15 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "バーモント州ウッドストックにある歴史的なタフツビル屋根付き橋",
-      "enTitle": "Historic Taftsville Covered Bridge in Woodstock, Vermont",
-      "url": "https://www.atlasobscura.com/places/historic-taftsville-covered-bridge",
-      "date": "2026/12/15 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "マーゴット・ロビーは映画『バービー』の収益でコーヒーショップを購入し、困っている人々のための無料カフェにしたのだろうか？",
-      "enTitle": "Did Margot Robbie use 'Barbie' earnings to buy coffee shop, make it free cafe for people in need?",
-      "url": "https://www.snopes.com/fact-check/margot-robbie-coffee-shop-cafe/",
-      "date": "2026/12/15 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "ジェフリー・エプスタインは、噂されている写真とは異なり、テルアビブを歩き回っているわけではない。",
-      "enTitle": "Jeffrey Epstein isn't walking around Tel Aviv, despite purported images",
-      "url": "https://www.snopes.com/fact-check/epstein-tel-aviv-fake/",
-      "date": "2026/12/15 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "ジムの利用者が、防犯カメラの映像を使ってAIが生成したヌード写真の山を発見し、恐怖に震える",
-      "enTitle": "Gym Goers Horrified After Discovering Cache of AI-Generated Nudes Made Using Their Security Footage",
-      "url": "https://futurism.com/artificial-intelligence/gym-goers-horrified-ai-nudes",
-      "date": "2026/12/14 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "Waymoが自慢するロボットタクシーの走行距離のほぼ半分は、乗客ゼロの乗車によるものだ。",
-      "enTitle": "Nearly Half of the Miles That Waymo Brags Its Robotaxis Have Driven Come From Rides With Zero Passengers",
-      "url": "https://futurism.com/advanced-transport/half-miles-waymo-empty",
-      "date": "2026/12/14 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "グーグル、AIが9歳の少女に性的虐待を加えたとして訴訟を起こされる",
-      "enTitle": "Google Hit With Lawsuit Over AI Sexually Abusing 9-Year-Old Girl",
-      "url": "https://futurism.com/future-society/google-lawsuit-ai-abuse-girl",
-      "date": "2026/12/14 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "犬と人間の寿命パターンを関連付ける研究",
-      "enTitle": "Study connects dog and human longevity patterns",
-      "url": "https://phys.org/news/2026-12-dog-human-longevity-patterns.html",
-      "date": "2026/12/14 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "北極では2026年に記録的な緑化が見られ、海洋酸性化が悪化し、初めて広範囲にわたる腐食性海洋盆地が出現した。",
-      "enTitle": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin",
-      "url": "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html",
-      "date": "2026/12/14 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "科学者たちが液体中の電子運動の最初の瞬間を捉える",
-      "enTitle": "Scientists capture the first moments of electron motion in liquids",
-      "url": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html",
-      "date": "2026/12/14 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "AOが選ぶ2026年のRedditで最も話題になった瞬間",
-      "enTitle": "AO’s Most Viral Reddit Moments of 2026",
-      "url": "https://www.atlasobscura.com/articles/viral-reddit-moments-2026",
-      "date": "2026/12/14 12:21"
     }
   ]
 }
