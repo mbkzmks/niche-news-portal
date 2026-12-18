@@ -1,6 +1,110 @@
 {
-  "updatedAt": "2026/12/18 12:22",
+  "updatedAt": "2026/12/19 00:23",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "気をつけろ、この鳥は最大10フィート（約3メートル）も酸を吐き出すことができるぞ！",
+      "enTitle": "Watch out, this bird can spit acid up to 10 feet!",
+      "url": "https://www.livescience.com/animals/birds/turkey-vulture-watch-out-this-bird-can-spit-acid-up-to-10-feet",
+      "date": "2026/12/19 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "米国で承認された神経刺激装置は、ADHDの子供には実際には効果がない可能性がある。",
+      "enTitle": "US-approved nerve stimulator may not actually help children with ADHD",
+      "url": "https://www.newscientist.com/article/2605444-us-approved-nerve-stimulator-may-not-actually-help-children-with-adhd/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/19 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "新たな種類の力が初めて直接測定された。",
+      "enTitle": "A new kind of force has been directly measured for the first time",
+      "url": "https://www.newscientist.com/article/2604883-a-new-kind-of-force-has-been-directly-measured-for-the-first-time/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/19 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "2026年に私たちが最も愛したSF番組5選（オーストラリアの隠れた名作も含む）",
+      "enTitle": "The 5 sci-fi shows we loved most in 2026, including a hidden Australian gem",
+      "url": "https://www.newscientist.com/article/2604632-the-5-sci-fi-shows-we-loved-most-in-2026-including-a-hidden-australian-gem/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/19 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "「教育用チャットボット」を利用する10代の若者は、同年代の若者よりも成績がはるかに悪いことが判明した。",
+      "enTitle": "Teens Who Use “Educational Chatbots” Are Performing Far Worse Than Their Peers, Paper Finds",
+      "url": "https://futurism.com/artificial-intelligence/teens-educational-chatbots-performance",
+      "date": "2026/12/19 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "ダリオ・アモデイに対する批判が高まっている",
+      "enTitle": "The Knives Are Out for Dario Amodei",
+      "url": "https://futurism.com/artificial-intelligence/knives-out-dario-amodei",
+      "date": "2026/12/19 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "教育用チャットボットが10代の認知能力低下と関連している可能性",
+      "enTitle": "Educational chatbots linked to lower cognitive scores in teens",
+      "url": "https://phys.org/news/2026-12-chatbots-linked-cognitive-scores-teens.html",
+      "date": "2026/12/19 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "五大湖の洪水対策：3種類の洪水すべてを評価できる新ツール",
+      "enTitle": "Mitigating Great Lakes flooding: New tool assesses all 3 flood types",
+      "url": "https://phys.org/news/2026-12-mitigating-great-lakes-tool.html",
+      "date": "2026/12/19 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "筋肉以外にも：男性の理想的な外見の第二の要素が研究で明らかに",
+      "enTitle": "Beyond muscles: Study finds a second ideal male appearance",
+      "url": "https://phys.org/news/2026-12-muscles-ideal-male.html",
+      "date": "2026/12/19 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Improbable Research",
+      "title": "BBCがイグノーベル賞授賞式を取材し、喜びを分かち合う",
+      "enTitle": "A joyous BBC visit to the Ig Nobel Prize ceremony",
+      "url": "https://improbable.com/2026/12/18/a-joyous-bbc-visit-to-the-ig-nobel-prize-ceremony/",
+      "date": "2026/12/19 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "スウェーデン、ヨーテボリのブルンスロックスポエシ",
+      "enTitle": "Brunnslockspoesi in Gothenburg, Sweden",
+      "url": "https://www.atlasobscura.com/places/brunnslockspoesi",
+      "date": "2026/12/19 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "ペンシルベニア州のブータン人コミュニティは、大規模なメディケイド詐欺を行っているのか？",
+      "enTitle": "Is Bhutanese community in Pennsylvania committing mass Medicaid fraud?",
+      "url": "https://www.snopes.com/news/2026/12/18/bhutanese-medicaid-fraud/",
+      "date": "2026/12/19 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "G20首脳がトリップアドバイザーでトランプ氏のマイアミのリゾートに1つ星のレビューを残したことに、トランプ氏は「激怒」したのか？真相はこうだ。",
+      "enTitle": "Was Trump 'furious' after G20 leaders left his Miami resort 1-star reviews on Tripadvisor? Here's the truth",
+      "url": "https://www.snopes.com/fact-check/trump-g20-leader-reviews/",
+      "date": "2026/12/19 0:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1095,110 +1199,6 @@
       "title": "Truth Socialの株価が、Fusion Energy Companyとの奇妙な合併を経て、史上最低水準にまで下落した。",
       "enTitle": "Truth Social Stock Sinks to Lowest Point in History as It Undergoes Bizarre Merger With Fusion Energy Company",
       "url": "https://futurism.com/future-society/truth-social-stock-sinks-bizarre-merger-fusion",
-      "date": "2026/12/15 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "AIのゴッドファーザーが「銀行破綻に備えよ」と警告",
-      "enTitle": "Get Ready for Banks to Collapse, Says Godfather of AI",
-      "url": "https://futurism.com/artificial-intelligence/bank-collapse-finance-geoffrey-hinton-ai-godfather",
-      "date": "2026/12/15 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "中国の探査機が岩石質の小惑星からサンプルを採取――次はどうなるのか？",
-      "enTitle": "Chinese probe collects sample from rocky asteroid—so what's next?",
-      "url": "https://phys.org/news/2026-12-chinese-probe-sample-rocky-asteroid.html",
-      "date": "2026/12/15 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "魚の光を制御する新たな技術がスマート素材の開発につながる可能性",
-      "enTitle": "Newly discovered trick for controlling light in fish could inspire smart materials",
-      "url": "https://phys.org/news/2026-12-newly-fish-smart-materials.html",
-      "date": "2026/12/15 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "反強誘電性に代わる一次分極プロセス",
-      "enTitle": "A first-order polarization process as an alternative to antiferroelectricity",
-      "url": "https://phys.org/news/2026-12-polarization-alternative-antiferroelectricity.html",
-      "date": "2026/12/15 12:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "Mysterious Universe",
-      "title": "彼女のそっくりさんがドアの外にいた",
-      "enTitle": "Her Double Was Outside the Door",
-      "url": "https://mysteriousuniverse.org/2026/12/Her-Double-Was-Outside-the-Door/",
-      "date": "2026/12/15 12:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "Mysterious Universe",
-      "title": "ハイカーたちの背後で何かがノックしていた",
-      "enTitle": "Something Was Knocking Behind the Hikers",
-      "url": "https://mysteriousuniverse.org/2026/12/Something-Was-Knocking-Behind-the-Hikers/",
-      "date": "2026/12/15 12:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "Mysterious Universe",
-      "title": "枝の中の青い顔",
-      "enTitle": "A Blue Face in the Branches",
-      "url": "https://mysteriousuniverse.org/2026/12/A-Blue-Face-in-the-Branches/",
-      "date": "2026/12/15 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "ガーンジー島セントピーターポートでのヴィクターとの降霊会",
-      "enTitle": "A Séance With Victor in Saint Peter Port, Guernsey",
-      "url": "https://www.atlasobscura.com/places/a-seance-with-victor",
-      "date": "2026/12/15 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "ノルウェー、トロムソの Fjellet P-Hus (Fjellet パーキング ハウスまたは Fjellet パーキング トンネル)",
-      "enTitle": "Fjellet P-Hus (Fjellet Parking House or Fjellet Parking Tunnel) in Tromsø, Norway",
-      "url": "https://www.atlasobscura.com/places/fjellet-p-hus-fjellet-parking-house-or-fjellet-parking-tunnel",
-      "date": "2026/12/15 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "スコットランド、エディンバラの医師ギャラリー",
-      "enTitle": "Physicians’ Gallery in Edinburgh, Scotland",
-      "url": "https://www.atlasobscura.com/places/physicians-gallery",
-      "date": "2026/12/15 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "研究者たちが、ポンペイで発見された2000年前の忘れ去られたフレスコ画を修復した。そこにはヘラクレスの聖なる島と巨大なタコが描かれていた。",
-      "enTitle": "Researchers Just Restored A Forgotten 2,000-Year-Old Fresco From Pompeii Depicting The Sacred Island Of Hercules And A Giant Octopus",
-      "url": "https://allthatsinteresting.com/italy-pompeii-petra-herculis-octopus-fresco",
-      "date": "2026/12/15 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "一般市民が自らの手で正義を実現した、実話に基づく11の自警団物語",
-      "enTitle": "11 Real-Life Vigilante Stories Of Ordinary Citizens Taking Justice Into Their Own Hands",
-      "url": "https://allthatsinteresting.com/real-life-vigilantes",
-      "date": "2026/12/15 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "これらの3Dプリントされたおもちゃの食べ物は、市販のものよりも見栄えが良い。",
-      "enTitle": "These 3D-printed toy foods look better than store-bought ones",
-      "url": "https://boingboing.net/2026/12/14/3d-printed-play-food.html",
       "date": "2026/12/15 12:21"
     }
   ]
