@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026/12/19 12:22",
+  "updatedAt": "2026/12/20 00:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "「おならをする」彗星が前代未聞の現象を起こす",
+      "enTitle": "Farting' comet does something never seen before",
+      "url": "https://www.livescience.com/space/comets/farting-comet-does-something-never-seen-before",
+      "date": "2026/12/20 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "「視野を広げることができるだろう」：新たな研究は、人々が「実生活で」幻覚剤をどのように使用しているかを分析することを目的としている。",
+      "enTitle": "We'll be able to expand that horizon': New study aims to analyze the ways people are using psychedelics 'in the wild'",
+      "url": "https://www.livescience.com/health/neuroscience/well-be-able-to-expand-that-horizon-new-study-aims-to-analyze-the-ways-people-are-using-psychedelics-in-the-wild",
+      "date": "2026/12/20 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "木の中には不滅のものもあるのだろうか？",
+      "enTitle": "Are some trees immortal?",
+      "url": "https://www.livescience.com/planet-earth/plants/are-some-trees-immortal",
+      "date": "2026/12/20 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "最新の数学崩壊は、責任ある科学的情報開示の新たな最低水準である。",
+      "enTitle": "The latest mathpocalypse drop is a new low for responsible scientific disclosure",
+      "url": "https://www.newscientist.com/article/2605378-the-latest-mathpocalypse-drop-is-a-new-low-for-responsible-scientific-disclosure/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/20 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "遍在する監視と強力なAIが急速に完全な監視パノプティコンを作り出している",
+      "enTitle": "Ubiquitous Surveillance Plus Powerful AI Is Rapidly Creating a Total Surveillance Panopticon",
+      "url": "https://futurism.com/future-society/surveillance-powerful-ai-panopticon-ice-chatgpt",
+      "date": "2026/12/20 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "ある男性がアントロピック社の本社前でほぼ1ヶ月間断食を続けている。",
+      "enTitle": "A Man Has Been Starving Himself Outside Anthropic’s Headquarters for Almost a Month",
+      "url": "https://futurism.com/artificial-intelligence/activist-starving-himself-anthropic-headquarters-ai-protest",
+      "date": "2026/12/20 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "全く無実の男性が、誤ったAI認識に基づいて子供を誘い出したとして逮捕され、刑務所で殺されるのではないかと恐れている。",
+      "enTitle": "Completely Innocent Man Afraid He’ll Be Killed in Jail After Being Arrested for Luring a Child Based on False AI Recognition",
+      "url": "https://futurism.com/artificial-intelligence/innocent-man-jail-arrested-ai-facial-recognition",
+      "date": "2026/12/20 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "先の尖った靴は、裕福なオランダ人に足の関節炎がより多く見られた理由を説明するのに役立つかもしれない。",
+      "enTitle": "Pointed shoes may help explain why foot arthritis was more common in wealthy Dutch",
+      "url": "https://phys.org/news/2026-12-foot-arthritis-common-wealthy-dutch.html",
+      "date": "2026/12/20 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "AIは、有名な「ミレニアム数学問題」の解決に役立っている。しかし、これらの問題とは一体何なのか、そしてなぜ重要なのか？",
+      "enTitle": "AI is helping solve famous 'Millennium' math problems—but what are these problems and why do they matter?",
+      "url": "https://phys.org/news/2026-12-ai-famous-millennium-math-problems.html",
+      "date": "2026/12/20 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "偶然の発見により、空気中の信号を利用したインフルエンザ検査法が開発された。",
+      "enTitle": "Accidental discovery leads to a flu test that uses an airborne signal",
+      "url": "https://phys.org/news/2026-12-accidental-discovery-flu-airborne.html",
+      "date": "2026/12/20 0:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1120,86 +1200,6 @@
       "enTitle": "Paleontologists In Ethiopia Found The Remains Of An Enormous Elephant That Our Ancestors Butchered While Fighting Off Crocodiles And Hyenas 2.6 Million Years Ago",
       "url": "https://allthatsinteresting.com/ethiopia-prehistoric-elephant-butchered-by-hominins",
       "date": "2026/12/16 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "ピカチュウのイラストレーターカードが168万7500ドルで落札されました。一体誰がこんなカードを買っているのでしょうか？",
-      "enTitle": "A Pikachu Illustrator card sold for $1,687,500. Who is buying these?",
-      "url": "https://boingboing.net/2026/12/15/pikachu-illustrator-heritage.html",
-      "date": "2026/12/16 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "5人のIT系イケメン、1人のサイケデリックな男、そして彼らを食い尽くす菌類",
-      "enTitle": "Five tech bros, one psychedelic, and a fungus that eats them",
-      "url": "https://boingboing.net/2026/12/15/five-tech-bros-one-psychedelic-and-a-fungus-that-eats-them.html",
-      "date": "2026/12/16 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "小さなイタチが男とそのニワトリ、そしてスリッパを恐怖に陥れた。",
-      "enTitle": "A tiny weasel terrorized a man, his chickens, and his slippers",
-      "url": "https://boingboing.net/2026/12/15/weasel-chases-man.html",
-      "date": "2026/12/16 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "エル＝サイード氏とウィットマー氏は、ミシガン州でのアルコールとベーコンの販売禁止を発表したのですか？",
-      "enTitle": "Did El-Sayed and Whitmer announce alcohol, bacon ban for Michigan?",
-      "url": "https://www.snopes.com/fact-check/el-sayed-ban-alcohol-bacon-michigan/",
-      "date": "2026/12/16 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "ベット・ミドラーは、マムダニのセカンドハウス税のせいでマンハッタンのミッドタウンから追い出されたと言ったのだろうか？",
-      "enTitle": "Did Bette Midler say Mamdani's pied-à-terre tax pushed her out of midtown Manhattan?",
-      "url": "https://www.snopes.com/fact-check/bette-midler-tax-bill-mamdani/",
-      "date": "2026/12/16 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "DNAの発見は、ワトソンとクリックよりも前にロザリンド・フランクリンによってなされた。",
-      "enTitle": "The DNA discovery Rosalind Franklin made before Watson and Crick",
-      "url": "https://www.livescience.com/chemistry/the-dna-discovery-rosalind-franklin-made-before-watson-and-crick",
-      "date": "2026/12/16 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "生と死の狭間にある「黄昏時」に記録された脳波データは、私たちが死ぬときに何が起こるのかについて、より多くのことを明らかにしている。",
-      "enTitle": "Brain recordings captured in the 'twilight' between life and death are revealing more about what happens when we die",
-      "url": "https://www.livescience.com/health/neuroscience/brain-recordings-captured-in-the-twilight-between-life-and-death-are-revealing-more-about-what-happens-when-we-die",
-      "date": "2026/12/16 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "12月のクリスマスイブに見られる「コールドムーン」は、2018年以来最大かつ最も明るいスーパームーンとなる。",
-      "enTitle": "December's Christmas Eve 'Cold Moon' will be the biggest and brightest supermoon since 2018",
-      "url": "https://www.livescience.com/space/the-moon/decembers-full-cold-moon-arrives-just-in-time-for-christmas-how-to-see-the-biggest-and-brightest-supermoon-since-2018",
-      "date": "2026/12/16 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "2026年には、猛暑と連鎖的な災害がますます常態化していった。",
-      "enTitle": "Intense heat and rolling catastrophes became increasingly normal in 2026",
-      "url": "https://www.newscientist.com/article/2604095-intense-heat-and-rolling-catastrophes-became-increasingly-normal-in-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/16 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "チャールズ・ダーウィンのソーホー・クリスマス",
-      "enTitle": "Charles Darwin’s Soho Christmas",
-      "url": "https://www.newscientist.com/article/2588586-charles-darwins-soho-christmas/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/16 0:21"
     }
   ]
 }
