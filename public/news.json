@@ -1,6 +1,110 @@
 {
-  "updatedAt": "2026/12/22 12:22",
+  "updatedAt": "2026/12/23 00:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "これらは世界最古の毒物兵器として知られているものだろうか？",
+      "enTitle": "Are these the world’s oldest known poison weapons?",
+      "url": "https://www.livescience.com/archaeology/are-these-the-worlds-oldest-known-poison-weapons",
+      "date": "2026/12/23 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "記録破りの実験で、物理学者たちはこれまでで最も重い物体をほぼ量子状態に置くことに成功した。",
+      "enTitle": "In record-breaking experiment, physicists put the heaviest object yet into a near-quantum state",
+      "url": "https://www.livescience.com/physics-mathematics/quantum-physics/in-record-breaking-experiment-physicists-put-the-heaviest-object-yet-into-a-near-quantum-state",
+      "date": "2026/12/23 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "一部の専門家は、人工知能を意識を持つ存在として扱う必要があると主張している。しかし、その影響は危険だ。",
+      "enTitle": "Some experts say we need to treat AI as if it were conscious. The implications are dangerous.",
+      "url": "https://www.livescience.com/technology/artificial-intelligence/ai-companies-dont-seriously-think-their-chatbots-might-be-conscious-heres-the-proof-opinion",
+      "date": "2026/12/23 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "12,300年前、南米の先住民は砂漠のオアシスに野営していた。",
+      "enTitle": "Early South Americans camped at an oasis in the desert 12,300 years ago",
+      "url": "https://www.newscientist.com/article/2605938-earlier-south-americans-camped-at-an-oasis-in-the-desert-12300-years-ago/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/23 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "古代の木炭から発見された生物は、他のどの生物とも似ていないようだ。",
+      "enTitle": "Organisms found in ancient charcoal appear to be like no other kind of life",
+      "url": "https://www.newscientist.com/article/2605436-organisms-found-in-ancient-charcoal-appear-to-be-like-no-other-kind-of-life/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/23 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "オゼンピックのような薬の代替として、自分自身のGLP-1分泌を促進することは可能でしょうか？",
+      "enTitle": "Can we boost our own GLP-1 as an alternative to drugs like Ozempic?",
+      "url": "https://www.newscientist.com/article/2602270-can-we-boost-our-own-glp-1-as-an-alternative-to-drugs-like-ozempic/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/23 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "OpenAIを解雇された内部関係者が、超知能研究を無期限に停止する必要があると警告",
+      "enTitle": "Fired OpenAI Insider Warns That We Need to Shut Down Work on Superintelligence Indefinitely",
+      "url": "https://futurism.com/future-society/openai-insider-warns-superintelligence-safety-research",
+      "date": "2026/12/23 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "男性がアントロピック本社前で1ヶ月間絶食した後、病院へ搬送される",
+      "enTitle": "Man Goes to Hospital After Starving Himself Outside Anthropic’s Headquarters for a Month",
+      "url": "https://futurism.com/artificial-intelligence/activist-hospital-starving-hunger-strike-anthropic-protest",
+      "date": "2026/12/23 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "笑う山のオウムは日当たりの良い場所を見つける",
+      "enTitle": "Laughing mountain parrots find their place in the sun",
+      "url": "https://phys.org/news/2026-12-mountain-parrots-sun.html",
+      "date": "2026/12/23 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "白い服は夏に本当に涼しくしてくれるのでしょうか？必ずしもそうとは限りません。",
+      "enTitle": "Do white clothes actually keep us cooler in summer? Not always",
+      "url": "https://phys.org/news/2026-12-white-cooler-summer.html",
+      "date": "2026/12/23 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "エルニーニョ現象は1月にピークを迎え、その後も強い状態が続く見込み：国連",
+      "enTitle": "El Niño to peak in January, then stay strong: UN",
+      "url": "https://phys.org/news/2026-12-el-nio-peak-january-stay.html",
+      "date": "2026/12/23 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Improbable Research",
+      "title": "ドローンによる現代版クジラの鼻水採取：全ゲノムシーケンス",
+      "enTitle": "Latter-Day Whale-Snot Collection by Drone: Whole Genome Sequencing",
+      "url": "https://improbable.com/2026/12/22/latter-day-whale-snot-collection-by-drone-whole-genome-sequencing/",
+      "date": "2026/12/23 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "ベトナム、トゥイフックのランソン神学校",
+      "enTitle": "Lang Song Seminary in Tuy Phuoc, Vietnam",
+      "url": "https://www.atlasobscura.com/places/lang-song-seminary",
+      "date": "2026/12/23 0:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1096,110 +1200,6 @@
       "enTitle": "There's no way to 'de‑extinct' lost species—and it distracts from the urgency of saving living ones",
       "url": "https://phys.org/news/2026-12-deextinct-lost-species-distracts-urgency.html",
       "date": "2026/12/18 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "学校での銃暴力事件を実際に防ぐものは何なのか？公衆衛生研究は、ドアの鍵や防犯カメラ以外にも重要な点を指摘している。",
-      "enTitle": "What actually prevents school gun violence? Public health research points beyond door locks and security cameras",
-      "url": "https://phys.org/news/2026-12-school-gun-violence-health-door.html",
-      "date": "2026/12/18 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "ペンシルベニア州パーカシーにあるパール・S・バック国定歴史建造物",
-      "enTitle": "Pearl S. Buck National Historic Landmark in Perkasie, Pennsylvania",
-      "url": "https://www.atlasobscura.com/places/pearl-s-buck-national-historic-landmark",
-      "date": "2026/12/18 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "カリフォルニア州リバーサイドのタイプライター・ミューズ",
-      "enTitle": "Typewriter Muse in Riverside, California",
-      "url": "https://www.atlasobscura.com/places/typewriter-muse",
-      "date": "2026/12/18 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "イギリス、スカーバラにあるグランドホテルの模型",
-      "enTitle": "Model of the Grand Hotel in Scarborough, England",
-      "url": "https://www.atlasobscura.com/places/model-of-the-grand-hotel",
-      "date": "2026/12/18 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "考古学者たちは、地中海南東部の水面下わずか数フィートの地点で、3200年前の沈没した町を発見した。",
-      "enTitle": "Archaeologists Uncovered A 3,200-Year-Old Submerged Town Just A Few Feet Below The Surface Of The Southeastern Mediterranean",
-      "url": "https://allthatsinteresting.com/tel-nami-submerged-ancient-settlement",
-      "date": "2026/12/18 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "殺人、自殺、そして悲劇：歴史上最も謎に包まれたクルーズ船失踪事件9選",
-      "enTitle": "Murder, Suicide, And Tragedy: 9 Of History’s Most Mysterious Cruise Ship Disappearances",
-      "url": "https://allthatsinteresting.com/cruise-ship-disappearances",
-      "date": "2026/12/18 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "28ドルで、15台のデバイスを永久に保護できます。",
-      "enTitle": "For $28, you can protect 15 devices forever",
-      "url": "https://boingboing.net/2026/12/17/for-28-you-can-protect-15-devices-forever.html",
-      "date": "2026/12/18 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "オーランドのエピック・ユニバースの隣に、新たな球体施設が建設される可能性がある。",
-      "enTitle": "A new Sphere may be built next to Epic Universe in Orlando",
-      "url": "https://boingboing.net/2026/12/17/universal-may-build-a-sphere-next-to-epic-universe-in-orlando.html",
-      "date": "2026/12/18 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "アダム・サンドラー主演の映画『ピクセル』がアートハウス映画の予告編として再編集される",
-      "enTitle": "Adam Sandler's Pixels gets recut as an arthouse movie trailer",
-      "url": "https://boingboing.net/2026/12/17/adam-sandlers-pixels-gets-recut-as-an-arthouse-movie-trailer.html",
-      "date": "2026/12/18 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "マムダニ氏が「富裕層への課税」集会への参加を促すために抗議者に金銭を支払ったという証拠はない",
-      "enTitle": "No proof Mamdani paid protesters to attend 'Tax the Rich' rally",
-      "url": "https://www.snopes.com/fact-check/mamdani-tax-the-rich-rally/",
-      "date": "2026/12/18 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "トランプ氏が名誉FBI捜査官としてエプスタイン事件のファイルから名前を削除できるという主張を調査中",
-      "enTitle": "Investigating claim Trump's name can be redacted from Epstein files as honorary FBI agent",
-      "url": "https://www.snopes.com/news/2026/12/17/trump-epstein-files-fbi-agent/",
-      "date": "2026/12/18 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "米国最高裁判所は、聖書に手を置いて宣誓しないことは「神に誓って」条項に違反すると判決を下したのか？",
-      "enTitle": "Did US Supreme Court say oaths not taken on Bible violate 'so help me God' clause?",
-      "url": "https://www.snopes.com/fact-check/supreme-court-affirm-oaths-bible/",
-      "date": "2026/12/18 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "新しいロボット心臓は、最も一般的でありながら最も理解されていない心不全の形態の一つを模倣できる。",
-      "enTitle": "New robotic heart can mimics one of the most common and least understood forms of heart failure",
-      "url": "https://www.livescience.com/health/heart-circulation/new-robotic-heart-can-mimics-one-of-the-most-common-and-least-understood-forms-of-heart-failure",
-      "date": "2026/12/18 0:21"
     }
   ]
 }
