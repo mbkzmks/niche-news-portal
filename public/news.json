@@ -1,6 +1,182 @@
 {
-  "updatedAt": "2026/12/23 00:22",
+  "updatedAt": "2026/12/23 12:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "「そんなの見せられない…いや、見せよう」：ライアン・レイノルズが、近日公開予定の「アニマル・オッドボールズ」シリーズでウミウシの首切りシーンをナレーションする",
+      "enTitle": "We can't show that … Oh, we're gonna show that': Ryan Reynolds narrates sea slug decapitation in upcoming 'Animal Oddballs' series",
+      "url": "https://www.livescience.com/animals/mollusks/we-cant-show-that-oh-were-gonna-show-that-ryan-reynolds-narrates-sea-slug-decapitation-in-upcoming-animal-oddballs-series",
+      "date": "2026/12/23 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "「その後10年間、自分の判断に自信が持てなかった」：研究者たちが88年ぶりにアメリカの新種の陸生哺乳類を発見した経緯",
+      "enTitle": "I spent the next decade second-guessing myself': How researchers discovered the first new US land mammal in 88 years",
+      "url": "https://www.livescience.com/animals/land-mammals/i-spent-the-next-decade-second-guessing-myself-how-researchers-discovered-the-first-new-us-land-mammal-in-88-years",
+      "date": "2026/12/23 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "コアラが私たちに、なぜ一部の動物が猫のような瞳孔を持っているのかを再考させるきっかけとなっている",
+      "enTitle": "How koalas are forcing us to rethink why some animals have cat-like pupils",
+      "url": "https://www.newscientist.com/article/2605923-vertical-pupils-arent-a-special-adaptation-for-predators-after-all/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/23 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "人間の子宮内部は月明かりのように明るいかもしれない",
+      "enTitle": "The inside of the human womb may be as bright as moonlight",
+      "url": "https://www.newscientist.com/article/2605827-the-inside-of-the-human-womb-may-be-as-bright-as-moonlight/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/23 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "AIがミレニアム賞問題で再び優勝 ― 今年で3度目",
+      "enTitle": "AI claims another Millennium Prize Problem – the third this year",
+      "url": "https://www.newscientist.com/article/2606029-ai-claims-another-millennium-prize-problem-the-third-this-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/23 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "OpenAIとMetaの幹部が、ビジネス指導や魔法のサービスのために魔女を雇っていると報じられている。",
+      "enTitle": "Executives at OpenAI and Meta Have Reportedly Been Hiring Witches for Business Guidance and Magical Services",
+      "url": "https://futurism.com/future-society/ai-lab-tech-companies-witches-astrology-spells",
+      "date": "2026/12/23 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "株価急落を受け、ジェンセン・フアン氏がNVIDIA従業員に謝罪",
+      "enTitle": "Jensen Huang Apologizes to Nvidia Employees as Stock Plummets",
+      "url": "https://futurism.com/artificial-intelligence/jensen-huang-apologizes-to-nvidia-employees-as-stock-plummets",
+      "date": "2026/12/23 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "中国で致死性のコロナウイルスが蔓延している",
+      "enTitle": "A Deadly Coronavirus Is Spreading in China",
+      "url": "https://futurism.com/health-medicine/deadly-coronavirus-spreading-china-mers",
+      "date": "2026/12/23 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "アルミニウム触媒は、リサイクル可能な硫黄含有プラスチック中に異常に長い鎖を形成する。",
+      "enTitle": "Aluminum catalyst builds unusually long chains in recyclable sulfur-containing plastics",
+      "url": "https://phys.org/news/2026-12-aluminum-catalyst-unusually-chains-recyclable.html",
+      "date": "2026/12/23 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "金属の枠を超えて：分子レベルでプログラムされた触媒が硝酸塩をアンモニアに変換する",
+      "enTitle": "Beyond the metal: Molecularly programmed catalyst turns nitrate into ammonia",
+      "url": "https://phys.org/news/2026-12-metal-molecularly-catalyst-nitrate-ammonia.html",
+      "date": "2026/12/23 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "アスガルド古細菌は脂質を膜間で移動させる能力を持ち、この能力が複雑な細胞よりも古い時代に存在していたことを示唆している。",
+      "enTitle": "Asgard archaea move lipids between membranes, hinting that this ability predates complex cells",
+      "url": "https://phys.org/news/2026-12-asgard-archaea-lipids-membranes-hinting.html",
+      "date": "2026/12/23 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "韓国晋州市にある義岩（正義の岩）",
+      "enTitle": "Uiam Rock (Rock of Righteousness) in Jinju-si, South Korea",
+      "url": "https://www.atlasobscura.com/places/uiam-rock-rock-of-righteousness",
+      "date": "2026/12/23 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "日本の小田原市にある江ノ浦天文台",
+      "enTitle": "Enoura Observatory in Odawara, Japan",
+      "url": "https://www.atlasobscura.com/places/enoura-observatory",
+      "date": "2026/12/23 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "イギリス、リーズにあるリーズ・ブリックマンのための模型",
+      "enTitle": "Maquette for the Leeds Brick Man in Leeds, England",
+      "url": "https://www.atlasobscura.com/places/maquette-for-the-leeds-brick-man",
+      "date": "2026/12/23 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "キューバの海岸に埋まっている可能性のあるバイキング船は、ヨーロッパ人が初めてアメリカ大陸に上陸した時期に関する歴史を書き換えるかもしれない。",
+      "enTitle": "A Possible Viking Ship Buried Under A Beach In Cuba Could Rewrite The History Of When Europeans First Landed In The Americas",
+      "url": "https://allthatsinteresting.com/cuba-possible-buried-viking-ship",
+      "date": "2026/12/23 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "マーティン・ジェームズ・モンティ、第二次世界大戦中にナチス・ドイツのためにプロパガンダ放送を行ったアメリカ人パイロット",
+      "enTitle": "Martin James Monti, The American Pilot Who Broadcast Propaganda For Nazi Germany During World War 2",
+      "url": "https://allthatsinteresting.com/martin-james-monti",
+      "date": "2026/12/23 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "ユニコーンのチャーリーがトランスジェンダーの若者たちに勇気づけるメッセージを伝える",
+      "enTitle": "Charlie the Unicorn delivers uplifting message to trans youngsters",
+      "url": "https://boingboing.net/2026/12/22/charlie-the-unicorn-delivers-uplifting-message-to-trans-youngsters.html",
+      "date": "2026/12/23 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "エンジニアや建築家が実際に使用するプログラムをわずか289.97ドルで入手できます。",
+      "enTitle": "Get the program engineers and architects actually use for just $289.97",
+      "url": "https://boingboing.net/2026/12/22/get-the-program-engineers-and-architects-actually-use-for-just-289-97.html",
+      "date": "2026/12/23 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "コリー・レワンドフスキーは、その役職を失ってからずいぶん経ってから、ホテルのフロントで国土安全保障省のバッジを見せびらかした。",
+      "enTitle": "Corey Lewandowski flashed DHS badge at hotel desk long after losing role there",
+      "url": "https://boingboing.net/2026/12/22/corey-lewandowski-flashed-old-dhs-badge-at-hotel-desk.html",
+      "date": "2026/12/23 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "チックフィレイはテキサス州のICE施設の従業員に食事を配達したのか？",
+      "enTitle": "Did Chick-fil-A deliver food for employees of Texas ICE facility?",
+      "url": "https://www.snopes.com/fact-check/chick-fil-a-texas-ice/",
+      "date": "2026/12/23 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "大統領図書館に関する8つの噂を検証",
+      "enTitle": "8 rumors about presidential libraries, examined",
+      "url": "https://www.snopes.com/collections/presidential-libraries-collection/",
+      "date": "2026/12/23 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "トランプ氏は大統領図書館のために赤十字の土地を購入しているのか？分かっていること",
+      "enTitle": "Is Trump buying Red Cross property for his presidential library? What we know",
+      "url": "https://www.snopes.com/news/2026/12/02/trump-red-cross-presidential-library/",
+      "date": "2026/12/23 12:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1024,182 +1200,6 @@
       "enTitle": "US-approved nerve stimulator may not actually help children with ADHD",
       "url": "https://www.newscientist.com/article/2605444-us-approved-nerve-stimulator-may-not-actually-help-children-with-adhd/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
       "date": "2026/12/19 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "新たな種類の力が初めて直接測定された。",
-      "enTitle": "A new kind of force has been directly measured for the first time",
-      "url": "https://www.newscientist.com/article/2604883-a-new-kind-of-force-has-been-directly-measured-for-the-first-time/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/19 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "2026年に私たちが最も愛したSF番組5選（オーストラリアの隠れた名作も含む）",
-      "enTitle": "The 5 sci-fi shows we loved most in 2026, including a hidden Australian gem",
-      "url": "https://www.newscientist.com/article/2604632-the-5-sci-fi-shows-we-loved-most-in-2026-including-a-hidden-australian-gem/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/19 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "「教育用チャットボット」を利用する10代の若者は、同年代の若者よりも成績がはるかに悪いことが判明した。",
-      "enTitle": "Teens Who Use “Educational Chatbots” Are Performing Far Worse Than Their Peers, Paper Finds",
-      "url": "https://futurism.com/artificial-intelligence/teens-educational-chatbots-performance",
-      "date": "2026/12/19 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "ダリオ・アモデイに対する批判が高まっている",
-      "enTitle": "The Knives Are Out for Dario Amodei",
-      "url": "https://futurism.com/artificial-intelligence/knives-out-dario-amodei",
-      "date": "2026/12/19 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "教育用チャットボットが10代の認知能力低下と関連している可能性",
-      "enTitle": "Educational chatbots linked to lower cognitive scores in teens",
-      "url": "https://phys.org/news/2026-12-chatbots-linked-cognitive-scores-teens.html",
-      "date": "2026/12/19 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "五大湖の洪水対策：3種類の洪水すべてを評価できる新ツール",
-      "enTitle": "Mitigating Great Lakes flooding: New tool assesses all 3 flood types",
-      "url": "https://phys.org/news/2026-12-mitigating-great-lakes-tool.html",
-      "date": "2026/12/19 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "筋肉以外にも：男性の理想的な外見の第二の要素が研究で明らかに",
-      "enTitle": "Beyond muscles: Study finds a second ideal male appearance",
-      "url": "https://phys.org/news/2026-12-muscles-ideal-male.html",
-      "date": "2026/12/19 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Improbable Research",
-      "title": "BBCがイグノーベル賞授賞式を取材し、喜びを分かち合う",
-      "enTitle": "A joyous BBC visit to the Ig Nobel Prize ceremony",
-      "url": "https://improbable.com/2026/12/18/a-joyous-bbc-visit-to-the-ig-nobel-prize-ceremony/",
-      "date": "2026/12/19 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "スウェーデン、ヨーテボリのブルンスロックスポエシ",
-      "enTitle": "Brunnslockspoesi in Gothenburg, Sweden",
-      "url": "https://www.atlasobscura.com/places/brunnslockspoesi",
-      "date": "2026/12/19 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "ペンシルベニア州のブータン人コミュニティは、大規模なメディケイド詐欺を行っているのか？",
-      "enTitle": "Is Bhutanese community in Pennsylvania committing mass Medicaid fraud?",
-      "url": "https://www.snopes.com/news/2026/12/18/bhutanese-medicaid-fraud/",
-      "date": "2026/12/19 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "G20首脳がトリップアドバイザーでトランプ氏のマイアミのリゾートに1つ星のレビューを残したことに、トランプ氏は「激怒」したのか？真相はこうだ。",
-      "enTitle": "Was Trump 'furious' after G20 leaders left his Miami resort 1-star reviews on Tripadvisor? Here's the truth",
-      "url": "https://www.snopes.com/fact-check/trump-g20-leader-reviews/",
-      "date": "2026/12/19 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "天文学者が15億回の軌道観測を通して、聖書に登場する「ベツレヘムの星」の真の起源を探求",
-      "enTitle": "Astronomer searches for true source of biblical 'Star of Bethlehem' in study of 1.5 billion orbits",
-      "url": "https://www.livescience.com/space/biblical-star-of-bethlehem-couldnt-have-been-a-real-object-physicist-claims-but-not-everyone-is-convinced",
-      "date": "2026/12/18 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "7000年前の頭蓋骨から、石器時代のドイツで男性が殴打され頭皮を剥がされたことが判明",
-      "enTitle": "7,000-year-old skull reveals man was beaten and scalped in Stone Age Germany",
-      "url": "https://www.livescience.com/archaeology/7-000-year-old-skull-reveals-man-was-beaten-and-scalped-in-stone-age-germany",
-      "date": "2026/12/18 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "石器の発見から、人類は10万年以上前にアラビアに定住したと考えられているが、気候変動によって滅亡へと追いやられた。",
-      "enTitle": "Humans settled in Arabia more than 100,000 years ago, stone tools suggest — but a climatic shift doomed them to fail",
-      "url": "https://www.livescience.com/archaeology/human-evolution/humans-settled-in-arabia-more-than-100-000-years-ago-stone-tools-suggest-but-a-climatic-shift-doomed-them-to-fail",
-      "date": "2026/12/18 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "量子コンピューティングを研究室から産業へ",
-      "enTitle": "Taking quantum computing from lab into industry",
-      "url": "https://www.newscientist.com/article/2604114-taking-quantum-computing-from-lab-into-industry/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/18 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "英国が誇る半導体分野の強みをさらに拡大する",
-      "enTitle": "Scaling up the UK’s sought-after semiconductor strengths",
-      "url": "https://www.newscientist.com/article/2603562-scaling-up-the-uks-sought-after-semiconductor-strengths/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/18 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "アフリカからの初期の移住は、気候が乾燥化するにつれて停滞した可能性がある。",
-      "enTitle": "Early migration out of Africa may have stalled as the climate got drier",
-      "url": "https://www.newscientist.com/article/2605121-early-migration-out-of-africa-may-have-stalled-as-the-climate-got-drier/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/18 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "裁判所は、破産したCharacter.AIがユーザーの極めて親密な会話を中国企業に販売することを禁じ、代わりにアメリカ企業に販売しなければならないと判決を下した。",
-      "enTitle": "Court Decrees That Bankrupt Character.AI Cannot Sell Users’ Deeply Intimate Conversations to Chinese Company, Must Sell to American Company Instead",
-      "url": "https://futurism.com/artificial-intelligence/court-bankrupt-characterai-chinese-american",
-      "date": "2026/12/18 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "市当局、コカイン入り電子タバコで薬物中毒を治療する新たな計画を発表",
-      "enTitle": "City Announces New Plan to Treat Drug Addiction With Cocaine Vapes",
-      "url": "https://futurism.com/health-medicine/geneva-switzerland-cocaine-vape-drug-treatment-harm-reduction",
-      "date": "2026/12/18 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "テスラ、事業拡大からわずか2週間後にサイバーキャブがガードレールに衝突した事故を受け、対応に追われる",
-      "enTitle": "Tesla Scrambling After a Cybercab Smashed Into a Guardrail Just Two Weeks After Expanding Operations",
-      "url": "https://futurism.com/future-society/tesla-suspend-cybercab-guardrail-crash",
-      "date": "2026/12/18 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "謝罪の技術において、タイミングは重要である。",
-      "enTitle": "In the art of apologizing, timing matters",
-      "url": "https://phys.org/news/2026-12-art.html",
-      "date": "2026/12/18 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "絶滅した種を「復活」させる方法はないし、それは生きている種を救う緊急性から注意をそらすことになる。",
-      "enTitle": "There's no way to 'de‑extinct' lost species—and it distracts from the urgency of saving living ones",
-      "url": "https://phys.org/news/2026-12-deextinct-lost-species-distracts-urgency.html",
-      "date": "2026/12/18 12:21"
     }
   ]
 }
