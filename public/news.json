@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026/12/23 12:22",
+  "updatedAt": "2026/12/24 00:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "グロテスク注意！肉食性のスーパーワームが骨格をきれいに食い尽くす10分間の映像を、あなたは我慢して見ることができますか？",
+      "enTitle": "Gross alert! Can you sit through 10 minutes of flesh-eating superworms stripping a skeleton clean?",
+      "url": "https://www.livescience.com/animals/insects/gross-alert-can-sit-through-10-minutes-of-flesh-eating-superworms-stripping-a-skeleton-clean",
+      "date": "2026/12/24 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "「絶対零度」とはどういう意味ですか？",
+      "enTitle": "What does 'absolute zero' mean?",
+      "url": "https://www.livescience.com/physics-mathematics/science-word-of-the-day-absolute-zero",
+      "date": "2026/12/24 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "アインシュタインの相対性理論は、数十年来の化学結合の法則を書き換えた。",
+      "enTitle": "Einstein's relativity rewrites decades-old rule of chemical bonding",
+      "url": "https://www.livescience.com/chemistry/einsteins-relativity-rewrites-decades-old-rule-of-chemical-bonding",
+      "date": "2026/12/24 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "遺伝子の中には記憶を持つものがあり、私たちはそれらを操作する方法を学んでいる。",
+      "enTitle": "Some genes have memories – and we are learning how to manipulate them",
+      "url": "https://www.newscientist.com/article/2606011-some-genes-have-memories-and-were-learning-how-to-manipulate-them/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/24 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "巨大惑星に関する長年の神話が、ついに誤りであることが証明されるかもしれない。",
+      "enTitle": "A long-standing myth about giant planets may finally be proved wrong",
+      "url": "https://www.newscientist.com/article/2605657-a-long-standing-myth-about-giant-planets-may-finally-be-proved-wrong/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/24 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "タデ・トンプソンが選ぶお気に入りのSF小説",
+      "enTitle": "Tade Thompson chooses his favourite science-fiction novel",
+      "url": "https://www.newscientist.com/article/2604752-tade-thompson-chooses-his-favourite-science-fiction-novel/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/24 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "MrBeastの小説にはAI生成の兆候が見られる",
+      "enTitle": "MrBeast’s Novel Shows Signs That It Was AI-Generated",
+      "url": "https://futurism.com/artificial-intelligence/mrbeasts-novel-ai-generated",
+      "date": "2026/12/24 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "テスラ車の運転手がオートパイロットによって首を切断されたと未亡人が証言",
+      "enTitle": "Tesla Driver Decapitated by Autopilot, Widow Says",
+      "url": "https://futurism.com/advanced-transport/tesla-driver-decapitated-autopilot-software",
+      "date": "2026/12/24 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "NASAのローマコロナグラフが重要な目標を達成し、恒星の眩しさを1000万倍以上抑制することに成功した。",
+      "enTitle": "NASA's Roman Coronagraph achieves key goal, suppressing stellar glare more than 10 millionfold",
+      "url": "https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html",
+      "date": "2026/12/24 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "消滅した海が地球のマントルに残した痕跡をたどる",
+      "enTitle": "Tracing how vanished oceans left their mark in Earth's mantle",
+      "url": "https://phys.org/news/2026-12-oceans-left-earth-mantle.html",
+      "date": "2026/12/24 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "人工の生垣は、ミツバチが花を受粉するのを助けることができる。",
+      "enTitle": "Artificial hedges can help bees pollinate flowers",
+      "url": "https://phys.org/news/2026-12-artificial-hedges-bees-pollinate.html",
+      "date": "2026/12/24 0:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Mysterious Universe",
+      "title": "彼女のそっくりさんがドアの外にいた",
+      "enTitle": "Her Double Was Outside the Door",
+      "url": "https://mysteriousuniverse.org/2026/12/Her-Double-Was-Outside-the-Door/",
+      "date": "2026/12/24 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "北マケドニア、シュクピのストーン ブリッジ (Камен Мост)",
+      "enTitle": "Stone Bridge (Камен Мост) in Shkupi, North Macedonia",
+      "url": "https://www.atlasobscura.com/places/stone-bridge",
+      "date": "2026/12/24 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "81歳の祖母が教会の聖歌隊のリハーサルでエッグノッグに薬物を混入させたとして逮捕されたのか？",
+      "enTitle": "Was 81-year-old grandma arrested for spiking eggnog at church choir rehearsal?",
+      "url": "https://www.snopes.com/fact-check/grandma-arrested-spiking-eggnog/",
+      "date": "2026/12/24 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "クリスマスにまつわる8つの噂をチェックしてみよう",
+      "enTitle": "Check the halls with these 8 Christmas rumors",
+      "url": "https://www.snopes.com/collections/christmas-rumors-collection/",
+      "date": "2026/12/24 0:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1080,126 +1200,6 @@
       "enTitle": "IRS Direct File helped taxpayers but ended due to industry opposition, shifting political priorities",
       "url": "https://phys.org/news/2026-12-irs-taxpayers-due-industry-opposition.html",
       "date": "2026/12/19 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "細菌モーターが膜輸送中にタンパク質を捕捉する方法",
-      "enTitle": "How a bacterial motor captures proteins during membrane translocation",
-      "url": "https://phys.org/news/2026-12-bacterial-motor-captures-proteins-membrane.html",
-      "date": "2026/12/19 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "2026年の人気食品トップ10",
-      "enTitle": "The Top 10 Foods of 2026",
-      "url": "https://www.atlasobscura.com/articles/the-top-10-foods-of-2026",
-      "date": "2026/12/19 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "イリノイ州プレーリー・デュ・ロシェのシャルトル要塞",
-      "enTitle": "Fort de Chartres in Prairie Du Rocher, Illinois",
-      "url": "https://www.atlasobscura.com/places/fort-de-chartres",
-      "date": "2026/12/19 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "ミズーリ州セント・ジュヌヴィエーヴのオールド・ブリック",
-      "enTitle": "The Old Brick in Ste. Genevieve, Missouri",
-      "url": "https://www.atlasobscura.com/places/the-old-brick",
-      "date": "2026/12/19 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "失敗に終わったイースター蜂起が、いかにしてアイルランドの英国からの独立への道を開いたのか",
-      "enTitle": "How The Failed Easter Rising Insurrection Paved The Way For Ireland’s Independence From British Rule",
-      "url": "https://allthatsinteresting.com/easter-rising",
-      "date": "2026/12/19 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "イタリアの考古学者たちが、古代ローマの彫像の胴体が発掘されてから1世紀以上経って、失われた頭部をようやく元の姿に戻した。",
-      "enTitle": "Archaeologists In Italy Just Reunited An Ancient Roman Statue With Its Missing Head More Than A Century After Its Body Was Unearthed",
-      "url": "https://allthatsinteresting.com/italy-ancient-peplophore-statue-head-found",
-      "date": "2026/12/19 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "ターピン家の13人の子供たちは、両親の「恐怖の家」からどのように脱出したのか",
-      "enTitle": "How The 13 Turpin Children Escaped From Their Parents’ ‘House Of Horrors’",
-      "url": "https://allthatsinteresting.com/turpin-family-children",
-      "date": "2026/12/19 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "ネズミの大量発生により猫カフェが閉店",
-      "enTitle": "Cat cafe closed due to mouse infestation",
-      "url": "https://boingboing.net/2026/12/18/cat-cafe-closed-due-to-mouse-infestation.html",
-      "date": "2026/12/19 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "エンシッティフィケーション指数は、オンラインプラットフォームの不正行為を追跡する。",
-      "enTitle": "Enshittification index tracks online platform shenanigans",
-      "url": "https://boingboing.net/2026/12/18/enshittification-index-tracks-online-platform-shenanigans.html",
-      "date": "2026/12/19 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "この35ドルのAI搭載エディターを使えば、PDFのASCII処理がもっと楽になります。",
-      "enTitle": "Make PDFs less of a pain in the ASCII with this $35 AI-powered editor",
-      "url": "https://boingboing.net/2026/12/18/make-pdfs-less-of-a-pain-in-the-ascii-with-this-35-ai-powered-editor.html",
-      "date": "2026/12/19 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "12 ルイージ・マンジョーネは、判決前に我々が事実確認を行ったと主張している。",
-      "enTitle": "12 Luigi Mangione claims we fact-checked before his sentencing",
-      "url": "https://www.snopes.com/collections/luigi-mangione-sentencing/",
-      "date": "2026/12/19 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "トランプ氏はエプスタイン関連書類法案をめぐり、議会を提訴するのか？",
-      "enTitle": "Will Trump sue Congress over Epstein files bill?",
-      "url": "https://www.snopes.com/news/2026/12/18/trump-sue-congress-epstein-files/",
-      "date": "2026/12/19 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "トランプ氏はエル＝サイード氏に対し、辞任しなければ「憲法上の対立」に直面するという24時間の最後通牒を突きつけたのか？",
-      "enTitle": "Did Trump give El-Sayed 24-hour ultimatum to step down or face 'constitutional confrontation'?",
-      "url": "https://www.snopes.com/fact-check/trump-el-sayed-ultimatum/",
-      "date": "2026/12/19 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "気をつけろ、この鳥は最大10フィート（約3メートル）も酸を吐き出すことができるぞ！",
-      "enTitle": "Watch out, this bird can spit acid up to 10 feet!",
-      "url": "https://www.livescience.com/animals/birds/turkey-vulture-watch-out-this-bird-can-spit-acid-up-to-10-feet",
-      "date": "2026/12/19 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "米国で承認された神経刺激装置は、ADHDの子供には実際には効果がない可能性がある。",
-      "enTitle": "US-approved nerve stimulator may not actually help children with ADHD",
-      "url": "https://www.newscientist.com/article/2605444-us-approved-nerve-stimulator-may-not-actually-help-children-with-adhd/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/19 0:21"
     }
   ]
 }
