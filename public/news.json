@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026/12/24 12:22",
+  "updatedAt": "2026/12/25 00:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "地球の水素を採掘することは可能だろうか？",
+      "enTitle": "Can we mine Earth's hydrogen?",
+      "url": "https://www.livescience.com/planet-earth/energy/can-we-mine-earths-hydrogen",
+      "date": "2026/12/25 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "スワロフスキー NL Pure 10x52 レビュー：バードウォッチングと星空観察の両方をマスターできるのか？",
+      "enTitle": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
+      "url": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing",
+      "date": "2026/12/25 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "「イエローストーン」とはどういう意味ですか？",
+      "enTitle": "What does 'Yellowstone' mean?",
+      "url": "https://www.livescience.com/planet-earth/science-word-of-the-day-yellowstone",
+      "date": "2026/12/25 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "母乳の分泌を促す神経細胞がついに判明しました",
+      "enTitle": "We finally know which neurons trigger the release of breast milk",
+      "url": "https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/25 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "ソーシャルメディアの禁止が子供たちの精神的健康を向上させるかどうかは、まもなく明らかになるだろう。",
+      "enTitle": "We’ll soon find out if banning social media boosts children’s mental health",
+      "url": "https://www.newscientist.com/article/2602885-well-soon-find-out-if-banning-social-media-boosts-childrens-mental-health/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/25 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "フィンランドが未確認飛行物体を撃墜",
+      "enTitle": "Finland Shoots Down Unidentified Flying Object",
+      "url": "https://futurism.com/future-society/finland-shoots-down-unidentified-flying-object",
+      "date": "2026/12/25 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "大規模なAI反発の兆候が強まっている",
+      "enTitle": "Signs Are Growing of a Massive AI Backlash",
+      "url": "https://futurism.com/artificial-intelligence/signs-growing-massive-ai-backlash",
+      "date": "2026/12/25 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "中国の無人月探査計画は延期され、2027年に予定されている。",
+      "enTitle": "China's delayed uncrewed moon mission scheduled for 2027",
+      "url": "https://phys.org/news/2026-12-china-delayed-uncrewed-moon-mission.html",
+      "date": "2026/12/25 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "ロボット水泳モデルが流体流れシミュレーションの長所と限界を明らかにする",
+      "enTitle": "Robotic swimming model reveals strengths and limitations of fluid flow simulations",
+      "url": "https://phys.org/news/2026-12-robotic-reveals-strengths-limitations-fluid.html",
+      "date": "2026/12/25 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "人間の脳の可塑性と成熟を特徴づけるものは何でしょうか？",
+      "enTitle": "What makes human brain plasticity and maturation unique?",
+      "url": "https://phys.org/news/2026-12-human-brain-plasticity-maturation-unique.html",
+      "date": "2026/12/25 0:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Cryptomundo",
+      "title": "グランド・セフト・オート6にビッグフットが登場？🫈🫈🫈🫈🫈🫈",
+      "enTitle": "Bigfoot in Grand Theft Auto 6? 🫈🫈🫈🫈🫈🫈",
+      "url": "https://cryptomundo.com/bigfoot-report/bigfoot-gta6/",
+      "date": "2026/12/25 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "フランス、パリにある人権記念碑",
+      "enTitle": "Monument to Human Rights in Paris, France",
+      "url": "https://www.atlasobscura.com/places/monument-to-human-rights",
+      "date": "2026/12/25 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "カリフォルニア州の法案が移民に家賃として月額最大2000ドルを支給するという主張の背景説明",
+      "enTitle": "Contextualizing claim California bill would give immigrants up to $2K monthly for rent",
+      "url": "https://www.snopes.com/fact-check/california-bill-immigrants-rent/",
+      "date": "2026/12/25 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "OpenAIに関する8つの主張を検証",
+      "enTitle": "8 claims about OpenAI, examined",
+      "url": "https://www.snopes.com/collections/openai-collection/",
+      "date": "2026/12/25 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "TikTokはユーザーコンテンツに対するAIトレーニングを許可するのか？利用規約には何が書かれているのか？",
+      "enTitle": "Will TikTok allow AI training on user content? What terms of service say",
+      "url": "https://www.snopes.com/fact-check/tiktok-ai-training-user-content/",
+      "date": "2026/12/25 0:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1080,126 +1200,6 @@
       "enTitle": "Fossil hunters uncover Japan's oldest known mammal relative",
       "url": "https://phys.org/news/2026-12-fossil-hunters-uncover-japan-oldest.html",
       "date": "2026/12/21 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "都市に住む人々は、田舎に住む人々よりも自然についてあまり知らない。",
-      "enTitle": "People in cities know less about nature than those in the countryside",
-      "url": "https://phys.org/news/2026-12-people-cities-nature-countryside.html",
-      "date": "2026/12/21 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "新たな研究により、「永遠の化学物質」を分解する隠れた手順が明らかに",
-      "enTitle": "New research uncovers hidden steps in breaking down 'forever chemicals'",
-      "url": "https://phys.org/news/2026-12-uncovers-hidden-chemicals.html",
-      "date": "2026/12/21 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "OpenAIの収益が横ばいになる中、サム・アルトマンはTwitterで無関係の人物を攻撃している。",
-      "enTitle": "As OpenAI’s Revenue Flatlines, Sam Altman Is Attacking a Random Person on Twitter",
-      "url": "https://futurism.com/artificial-intelligence/sam-altman-attacking-random-person-twitter",
-      "date": "2026/12/20 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "GMが、自動車強盗の兆候を監視し、車内に泥棒を閉じ込め、最寄りの警察署まで自動的に直行する技術の特許を申請",
-      "enTitle": "GM Files Patent for Tech That Watches for Signs of Carjacking, Locks the Thief Inside the Car and Automatically Drives Straight to the Nearest Police Station",
-      "url": "https://futurism.com/advanced-transport/gm-patent-carjacking",
-      "date": "2026/12/20 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "恒星系間を漂う惑星は、宇宙全体に生命を広める巨大な「母船」である可能性があると、米海軍の科学者が新たな論文で提唱。",
-      "enTitle": "The Planets Drifting Between Star Systems May Be Vast “Motherships” Spreading Life Throughout the Universe, US Naval Scientist Proposes in New Paper",
-      "url": "https://futurism.com/space/planets-drifting-star-systems-solivagant-motherships",
-      "date": "2026/12/20 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "デジタル変革とエコイノベーションの融合は、企業の生産性を向上させる。",
-      "enTitle": "Digital transformation together with eco-innovation improves company productivity",
-      "url": "https://phys.org/news/2026-12-digital-eco-company-productivity.html",
-      "date": "2026/12/20 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "研究者らは、複雑なタンパク質の結合を理解するための新しい方法を開発する。",
-      "enTitle": "Researchers develop new ways to understand binding in complex proteins",
-      "url": "https://phys.org/news/2026-12-ways-complex-proteins.html",
-      "date": "2026/12/20 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "生き残ることは繁栄することではない：地球の酸素化に関する考察",
-      "enTitle": "Surviving is not thriving: A perspective on Earth's oxygenation",
-      "url": "https://phys.org/news/2026-12-surviving-perspective-earth-oxygenation.html",
-      "date": "2026/12/20 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "地球上で最も不気味な場所11選 ― そして、それらがなぜこれほどまでに恐ろしいのか",
-      "enTitle": "11 Of The Creepiest Places On Earth — And What Makes Them So Haunting",
-      "url": "https://allthatsinteresting.com/scariest-places-on-earth",
-      "date": "2026/12/20 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "驚くほど短い在位期間だった9人の指導者たち：『9日間の女王』から、わずか45分で退任したメキシコ大統領まで",
-      "enTitle": "9 Leaders With Incredibly Short Reigns, From The ‘Nine Days Queen’ To The Mexican President Who Lasted 45 Minutes",
-      "url": "https://allthatsinteresting.com/shortest-serving-political-leaders",
-      "date": "2026/12/20 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "MacまたはWindows用のPDFエディターを生涯無料で20.99ドルで入手できます。",
-      "enTitle": "Get a lifetime PDF editor for Mac or Windows for $20.99",
-      "url": "https://boingboing.net/2026/12/19/get-a-lifetime-pdf-editor-for-mac-or-windows-for-20-99.html",
-      "date": "2026/12/20 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "ラベルのない観葉植物が何なのか、Plantum（13.99ドル）で調べてみましょう。",
-      "enTitle": "Find out what that unlabeled houseplant is with Plantum for $13.99",
-      "url": "https://boingboing.net/2026/12/19/find-out-what-that-unlabeled-houseplant-is-with-plantum-for-13-99.html",
-      "date": "2026/12/20 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "税金で資金提供を受けている研究者たちは、コヨーテの悲しみを研究するためにコヨーテを殺しているのか？",
-      "enTitle": "Are researchers in tax-funded study killing coyotes to study their grief?",
-      "url": "https://www.snopes.com/news/2026/12/20/research-coyotes-killed-grief/",
-      "date": "2026/12/20 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "2026年を振り返る：Snopes会員限定調査記事11選",
-      "enTitle": "Looking back on 2026: 11 Snopes member-exclusive investigations",
-      "url": "https://www.snopes.com/collections/2026-snopes-investigations-member-exclusives/",
-      "date": "2026/12/20 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "「おならをする」彗星が前代未聞の現象を起こす",
-      "enTitle": "Farting' comet does something never seen before",
-      "url": "https://www.livescience.com/space/comets/farting-comet-does-something-never-seen-before",
-      "date": "2026/12/20 0:21"
     }
   ]
 }
