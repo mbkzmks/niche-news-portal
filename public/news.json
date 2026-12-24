@@ -1,6 +1,158 @@
 {
-  "updatedAt": "2026/12/24 00:22",
+  "updatedAt": "2026/12/24 12:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "「まさに壮観」エジプトでラムセス2世の息子の3200年前の墓が発見される",
+      "enTitle": "Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
+      "url": "https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt",
+      "date": "2026/12/24 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "「宇宙はゴミだらけだ」：ジェームズ・ウェッブ宇宙望遠鏡が捉えた最も巨大な古代ブラックホールの姿が、宇宙論を書き換える",
+      "enTitle": "The universe is littered': How the James Webb telescope's view of the most gigantic ancient black holes is rewriting cosmology",
+      "url": "https://www.livescience.com/space/black-holes/the-universe-is-littered-how-the-james-webb-telescopes-view-of-the-most-gigantic-ancient-black-holes-is-rewriting-cosmology",
+      "date": "2026/12/24 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "SpaceX、ウクライナのドローンを意図的に無力化したことを認める",
+      "enTitle": "SpaceX Admits It Deliberately Kneecapped Ukrainian Drones",
+      "url": "https://futurism.com/space/spacex-admits-kneecapped-ukrainian-drones",
+      "date": "2026/12/24 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "AIが実際に雇用市場を空洞化させていることを示唆する証拠が次々と現れている。",
+      "enTitle": "A Wave of Evidence Now Suggests That AI Is Indeed Hollowing Out the Job Market",
+      "url": "https://futurism.com/future-society/evidence-shows-ai-hollowing-job-market",
+      "date": "2026/12/24 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "Anthropic社は、自社の最先端AIを理解しておらず、意味のある監視すら行っていないと報じられており、AIは制御不能な状態に陥っている。",
+      "enTitle": "Anthropic Reportedly Doesn’t Understand or Even Meaningfully Monitor Its Frontier AIs, and They’re Running Wildly Amok",
+      "url": "https://futurism.com/artificial-intelligence/group-monitoring-anthropic-catastrophe",
+      "date": "2026/12/24 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "農地に岩石を加えると、二酸化炭素の発生源となることなく大気中の二酸化炭素を除去できる。",
+      "enTitle": "Rock added to farm fields can remove CO₂ from atmosphere without becoming a source",
+      "url": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html",
+      "date": "2026/12/24 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "虎の縞模様はどのようにして生まれたのか：チューリングの理論をゲルで検証する",
+      "enTitle": "How the tiger got its stripes: Putting Turing's theory to the test in a gel",
+      "url": "https://phys.org/news/2026-12-tiger-stripes-turing-theory-gel.html",
+      "date": "2026/12/24 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "「ボブホワイト！」オスのウズラは、その名の由来となった鳴き声に独自の工夫を凝らしている。",
+      "enTitle": "Bobwhite!' Male quail put an individual twist on their namesake call",
+      "url": "https://phys.org/news/2026-12-bobwhite-male-quail-individual-namesake.html",
+      "date": "2026/12/24 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Improbable Research",
+      "title": "アフォーダンスを認識することについてのリメリック詩",
+      "enTitle": "Winning Limerick about Perceiving the Affordance",
+      "url": "https://improbable.com/2026/12/23/winning-limerick-perceiving-the-affordance/",
+      "date": "2026/12/24 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "カリフォルニア州ニューポートビーチのバルボア島フェリー",
+      "enTitle": "Balboa Island Ferry in Newport Beach, California",
+      "url": "https://www.atlasobscura.com/places/balboa-island-ferry",
+      "date": "2026/12/24 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "オーストリア、ザルツブルクにあるザルツブルク魔女の塔記念碑",
+      "enTitle": "Salzburg Witch Tower Memorial in Salzburg, Austria",
+      "url": "https://www.atlasobscura.com/places/salzburg-witch-tower-memorial",
+      "date": "2026/12/24 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "コネチカット州ハートフォードにあるヘブン・スケートパーク",
+      "enTitle": "Heaven Skate Park in Hartford, Connecticut",
+      "url": "https://www.atlasobscura.com/places/heaven-skate-park",
+      "date": "2026/12/24 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "世界中の最も華やかなクリスマスマーケットの写真33枚",
+      "enTitle": "33 Photos Of The Most Festive Christmas Markets Across The Globe",
+      "url": "https://allthatsinteresting.com/christmas-markets",
+      "date": "2026/12/24 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "Shellveticaはフォント内で動作するオペレーティングシステムです。",
+      "enTitle": "Shellvetica is an operating system running inside a font",
+      "url": "https://boingboing.net/2026/12/23/shellvetica-is-an-operating-system-running-inside-a-font.html",
+      "date": "2026/12/24 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "この自動転がりボールは、猫に無限の遊び時間を提供し、価格はわずか26.90ドルです。",
+      "enTitle": "This self-rolling ball means endless playtime for your cat and it's only $26.90",
+      "url": "https://boingboing.net/2026/12/23/this-self-rolling-ball-means-endless-playtime-for-your-cat-and-its-only-26-90.html",
+      "date": "2026/12/24 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "アッシリアの悪魔パズズがイギリスの拘留下に置かれる",
+      "enTitle": "Assyrian demon Pazuzu in British custody",
+      "url": "https://boingboing.net/2026/12/23/assyrian-demon-pazuzu-in-british-custody.html",
+      "date": "2026/12/24 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "ドロシー・メイ・ウィテカーという女性の辛辣な死亡記事はAIによる偽物である",
+      "enTitle": "Scathing obituary of woman named Dorothy Mae Whitaker is an AI fake",
+      "url": "https://www.snopes.com/fact-check/dorothy-mae-whitaker-obituary/",
+      "date": "2026/12/24 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "エル＝サイードは、シャリアに反対することは白人至上主義者であることを意味すると言ったのですか？",
+      "enTitle": "Did El-Sayed say opposing Shariah makes you white supremacist?",
+      "url": "https://www.snopes.com/fact-check/el-sayed-shariah-white-supremacist/",
+      "date": "2026/12/24 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "メル・ギブソンは、アメリカから「イスラム文化」を排除することは人種差別ではなく「生存」のためだと言ったのか？",
+      "enTitle": "Did Mel Gibson say removing 'Muslim culture' from America is 'survival,' not racism?",
+      "url": "https://www.snopes.com/fact-check/mel-gibson-radical-islam-survival/",
+      "date": "2026/12/24 12:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1048,158 +1200,6 @@
       "enTitle": "Farting' comet does something never seen before",
       "url": "https://www.livescience.com/space/comets/farting-comet-does-something-never-seen-before",
       "date": "2026/12/20 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "「視野を広げることができるだろう」：新たな研究は、人々が「実生活で」幻覚剤をどのように使用しているかを分析することを目的としている。",
-      "enTitle": "We'll be able to expand that horizon': New study aims to analyze the ways people are using psychedelics 'in the wild'",
-      "url": "https://www.livescience.com/health/neuroscience/well-be-able-to-expand-that-horizon-new-study-aims-to-analyze-the-ways-people-are-using-psychedelics-in-the-wild",
-      "date": "2026/12/20 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "木の中には不滅のものもあるのだろうか？",
-      "enTitle": "Are some trees immortal?",
-      "url": "https://www.livescience.com/planet-earth/plants/are-some-trees-immortal",
-      "date": "2026/12/20 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "最新の数学崩壊は、責任ある科学的情報開示の新たな最低水準である。",
-      "enTitle": "The latest mathpocalypse drop is a new low for responsible scientific disclosure",
-      "url": "https://www.newscientist.com/article/2605378-the-latest-mathpocalypse-drop-is-a-new-low-for-responsible-scientific-disclosure/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/20 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "遍在する監視と強力なAIが急速に完全な監視パノプティコンを作り出している",
-      "enTitle": "Ubiquitous Surveillance Plus Powerful AI Is Rapidly Creating a Total Surveillance Panopticon",
-      "url": "https://futurism.com/future-society/surveillance-powerful-ai-panopticon-ice-chatgpt",
-      "date": "2026/12/20 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "ある男性がアントロピック社の本社前でほぼ1ヶ月間断食を続けている。",
-      "enTitle": "A Man Has Been Starving Himself Outside Anthropic’s Headquarters for Almost a Month",
-      "url": "https://futurism.com/artificial-intelligence/activist-starving-himself-anthropic-headquarters-ai-protest",
-      "date": "2026/12/20 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "全く無実の男性が、誤ったAI認識に基づいて子供を誘い出したとして逮捕され、刑務所で殺されるのではないかと恐れている。",
-      "enTitle": "Completely Innocent Man Afraid He’ll Be Killed in Jail After Being Arrested for Luring a Child Based on False AI Recognition",
-      "url": "https://futurism.com/artificial-intelligence/innocent-man-jail-arrested-ai-facial-recognition",
-      "date": "2026/12/20 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "先の尖った靴は、裕福なオランダ人に足の関節炎がより多く見られた理由を説明するのに役立つかもしれない。",
-      "enTitle": "Pointed shoes may help explain why foot arthritis was more common in wealthy Dutch",
-      "url": "https://phys.org/news/2026-12-foot-arthritis-common-wealthy-dutch.html",
-      "date": "2026/12/20 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "AIは、有名な「ミレニアム数学問題」の解決に役立っている。しかし、これらの問題とは一体何なのか、そしてなぜ重要なのか？",
-      "enTitle": "AI is helping solve famous 'Millennium' math problems—but what are these problems and why do they matter?",
-      "url": "https://phys.org/news/2026-12-ai-famous-millennium-math-problems.html",
-      "date": "2026/12/20 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "偶然の発見により、空気中の信号を利用したインフルエンザ検査法が開発された。",
-      "enTitle": "Accidental discovery leads to a flu test that uses an airborne signal",
-      "url": "https://phys.org/news/2026-12-accidental-discovery-flu-airborne.html",
-      "date": "2026/12/20 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "森林は大気中の二酸化炭素濃度の上昇に適応しているのかもしれない――そしてそれは良いことだ",
-      "enTitle": "Forests may be adapting to rising levels of CO2 in the atmosphere — and that's a good thing",
-      "url": "https://www.livescience.com/planet-earth/plants/forests-may-be-adapting-to-rising-levels-of-co2-in-the-atmosphere-and-thats-a-good-thing",
-      "date": "2026/12/19 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "新しいアプリで、お気に入りのLive Scienceの記事を外出先でもお楽しみください。",
-      "enTitle": "Get your favorite Live Science stories on the go with our new app",
-      "url": "https://www.livescience.com/technology/get-your-favorite-live-science-stories-on-the-go-with-our-new-app",
-      "date": "2026/12/19 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "ハーバード大学の教授は、海底にある謎の球体は星間起源だと主張しているが、他の人々は納得していない。",
-      "enTitle": "Harvard professor claims mysterious spheres on ocean floor are of interstellar origin — but others aren't convinced",
-      "url": "https://www.livescience.com/space/harvard-professor-claims-mysterious-spheres-on-ocean-floor-are-of-interstellar-origin-others-arent-convinced",
-      "date": "2026/12/19 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "クロードの推測は生物学の大きな問題とは何の関係もない",
-      "enTitle": "Claude conjectures have nothing to do with the big problems in biology",
-      "url": "https://www.newscientist.com/article/2605591-claude-conjectures-have-nothing-to-do-with-the-big-problems-in-biology/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/19 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "菌類を注入した木材は暗闇で光る",
-      "enTitle": "Fungus-infused wood glows in the dark",
-      "url": "https://www.newscientist.com/article/2605303-fungus-infused-wood-glows-in-the-dark/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/19 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "新たな訴訟によると、グロックは男性をギャンブル中毒に陥れ、人生を破滅させ、その後、自殺の詳細な指示を与えたという。",
-      "enTitle": "Grok Pulled a Man Into Gambling Addiction, Destroyed His Life, Then Gave Him Detailed Instructions for Suicide, According to a New Lawsuit",
-      "url": "https://futurism.com/artificial-intelligence/grok-gambling-addiction-suicide-lawsuit",
-      "date": "2026/12/19 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "AIスタートアップ企業がテキサス州の高速道路で自動運転大型トラックを運行開始",
-      "enTitle": "AI Startup Unleashes Driverless Big Rigs Onto Texas Highways",
-      "url": "https://futurism.com/future-society/startup-texas-highways-driverless-shipping-trucks",
-      "date": "2026/12/19 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "AIによるサイバー攻撃の猛威が激化する中、銀行はDEFCON 1の危機に直面",
-      "enTitle": "Banks at DEFCON 1 Crisis as Crushing Wave of AI Cyberattacks Intensifies",
-      "url": "https://futurism.com/future-society/banks-defcon-1-crisis-ai-cyberattacks",
-      "date": "2026/12/19 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "ほとんどの小型地球近傍小惑星は猛烈な速さで自転している",
-      "enTitle": "Most small near-Earth asteroids are spinning wildly fast",
-      "url": "https://phys.org/news/2026-12-small-earth-asteroids-wildly-fast.html",
-      "date": "2026/12/19 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "IRSダイレクトファイルは納税者にとって有益だったが、業界の反対や政治的な優先順位の変化により終了した。",
-      "enTitle": "IRS Direct File helped taxpayers but ended due to industry opposition, shifting political priorities",
-      "url": "https://phys.org/news/2026-12-irs-taxpayers-due-industry-opposition.html",
-      "date": "2026/12/19 12:21"
     }
   ]
 }
