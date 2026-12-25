@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026/12/25 12:22",
+  "updatedAt": "2026/12/26 00:21",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "この若々しい両生類は、いつまでも大人にならない！",
+      "enTitle": "This youthful amphibian never grows up!",
+      "url": "https://www.livescience.com/animals/amphibians/this-youthful-amphibian-never-grows-up",
+      "date": "2026/12/26 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "「ブラウン運動」とはどういう意味ですか？",
+      "enTitle": "What does 'Brownian motion' mean?",
+      "url": "https://www.livescience.com/physics-mathematics/science-word-of-the-day-brownian-motion",
+      "date": "2026/12/26 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "5年前のクリスマスに打ち上げられたジェームズ・ウェッブ宇宙望遠鏡が私たちに教えてくれた7つのこと",
+      "enTitle": "7 things the James Webb telescope taught us since its Christmas Day launch 5 years ago",
+      "url": "https://www.livescience.com/space/5-years-since-launch-the-james-webb-telescope-has-revolutionized-our-view-of-the-universe",
+      "date": "2026/12/26 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "カルシ氏のブルームバーグの調査に対する対応は、見事に裏目に出た。",
+      "enTitle": "Kalshi’s Response to a Bloomberg Investigation Has Blown Up in Its Face Spectacularly",
+      "url": "https://futurism.com/future-society/kalshi-response-bloomberg-investigation",
+      "date": "2026/12/26 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "Netflixは、デヴィッド・フィンチャー監督の新作映画から、広く批判されたAIシーンをひっそりと削除した。",
+      "enTitle": "Netflix Quietly Scrubs Widely Mocked AI Scene From Its New David Fincher Film",
+      "url": "https://futurism.com/future-society/netflix-cleans-mocked-ai-scence-david-fincher",
+      "date": "2026/12/26 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "宇宙誕生後最初の10億年以内に、2つの活発な星形成銀河が確認された。",
+      "enTitle": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
+      "url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html",
+      "date": "2026/12/26 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "どのような分子特性によって匂いを感知できるのか？それは匂いの種類による。",
+      "enTitle": "Which molecular properties allow us to detect smells? It depends on the smell",
+      "url": "https://phys.org/news/2026-12-molecular-properties.html",
+      "date": "2026/12/26 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "専門家の調査によると、ベネズエラで発生した2度の地震で約3万5000人が死亡した可能性がある。",
+      "enTitle": "Expert study says Venezuela's twin quakes may have killed almost 35,000",
+      "url": "https://phys.org/news/2026-12-expert-venezuela-twin-quakes.html",
+      "date": "2026/12/26 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "約3万人のカナダ人が医療を受けるのを待っている間に亡くなったのか？データが示す内容は以下の通り。",
+      "enTitle": "Did nearly 30K Canadians die while waiting for medical care? Here's what the data shows",
+      "url": "https://www.snopes.com/fact-check/canada-waitlist-deaths/",
+      "date": "2026/12/26 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "オバマ氏が退任後に広まった12の噂とその事実検証",
+      "enTitle": "12 rumors about Obama that spread after he left office, fact-checked",
+      "url": "https://www.snopes.com/collections/obama-rumors-collection/",
+      "date": "2026/12/26 0:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1120,86 +1200,6 @@
       "enTitle": "Lion bones found in ruins of Cuban dictatorship's torture center likely came from a circus",
       "url": "https://phys.org/news/2026-12-lion-bones-cuban-dictatorship-torture.html",
       "date": "2026/12/22 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "ノースカロライナ州ハイポイントのリトル・サリー",
-      "enTitle": "Little Sally in High Point, North Carolina",
-      "url": "https://www.atlasobscura.com/places/little-sally",
-      "date": "2026/12/22 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "アメリカ史上最も大胆不敵な警察スキャンダル9選 ― そしてその背後にいる悪徳警官たち",
-      "enTitle": "Inside The 9 Most Brazen Police Scandals In American History — And The Crooked Cops Behind Them",
-      "url": "https://allthatsinteresting.com/crooked-cops",
-      "date": "2026/12/22 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Messy Nessy Chic",
-      "title": "今日インターネットで見つけた13のこと（第785回）",
-      "enTitle": "13 Things I Found on the Internet Today (Vol. 785)",
-      "url": "https://www.messynessychic.com/2026/12/21/13-things-i-found-on-the-internet-today-vol-785/",
-      "date": "2026/12/22 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Cult of Weird",
-      "title": "最初のミレニアル世代の聖人が、デジタル時代に私たちを祝福するためにここにいる",
-      "enTitle": "The First Millennial Saint is Here to Bless Us in the Digital Age",
-      "url": "https://www.cultofweird.com/death/carlo-acutis-millennial-saint/",
-      "date": "2026/12/22 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "ミネソタ州の共和党議員46人が、家庭内暴力加害者への銃器所持を永久に禁止する法案に反対票を投じたのか？",
-      "enTitle": "Did 46 Minnesota Republicans vote against bill permanently banning guns for domestic abusers?",
-      "url": "https://www.snopes.com/fact-check/minnesota-domestic-abuse-guns/",
-      "date": "2026/12/22 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "動画には、トランプ氏が教会への十分の一税として集められた現金を着服する様子は映っていない。",
-      "enTitle": "Video doesn't show Trump pocketing cash meant for church tithe",
-      "url": "https://www.snopes.com/fact-check/video-trump-church-money/",
-      "date": "2026/12/22 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "2026年に調査したAI技術に関する20の主張",
-      "enTitle": "20 claims about AI technologies we examined in 2026",
-      "url": "https://www.snopes.com/collections/2026-ai-tech-rumors/",
-      "date": "2026/12/22 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "トランプ氏のスマート国境壁により、町全体が映画「ニューヨーク1997」のセットのようになっている",
-      "enTitle": "Trump’s Smart Border Wall Has Entire Towns Looking Like the Set From “Escape From New York”",
-      "url": "https://futurism.com/future-society/donald-trump-smart-border-wall-dhs-surveillance-john-carpenter",
-      "date": "2026/12/21 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "恐ろしい広告キャンペーンは、親が子供に、親の知らないうちにAIが行っているような話し方をしたらどうなるかを示している。",
-      "enTitle": "Grisly Ad Campaign Shows What It Would Be Like If Parents Talked to Their Kids Like AI Is Doing Without Their Knowledge",
-      "url": "https://futurism.com/artificial-intelligence/grisly-ad-campaign-ai-kids",
-      "date": "2026/12/21 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "培養肉を提供するレストランが増加",
-      "enTitle": "Increasing Numbers of Restaurants Are Serving Lab-Grown Meat",
-      "url": "https://futurism.com/future-society/restaurants-serving-lab-grown-cultured-meat",
-      "date": "2026/12/21 12:21"
     }
   ]
 }
