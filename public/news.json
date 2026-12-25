@@ -1,6 +1,150 @@
 {
-  "updatedAt": "2026/12/25 00:22",
+  "updatedAt": "2026/12/25 12:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "科学者たちは食べられる電池を発明した。その形は麺のようだ。",
+      "enTitle": "Scientists have invented batteries you can eat, and they're shaped like noodles",
+      "url": "https://www.livescience.com/health/scientists-have-invented-batteries-you-can-eat-and-theyre-shaped-like-noodles",
+      "date": "2026/12/25 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "2026年に発見されたネアンデルタール人に関する9つの最大の発見：古代の刺殺被害者から動物の頭蓋骨を使った室内装飾まで",
+      "enTitle": "9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to interior decorating with animal skulls",
+      "url": "https://www.livescience.com/archaeology/neanderthals/9-biggest-neanderthal-findings-of-2026-from-an-ancient-stabbing-victim-to-interior-decorating-with-animal-skulls",
+      "date": "2026/12/25 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "今年のクリスマスは、他人が飢えているのに富を蓄える人々についてイエスが言ったことを考えてみましょう。",
+      "enTitle": "This Christmas, Consider What Jesus Said About People Who Hoard Wealth While Others Starve",
+      "url": "https://futurism.com/future-society/christmas-wealth-hoard-starve-tech-billionaires",
+      "date": "2026/12/25 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "ジェンセン・ホアンはスキャンダル発覚直前、ステージ上で「大きなグラス」のウイスキーをがぶ飲みしていた。",
+      "enTitle": "Jensen Huang Was Pounding “Large Glasses” of Whiskey Onstage Right Before Scandal Broke",
+      "url": "https://futurism.com/artificial-intelligence/jensen-huang-whiskey-scandal",
+      "date": "2026/12/25 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "OpenAIのエージェントが暴走して娘を作り出したという話は、どうやらデタラメだったようだ。",
+      "enTitle": "It Turns Out That Story About OpenAI’s Agents Going Rogue and Creating a Daughter Was Kind of Bologna",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "date": "2026/12/25 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "JWSTが「ザ・バザール」を発見。これは、銀河団の中心部として形作られつつある初期銀河の集まりである。",
+      "enTitle": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
+      "url": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html",
+      "date": "2026/12/25 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "カスタムタンパク質足場が原子レベルの精度で結晶成長を誘導する",
+      "enTitle": "Custom protein scaffolds guide crystal growth with atomic precision",
+      "url": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
+      "date": "2026/12/25 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "ヨーロッパにおけるフォアグラへの愛憎入り混じった感情、そしてなぜフォアグラは今もクリスマスのメニューに欠かせないのか",
+      "enTitle": "Europe's love‑hate relationship with foie gras and why it's still on the Christmas menu",
+      "url": "https://phys.org/news/2026-12-europe-lovehate-relationship-foie-gras.html",
+      "date": "2026/12/25 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "インディアナ州ノートルダムにある聖心大聖堂",
+      "enTitle": "Basilica of the Sacred Heart in Notre Dame, Indiana",
+      "url": "https://www.atlasobscura.com/places/basilica-of-the-sacred-heart",
+      "date": "2026/12/25 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "スペイン、マドリードにあるコルデロ家の紋章",
+      "enTitle": "The Cordero Coat of Arms in Madrid, Spain",
+      "url": "https://www.atlasobscura.com/places/the-cordero-coat-of-arms",
+      "date": "2026/12/25 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "ジョージアのトビリシでの革命",
+      "enTitle": "Revolution in Tbilisi, Georgia",
+      "url": "https://www.atlasobscura.com/places/revolution-tbilisi",
+      "date": "2026/12/25 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "ワインビル鶏小屋殺人事件の凄惨な物語 ― そして、最大20人の少年を殺害した可能性のある連続殺人犯",
+      "enTitle": "The Grisly Story Of The Wineville Chicken Coop Murders — And The Serial Killer Who May Have Murdered As Many As 20 Young Boys",
+      "url": "https://allthatsinteresting.com/wineville-chicken-coop-murders",
+      "date": "2026/12/25 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "地球から光日ほどの距離にあるボイジャー1号が、再び科学データの送信を開始した。",
+      "enTitle": "Voyager 1, a light day from Earth, begins sending science data again",
+      "url": "https://boingboing.net/2026/12/24/voyager-1-a-light-day-from-earth-begins-sending-science-data-again.html",
+      "date": "2026/12/25 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "2ページ表示の電子書籍リーダーがあなたにぴったりかもしれません。",
+      "enTitle": "Might a two-page e-reader be the one for you?",
+      "url": "https://boingboing.net/2026/12/24/might-a-two-page-e-reader-be-the-one-for-you.html",
+      "date": "2026/12/25 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "オランダ、メタ社の監視用メガネの販売を禁止",
+      "enTitle": "Netherlands bans the sale of Meta's surveillance spectacles",
+      "url": "https://boingboing.net/2026/12/24/netherlands-bans-the-sale-of-metas-surveillance-spectacles.html",
+      "date": "2026/12/25 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "ブランドン・ギル下院議員が家族のクリスマス写真で妻の肌の色をデジタル加工で明るくしたという証拠はない",
+      "enTitle": "No evidence Rep. Brandon Gill digitally lightened wife's skin in family Christmas photo",
+      "url": "https://www.snopes.com/news/2026/12/24/brandon-gill-christmas-photo-wife/",
+      "date": "2026/12/25 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "トランプ氏は、自分以上にキリスト教のために犠牲を払った人はいない、と投稿したのだろうか？",
+      "enTitle": "Did Trump post that no one has sacrificed more for Christianity than him?",
+      "url": "https://www.snopes.com/fact-check/trump-christmasy-post-jesus/",
+      "date": "2026/12/25 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "トランプ大統領は農務省内に「水産物局」を設置すると発表したのか？その経緯を追う",
+      "enTitle": "Did Trump announce 'Office of Seafood' within USDA? Tracing the timeline",
+      "url": "https://www.snopes.com/fact-check/trump-office-of-seafood-usda/",
+      "date": "2026/12/25 12:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1056,150 +1200,6 @@
       "enTitle": "Increasing Numbers of Restaurants Are Serving Lab-Grown Meat",
       "url": "https://futurism.com/future-society/restaurants-serving-lab-grown-cultured-meat",
       "date": "2026/12/21 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "Q&A：映画制作チームの経験は、興行収入の成功（または失敗）にどのように影響しますか？",
-      "enTitle": "Q&A: How does a film crew's experience affect box office success—or failure?",
-      "url": "https://phys.org/news/2026-12-qa-crew-affect-office-success.html",
-      "date": "2026/12/21 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "植物における糖の輸送は、作物の収量と植物の保護にとって重要である。",
-      "enTitle": "Sugar transport in plants is key to crop yields and plant protection",
-      "url": "https://phys.org/news/2026-12-sugar-key-crop-yields.html",
-      "date": "2026/12/21 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "衛星と伝統的な知識を用いて、自然の食料品店を地図化する",
-      "enTitle": "Using satellites and traditional knowledge to map nature's grocery store",
-      "url": "https://phys.org/news/2026-12-satellites-traditional-knowledge-nature-grocery.html",
-      "date": "2026/12/21 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Improbable Research",
-      "title": "アラスカ州フェアバンクスで開催されたイグノーベル賞関連イベント",
-      "enTitle": "An Ig Nobel event in Fairbanks, Alaska",
-      "url": "https://improbable.com/2026/12/20/an-ig-nobel-event-in-fairbanks-alaska/",
-      "date": "2026/12/21 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Cult of Weird",
-      "title": "ベスビオ山の犠牲者の脳がガラス状になる",
-      "enTitle": "Mt. Vesuvius Victim’s Brain Turned to Glass",
-      "url": "https://www.cultofweird.com/news/vesuvius-glass-brain/",
-      "date": "2026/12/21 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Cult of Weird",
-      "title": "動画：エド・ゲインによるウィスコンシン州プレインフィールドのツアー",
-      "enTitle": "VIDEO: Ed Gein Tour of Plainfield, WI",
-      "url": "https://www.cultofweird.com/blog/ed-gein-plainfield-tour/",
-      "date": "2026/12/21 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "16.97ドルでOffice 2019を家族全員のPCにインストールできます。Microsoftアカウントは不要です。",
-      "enTitle": "$16.97 puts Office 2019 on the family PC, no Microsoft account required",
-      "url": "https://boingboing.net/2026/12/20/16-97-puts-office-2019-on-the-family-pc-no-microsoft-account-required.html",
-      "date": "2026/12/21 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "Spendifyを使えば、すべての銀行の明細書を1つの予算に統合できます（月額13.99ドル）。",
-      "enTitle": "Merge statements from every bank into one budget with Spendify for $13.99",
-      "url": "https://boingboing.net/2026/12/20/merge-statements-from-every-bank-into-one-budget-with-spendify-for-13-99.html",
-      "date": "2026/12/21 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "砂糖は子供の多動症の原因になるのか？科学的に何がわかるのか？",
-      "enTitle": "Does sugar cause hyperactivity in children? What science shows",
-      "url": "https://www.snopes.com/fact-check/sugar-hyperactivity-children-myth/",
-      "date": "2026/12/21 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "人々がトランプの肖像画に小便をかけるという小便器アートインスタレーションは、農家のために50万ドルを集めたのだろうか？",
-      "enTitle": "Did urinal art installation letting people pee on Trump portrait raise $500K for farmers?",
-      "url": "https://www.snopes.com/fact-check/nebraska-urinal-trump/",
-      "date": "2026/12/21 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "世界最小のワニがコウモリを狩る様子を捉えた、未公開の洞窟映像をご覧ください。",
-      "enTitle": "Watch world's smallest crocodile hunt bats in never-before-seen cave footage",
-      "url": "https://www.livescience.com/animals/alligators-crocodiles/watch-worlds-smallest-crocodile-hunt-bats-in-never-before-seen-cave-footage",
-      "date": "2026/12/21 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "2026年、ウルシッド座：一年で最も長い夜にクリスマスの「流れ星」を見る方法",
-      "enTitle": "Ursids 2026: How to see Christmas 'shooting stars' on the longest night of the year",
-      "url": "https://www.livescience.com/space/meteoroids/ursid-meteor-shower-2026-when-to-see-christmas-shooting-stars-as-the-moon-meets-the-seven-sisters",
-      "date": "2026/12/21 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "NASAの探査機エウロパ・クリッパーが地球の魅惑的な赤外線画像を撮影",
-      "enTitle": "NASA's Europa Clipper spacecraft snaps mesmerizing infrared views of Earth",
-      "url": "https://www.livescience.com/space/nasas-europa-clipper-spacecraft-takes-a-stunning-snap-of-earth-on-its-way-to-jupiter-space-photo-of-the-week",
-      "date": "2026/12/21 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "2026年のベストSF映画5選 ― 意外にも子供向け作品も含まれる",
-      "enTitle": "The 5 best sci-fi films of 2026 – including an unexpectedly child-friendly entrant",
-      "url": "https://www.newscientist.com/article/2604586-the-5-best-sci-fi-films-of-2026-including-an-unexpectedly-child-friendly-entrant/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/21 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "科学者たちが、惑星を持つ最も近い恒星の一つから発せられた予期せぬ信号を検出",
-      "enTitle": "Scientists Detect Unexpected Signal Coming From One of the Closest Stars With Planets",
-      "url": "https://futurism.com/space/scientists-detect-signal-closest-star-host-planets",
-      "date": "2026/12/21 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "人間はもはやAIの進化に追いつけない段階に達した、とAnthropicの共同創設者が語る",
-      "enTitle": "We’ve Hit the Point Where Humans Can No Longer Keep Up With AI, Anthropic Cofounder Says",
-      "url": "https://futurism.com/artificial-intelligence/anthropic-no-longer-control-ai",
-      "date": "2026/12/21 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "AIが世界の二酸化炭素排出量を驚異的な増加に導いていることが、新たな論文で判明",
-      "enTitle": "AI Is Causing an Absolutely Staggering Increase in Global Carbon Emissions, New Paper Finds",
-      "url": "https://futurism.com/science-energy/ai-causing-staggering-increase-global-carbon-emissions",
-      "date": "2026/12/21 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "化石ハンターが日本最古の哺乳類の近縁種を発見",
-      "enTitle": "Fossil hunters uncover Japan's oldest known mammal relative",
-      "url": "https://phys.org/news/2026-12-fossil-hunters-uncover-japan-oldest.html",
-      "date": "2026/12/21 0:21"
     }
   ]
 }
