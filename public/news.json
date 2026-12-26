@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026/12/26 12:22",
+  "updatedAt": "2026/12/27 00:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "これより面白い動物動画を見たことがありますか？",
+      "enTitle": "Have you ever seen a funnier set of animal videos than this?",
+      "url": "https://www.livescience.com/animals/have-you-ever-seen-a-funnier-set-of-animal-videos-than-this",
+      "date": "2026/12/27 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "「シーラカンス」とはどういう意味ですか？",
+      "enTitle": "What does 'coelacanth' mean?",
+      "url": "https://www.livescience.com/animals/fish/science-word-of-the-day-coelacanth",
+      "date": "2026/12/27 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "スマート望遠鏡を購入する前に知っておくべき5つのこと",
+      "enTitle": "5 things you need to know before buying a smart telescope",
+      "url": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
+      "date": "2026/12/27 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "Amazonが「人工知能」という言葉を削除したのは、OpenAIのビジネスパートナーを貶めたくなかったからだということが判明した。",
+      "enTitle": "It Turns Out That Amazon Dropped “Artificial” Because It Didn’t Want to Trash Its Business Partners at OpenAI",
+      "url": "https://futurism.com/artificial-intelligence/amazon-dropped-artificial-trash-business-partners-openai",
+      "date": "2026/12/27 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "呪われた新アプリが、AI生成文書に数日かけて入力することで、編集履歴やバックスペースなどの偽の編集履歴を作成する",
+      "enTitle": "Cursed New App Creates Fake Edit History for AI-Generated Documents by Typing Them in Over Several Days, Complete With Edits and Backspaces",
+      "url": "https://futurism.com/artificial-intelligence/cursed-new-app-fake-edit-history-ai-generated-documents",
+      "date": "2026/12/27 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "AIが生物学的仮説を生成するにつれ、生きたサルの価格が急騰",
+      "enTitle": "Price of Live Monkeys Spikes as AI Generates Biological Hypotheses",
+      "url": "https://futurism.com/future-society/lab-monkeys-ai-generated-biological-drug-research",
+      "date": "2026/12/27 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "コンピューターシミュレーションは、子宮が完全に暗いという考えに疑問を投げかけている。",
+      "enTitle": "Computer simulations challenge the idea that the womb is completely dark",
+      "url": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html",
+      "date": "2026/12/27 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "ミツバチは、一部の働きバチの能力が低下しても、体温調節行動を維持する。",
+      "enTitle": "Honeybees maintain cooling behavior even when some workers are impaired",
+      "url": "https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html",
+      "date": "2026/12/27 0:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1136,70 +1200,6 @@
       "enTitle": "13 Things I Found on the Internet Today (Vol. 783)",
       "url": "https://www.messynessychic.com/2026/11/17/13-things-i-found-on-the-internet-today-vol-783/",
       "date": "2026/12/22 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "あなたのPCに必要な10ドルのアップグレード",
-      "enTitle": "The $10 upgrade your PC needs",
-      "url": "https://boingboing.net/2026/12/21/the-10-upgrade-your-pc-needs.html",
-      "date": "2026/12/22 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "福岡で「味の濃縮ブース」でラーメンを食べました",
-      "enTitle": "I ate ramen in a \"flavor concentration booth\" in Fukuoka",
-      "url": "https://boingboing.net/2026/12/21/ichiran-solo-ramen-booth.html",
-      "date": "2026/12/22 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "ウィルソン・ベントレーの雪の結晶の写真は、二つとして同じものはないことを証明した。",
-      "enTitle": "Wilson Bentley's snowflake photos proved no two are alike",
-      "url": "https://boingboing.net/2026/12/21/wilson-bentley-snowflake-photos.html",
-      "date": "2026/12/22 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "FDAが承認した、がん腫瘍に漂白剤を注入する臨床試験について知っておくべきこと",
-      "enTitle": "What to know about FDA-cleared trial injecting bleaching agent into cancer tumors",
-      "url": "https://www.snopes.com/fact-check/fda-approved-bleach-cancer-trial/",
-      "date": "2026/12/22 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "PETAはNORADに対し、サンタクロースの追跡システムにトナカイの画像を表示するのをやめるよう要請したのか？",
-      "enTitle": "Did PETA ask NORAD to stop showing reindeer on Santa tracker?",
-      "url": "https://www.snopes.com/fact-check/peta-norad-reindeer-santa-tracker/",
-      "date": "2026/12/22 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "親が子供のために「トランプ口座」を申請する方法",
-      "enTitle": "How parents can claim 'Trump Accounts' for their kids",
-      "url": "https://www.snopes.com/news/2026/12/02/trump-accounts-spacex-musk/",
-      "date": "2026/12/22 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "ザトウクジラの母親の痛ましい行動を捉えた、史上初の映像",
-      "enTitle": "Humpback whale mom's heartbreaking behavior captured in first-of-its-kind footage",
-      "url": "https://www.livescience.com/animals/whales/humpback-whale-moms-heartbreaking-behavior-captured-in-first-of-its-kind-footage",
-      "date": "2026/12/22 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "「突然、あらゆる可能性が開けた」：宇宙論学者の50年にわたる宇宙の始まりの探求は、ジェームズ・ウェッブ宇宙望遠鏡によって間もなく終焉を迎えるかもしれない。",
-      "enTitle": "Suddenly everything seemed possible': A cosmologist's 50-year search for the beginning of the universe could soon end with the James Webb telescope",
-      "url": "https://www.livescience.com/space/cosmology/suddenly-everything-seemed-possible-veteran-cosmologist-richard-ellis-on-how-the-james-webb-telescope-could-end-his-50-year-search-for-the-beginning-of-the-universe",
-      "date": "2026/12/22 0:21"
     }
   ]
 }
