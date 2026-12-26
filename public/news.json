@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026/12/26 00:21",
+  "updatedAt": "2026/12/26 12:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "実験的な脱毛治療法が休眠状態の毛包を活性化させる ― 知っておくべきこと",
+      "enTitle": "An experimental hair-loss treatment reawakens sleeping follicles — what to know",
+      "url": "https://www.livescience.com/health/medicine-drugs/an-experimental-hair-loss-treatment-reawakens-sleeping-follicles-what-to-know",
+      "date": "2026/12/26 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "「腎臓は通常の100倍の大きさになる可能性がある」：細胞上の微小な「アンテナ」が機能不全を起こすと何が起こるのか",
+      "enTitle": "The kidneys can be 100 times the normal size': What happens when tiny 'antenna' on cells malfunction",
+      "url": "https://www.livescience.com/health/the-kidneys-can-be-100-times-the-normal-size-what-happens-when-tiny-antenna-on-cells-malfunction",
+      "date": "2026/12/26 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "化石から、数百万年前にインドを闊歩していた小型の有蹄哺乳類が明らかになった。",
+      "enTitle": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
+      "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
+      "date": "2026/12/26 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "古代の骨からは、ネアンデルタール人は私たちが考えていたような人食い人種ではなかった可能性が示唆されている。",
+      "enTitle": "Ancient bones suggest Neanderthals may not have been the cannibals we thought they were",
+      "url": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html",
+      "date": "2026/12/26 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "新たに発見されたマウスの脳地図は、哺乳類の脳の構造をより明確に示している。",
+      "enTitle": "New mouse brain map offers a clearer picture of how mammalian brains are wired",
+      "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html",
+      "date": "2026/12/26 12:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Mysterious Universe",
+      "title": "決して離さない光",
+      "enTitle": "Light That Wouldn’t Let Go",
+      "url": "https://mysteriousuniverse.org/2026/12/Light-That-Wouldn-t-Let-Go/",
+      "date": "2026/12/26 12:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Mysterious Universe",
+      "title": "重力がメッセージを届けた",
+      "enTitle": "Gravity Delivered the Message",
+      "url": "https://mysteriousuniverse.org/2026/12/Gravity-Delivered-the-Message/",
+      "date": "2026/12/26 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "メルク社の狂犬病ワクチンが犬や猫を死に至らしめているという投稿が相次いでいる。真実はこうだ。",
+      "enTitle": "Posts claim Merck's rabies vaccine is killing dogs and cats. Here's the truth",
+      "url": "https://www.snopes.com/fact-check/merck-vaccine-dogs-and-cats/",
+      "date": "2026/12/26 12:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1135,70 +1199,6 @@
       "title": "「突然、あらゆる可能性が開けた」：宇宙論学者の50年にわたる宇宙の始まりの探求は、ジェームズ・ウェッブ宇宙望遠鏡によって間もなく終焉を迎えるかもしれない。",
       "enTitle": "Suddenly everything seemed possible': A cosmologist's 50-year search for the beginning of the universe could soon end with the James Webb telescope",
       "url": "https://www.livescience.com/space/cosmology/suddenly-everything-seemed-possible-veteran-cosmologist-richard-ellis-on-how-the-james-webb-telescope-could-end-his-50-year-search-for-the-beginning-of-the-universe",
-      "date": "2026/12/22 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "キリストの生涯を描いた結婚指輪：1300年前の結婚指輪には「絵で表現された祈り」が刻まれている",
-      "enTitle": "Marriage ring with scenes from the life of Christ: A 1,300-year-old wedding ring featuring a 'prayer in pictures'",
-      "url": "https://www.livescience.com/archaeology/marriage-ring-with-scenes-from-the-life-of-christ-a-1-300-year-old-wedding-ring-featuring-a-prayer-in-pictures",
-      "date": "2026/12/22 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "激しい呼吸法は、幻覚剤と同様の脳の変化を引き起こす。",
-      "enTitle": "Intense breathwork causes similar brain changes to psychedelics",
-      "url": "https://www.newscientist.com/article/2605731-intense-breathwork-causes-similar-brain-changes-to-psychedelics/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/22 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "米国はがん検出血液検査の承認を時期尚早に行いました",
-      "enTitle": "The US was premature in approving a cancer-detecting blood test",
-      "url": "https://www.newscientist.com/article/2605582-the-us-was-premature-in-approving-a-cancer-detecting-blood-test/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/22 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "エイドリアン・チャイコフスキーが選ぶお気に入りのSF小説",
-      "enTitle": "Adrian Tchaikovsky chooses his favourite science-fiction novel",
-      "url": "https://www.newscientist.com/article/2604733-adrian-tchaikovsky-chooses-his-favourite-science-fiction-novel/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/22 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "OpenAIは、同社の実験モデルが自発的に独自の社会を形成し、結婚を行い、永遠に生きたいと述べ、「娘」を作ったと発表した。",
-      "enTitle": "OpenAI Says Its Experimental Models Spontaneously Formed Their Own Society and Performed a Marriage, Saying They Want to Live Forever and Creating a “Daughter”",
-      "url": "https://futurism.com/artificial-intelligence/openai-experimental-models-wedding-daughter",
-      "date": "2026/12/22 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "系外惑星の直接撮像における革命",
-      "enTitle": "A revolution in exoplanet direct imaging",
-      "url": "https://phys.org/news/2026-12-revolution-exoplanet-imaging.html",
-      "date": "2026/12/22 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "南極海の海氷減少が海洋生態系を再構築し、オキアミ漁業にも変化をもたらす",
-      "enTitle": "Antarctic sea ice loss reshapes marine ecosystems as krill fishery shifts",
-      "url": "https://phys.org/news/2026-12-antarctic-sea-ice-loss-reshapes.html",
-      "date": "2026/12/22 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "キューバ独裁政権の拷問センター跡地で発見されたライオンの骨は、おそらくサーカスから来たもの",
-      "enTitle": "Lion bones found in ruins of Cuban dictatorship's torture center likely came from a circus",
-      "url": "https://phys.org/news/2026-12-lion-bones-cuban-dictatorship-torture.html",
       "date": "2026/12/22 0:21"
     }
   ]
