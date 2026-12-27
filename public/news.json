@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026/12/27 12:21",
+  "updatedAt": "2026/12/28 00:21",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "これは、人類の既知の最古の祖先でしょうか？",
+      "enTitle": "Is this our earliest known human relative?",
+      "url": "https://www.livescience.com/archaeology/human-evolution/is-this-our-earliest-known-human-relative",
+      "date": "2026/12/28 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "「ウォレス線」とはどういう意味ですか？",
+      "enTitle": "What does 'Wallace Line' mean?",
+      "url": "https://www.livescience.com/planet-earth/science-word-of-the-day-wallace-line",
+      "date": "2026/12/28 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "「私たちは、別の惑星の溶岩洞で何が起こりうるかを理解しようとしているのです」：月面基地建設のために地球上の溶岩洞を研究する火山学者に会う",
+      "enTitle": "We're trying to understand what we can anticipate in tubes on another planet': Meet the volcanologist studying lava tubes on Earth for the moon's future base",
+      "url": "https://www.livescience.com/planet-earth/geology/were-trying-to-understand-what-we-can-anticipate-in-tubes-on-another-planet-meet-the-volcanologist-studying-lava-tubes-on-earth-for-the-moons-future-base",
+      "date": "2026/12/28 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "ジョン・スコルジーが選ぶお気に入りのSF小説",
+      "enTitle": "John Scalzi chooses his favourite science-fiction novel",
+      "url": "https://www.newscientist.com/article/2604765-john-scalzi-chooses-his-favourite-science-fiction-novel/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/28 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "AIと暗号化 ― 2027年、私たちのデータは安全に保たれるのか？",
+      "enTitle": "AI vs encryption – will our data be safe in 2027?",
+      "url": "https://www.newscientist.com/article/2605808-ai-vs-encryption-will-our-data-be-safe-in-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/28 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "NASAは、月面基地には軍事的な保護が必要になると述べている。",
+      "enTitle": "NASA Says Its Moon Base Will Need Military Protection",
+      "url": "https://futurism.com/space/nasa-moon-base-military-protection",
+      "date": "2026/12/28 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "Waymo、未成年者輸送で巨額の罰金に直面",
+      "enTitle": "Waymo Faces Huge Fine Over Transporting Minors",
+      "url": "https://futurism.com/advanced-transport/waymo-fine-california-transporting-minors",
+      "date": "2026/12/28 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "アンドリーセン・ホロウィッツは、不快な「脱衣」アプリに巨額の投資を行っていた。",
+      "enTitle": "Andreessen Horowitz Has Invested Huge Sums in Disgusting “Undressing” Apps",
+      "url": "https://futurism.com/artificial-intelligence/andreessen-horowitz-ai-undressing",
+      "date": "2026/12/28 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "絶滅したビーバーは、フィンランド語とハンガリー語の祖語の拡散に貢献した可能性がある。",
+      "enTitle": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
+      "url": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
+      "date": "2026/12/28 0:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1127,78 +1199,6 @@
       "title": "闇は、私たちが探し求めて旅しなければならないものであってはならない。",
       "enTitle": "Darkness shouldn’t be something we have to journey to find",
       "url": "https://www.newscientist.com/article/2605819-darkness-shouldnt-be-something-we-have-to-journey-to-find/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/22 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "中国で発生した原因不明のMERS症例は、その感染拡大の仕方について懸念を引き起こしている。",
-      "enTitle": "Mystery MERS cases in China prompt concern over how it is spreading",
-      "url": "https://www.newscientist.com/article/2605768-mystery-mers-cases-in-china-prompt-concern-over-how-it-is-spreading/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/22 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "OpenAIは最先端モデルへのアクセス権を数億ドルで密かに販売していた",
-      "enTitle": "OpenAI Has Been Secretly Selling Access to Frontier Models for Hundreds of Millions of Dollars",
-      "url": "https://futurism.com/artificial-intelligence/openai-selling-access-frontier-models-millions-dollars",
-      "date": "2026/12/22 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "450億ドル規模のデータセンターが強風で崩壊",
-      "enTitle": "$45 Billion Data Center Collapses in on Itself During High Winds",
-      "url": "https://futurism.com/future-society/45-billion-data-center-collapses-anthropic",
-      "date": "2026/12/22 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "あるAI好きの男が、AIに反対するインディー開発者を罰するために、5年間かけて作ったゲームをAIを使って盗作した。",
-      "enTitle": "An AI Bro Used AI to Rip Off a Game that an Indie Developer Spent Five Years of His Life Making to Punish Him For Being Against AI",
-      "url": "https://futurism.com/artificial-intelligence/ai-steal-video-game-anti-ai",
-      "date": "2026/12/22 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "「生肉の死骸を食卓にぶちまける」：2026年の数学はどうなったのか",
-      "enTitle": "Dumping carcasses of raw meat onto our table': What happened to mathematics in 2026",
-      "url": "https://phys.org/news/2026-12-dumping-carcasses-raw-meat-table.html",
-      "date": "2026/12/22 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "新しい組織培養法が、木がどのように木材を作るのかを解明する",
-      "enTitle": "New tissue culture method sheds light on how trees make wood",
-      "url": "https://phys.org/news/2026-12-tissue-culture-method-trees-wood.html",
-      "date": "2026/12/22 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "チタン触媒は、ボトルや衣類に含まれるポリエステルを再利用可能な化学物質に分解する。",
-      "enTitle": "Titanium catalyst breaks down polyester in bottles and clothing into reusable chemicals",
-      "url": "https://phys.org/news/2026-12-titanium-catalyst-polyester-bottles-reusable.html",
-      "date": "2026/12/22 12:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "Anomalien.com",
-      "title": "ヘルファイアミサイル搭載UFOの映像が議会で公開される",
-      "enTitle": "Hellfire Missile UFO Video Shown to Congres",
-      "url": "https://anomalien.com/hellfire-missile-ufo-video-shown-to-congres/?utm_source=rss&utm_medium=rss&utm_campaign=hellfire-missile-ufo-video-shown-to-congres",
-      "date": "2026/12/22 12:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "Anomalien.com",
-      "title": "USOハイウェイズ：UFOは海を利用しているのか？",
-      "enTitle": "USO Highways: Are UFOs Using the Ocean?",
-      "url": "https://anomalien.com/uso-highways-are-ufos-using-the-ocean/?utm_source=rss&utm_medium=rss&utm_campaign=uso-highways-are-ufos-using-the-ocean",
       "date": "2026/12/22 12:21"
     }
   ]
