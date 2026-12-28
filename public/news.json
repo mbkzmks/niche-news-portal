@@ -1,6 +1,118 @@
 {
-  "updatedAt": "2026/12/28 12:22",
+  "updatedAt": "2026/12/29 00:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "これらは2026年に撮影された世界最高の野生動物写真の一部です。",
+      "enTitle": "These are some of the world's best wildlife photos from 2026",
+      "url": "https://www.livescience.com/animals/these-are-some-of-the-worlds-best-wildlife-photos-from-2026",
+      "date": "2026/12/29 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "「射手座A*」とはどういう意味ですか？",
+      "enTitle": "What does 'Sagittarius A*' mean?",
+      "url": "https://www.livescience.com/space/science-word-of-the-day-sagittarius-a",
+      "date": "2026/12/29 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "北極の「氷のシルクロード」は、世界の海上輸送ルートの短縮を約束するが、地球環境への代償はどれほど大きいのだろうか？",
+      "enTitle": "The Arctic's 'Ice Silk Road' promises shorter global shipping routes — but at what cost to the planet?",
+      "url": "https://www.livescience.com/planet-earth/arctic/the-arctics-ice-silk-road-promises-shorter-global-shipping-routes-but-at-what-cost-to-the-planet",
+      "date": "2026/12/29 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "DNAバーコーディングによって地球上のすべての生命を記録するという野心的な計画",
+      "enTitle": "The ambitious plan to catalogue all life on Earth through DNA barcoding",
+      "url": "https://www.newscientist.com/article/2604455-the-ambitious-plan-to-catalogue-all-life-on-earth-through-dna-barcoding/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/29 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "ホワイトノイズとピンクノイズが睡眠と脳に実際にどのような影響を与えるのか",
+      "enTitle": "How white and pink noise really affect your sleep and your brain",
+      "url": "https://www.newscientist.com/article/2605674-how-white-and-pink-noise-really-affect-your-sleep-and-your-brain/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/29 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "2027年には幻覚剤の画期的な承認が見込まれる",
+      "enTitle": "Landmark approvals of psychedelic drugs expected in 2027",
+      "url": "https://www.newscientist.com/article/2604152-landmark-approvals-of-psychedelic-drugs-expected-in-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/29 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "アルミニウム精錬廃棄物に含まれる希土類元素の70%以上は回収可能である可能性がある。",
+      "enTitle": "More than 70% of the rare earth elements in aluminum refinery waste may be recoverable",
+      "url": "https://phys.org/news/2026-12-rare-earth-elements-aluminum-refinery.html",
+      "date": "2026/12/29 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "科学者たちはスピントロニクス用材料の磁気構造を予測している",
+      "enTitle": "Scientists predict magnetic structure of materials for spintronics",
+      "url": "https://phys.org/news/2026-12-scientists-magnetic-materials-spintronics.html",
+      "date": "2026/12/29 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "赤い目：ごく普通の初期銀河に、かすかな赤い点が2つ隠れている可能性",
+      "enTitle": "Red Eyes: Two faint little red dots may be hiding in an ordinary early galaxy",
+      "url": "https://phys.org/news/2026-12-red-eyes-faint-dots-ordinary.html",
+      "date": "2026/12/29 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "ニューハンプシャー州ポーツマスにあるフォーツリー島",
+      "enTitle": "Four Tree Island in Portsmouth, New Hampshire",
+      "url": "https://www.atlasobscura.com/places/four-tree-island",
+      "date": "2026/12/29 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "ハーバルエッセンスのAIを使った広告が自社の社名を台無しにする",
+      "enTitle": "Herbal Essences' AI slop ad mangles own company name",
+      "url": "https://boingboing.net/2026/12/28/herbal-essences-ai-slop-ad-mangles-own-company-name.html",
+      "date": "2026/12/29 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "パックマンだけど、彼はたった1ピクセルだ",
+      "enTitle": "Pacman, but he's a single pixel",
+      "url": "https://boingboing.net/2026/12/28/pacman-but-hes-a-single-pixel.html",
+      "date": "2026/12/29 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "ノートルダム大聖堂の再建に携わった大工は、30年ぶりにそこで結婚式を挙げたのだろうか？",
+      "enTitle": "Did carpenter who helped rebuild Notre Dame have 1st wedding there in 30 years?",
+      "url": "https://www.snopes.com/fact-check/carpenter-notre-dame-wedding/",
+      "date": "2026/12/29 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "オバマ氏は亡くなったフランス移民の社会保障番号を使用しているのか？証拠はない。",
+      "enTitle": "Is Obama using deceased French immigrant's Social Security number? There's no proof",
+      "url": "https://www.snopes.com/fact-check/obama-french-immigrant-ssn/",
+      "date": "2026/12/29 0:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1088,118 +1200,6 @@
       "enTitle": "Beyond the metal: Molecularly programmed catalyst turns nitrate into ammonia",
       "url": "https://phys.org/news/2026-12-metal-molecularly-catalyst-nitrate-ammonia.html",
       "date": "2026/12/23 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "アスガルド古細菌は脂質を膜間で移動させる能力を持ち、この能力が複雑な細胞よりも古い時代に存在していたことを示唆している。",
-      "enTitle": "Asgard archaea move lipids between membranes, hinting that this ability predates complex cells",
-      "url": "https://phys.org/news/2026-12-asgard-archaea-lipids-membranes-hinting.html",
-      "date": "2026/12/23 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "韓国晋州市にある義岩（正義の岩）",
-      "enTitle": "Uiam Rock (Rock of Righteousness) in Jinju-si, South Korea",
-      "url": "https://www.atlasobscura.com/places/uiam-rock-rock-of-righteousness",
-      "date": "2026/12/23 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "日本の小田原市にある江ノ浦天文台",
-      "enTitle": "Enoura Observatory in Odawara, Japan",
-      "url": "https://www.atlasobscura.com/places/enoura-observatory",
-      "date": "2026/12/23 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "イギリス、リーズにあるリーズ・ブリックマンのための模型",
-      "enTitle": "Maquette for the Leeds Brick Man in Leeds, England",
-      "url": "https://www.atlasobscura.com/places/maquette-for-the-leeds-brick-man",
-      "date": "2026/12/23 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "キューバの海岸に埋まっている可能性のあるバイキング船は、ヨーロッパ人が初めてアメリカ大陸に上陸した時期に関する歴史を書き換えるかもしれない。",
-      "enTitle": "A Possible Viking Ship Buried Under A Beach In Cuba Could Rewrite The History Of When Europeans First Landed In The Americas",
-      "url": "https://allthatsinteresting.com/cuba-possible-buried-viking-ship",
-      "date": "2026/12/23 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "マーティン・ジェームズ・モンティ、第二次世界大戦中にナチス・ドイツのためにプロパガンダ放送を行ったアメリカ人パイロット",
-      "enTitle": "Martin James Monti, The American Pilot Who Broadcast Propaganda For Nazi Germany During World War 2",
-      "url": "https://allthatsinteresting.com/martin-james-monti",
-      "date": "2026/12/23 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "ユニコーンのチャーリーがトランスジェンダーの若者たちに勇気づけるメッセージを伝える",
-      "enTitle": "Charlie the Unicorn delivers uplifting message to trans youngsters",
-      "url": "https://boingboing.net/2026/12/22/charlie-the-unicorn-delivers-uplifting-message-to-trans-youngsters.html",
-      "date": "2026/12/23 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "エンジニアや建築家が実際に使用するプログラムをわずか289.97ドルで入手できます。",
-      "enTitle": "Get the program engineers and architects actually use for just $289.97",
-      "url": "https://boingboing.net/2026/12/22/get-the-program-engineers-and-architects-actually-use-for-just-289-97.html",
-      "date": "2026/12/23 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "コリー・レワンドフスキーは、その役職を失ってからずいぶん経ってから、ホテルのフロントで国土安全保障省のバッジを見せびらかした。",
-      "enTitle": "Corey Lewandowski flashed DHS badge at hotel desk long after losing role there",
-      "url": "https://boingboing.net/2026/12/22/corey-lewandowski-flashed-old-dhs-badge-at-hotel-desk.html",
-      "date": "2026/12/23 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "チックフィレイはテキサス州のICE施設の従業員に食事を配達したのか？",
-      "enTitle": "Did Chick-fil-A deliver food for employees of Texas ICE facility?",
-      "url": "https://www.snopes.com/fact-check/chick-fil-a-texas-ice/",
-      "date": "2026/12/23 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "大統領図書館に関する8つの噂を検証",
-      "enTitle": "8 rumors about presidential libraries, examined",
-      "url": "https://www.snopes.com/collections/presidential-libraries-collection/",
-      "date": "2026/12/23 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "トランプ氏は大統領図書館のために赤十字の土地を購入しているのか？分かっていること",
-      "enTitle": "Is Trump buying Red Cross property for his presidential library? What we know",
-      "url": "https://www.snopes.com/news/2026/12/02/trump-red-cross-presidential-library/",
-      "date": "2026/12/23 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "これらは世界最古の毒物兵器として知られているものだろうか？",
-      "enTitle": "Are these the world’s oldest known poison weapons?",
-      "url": "https://www.livescience.com/archaeology/are-these-the-worlds-oldest-known-poison-weapons",
-      "date": "2026/12/23 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "記録破りの実験で、物理学者たちはこれまでで最も重い物体をほぼ量子状態に置くことに成功した。",
-      "enTitle": "In record-breaking experiment, physicists put the heaviest object yet into a near-quantum state",
-      "url": "https://www.livescience.com/physics-mathematics/quantum-physics/in-record-breaking-experiment-physicists-put-the-heaviest-object-yet-into-a-near-quantum-state",
-      "date": "2026/12/23 0:21"
     }
   ]
 }
