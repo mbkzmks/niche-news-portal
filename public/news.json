@@ -1,6 +1,142 @@
 {
-  "updatedAt": "2026/12/29 00:22",
+  "updatedAt": "2026/12/29 12:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "進化は単純な葉の形に回帰し続けるが、それはあなたが考えている理由ではない",
+      "enTitle": "Evolution keeps returning to a simple leaf shape — but it's not why you think",
+      "url": "https://www.livescience.com/planet-earth/plants/evolution-keeps-returning-to-a-simple-leaf-shape-but-its-not-why-you-think",
+      "date": "2026/12/29 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "「今年は極めて活動の少ないシーズンだった」：大西洋のハリケーンは一体どうなったのか？",
+      "enTitle": "It was an extremely inactive season': What happened to all the Atlantic hurricanes this year?",
+      "url": "https://www.livescience.com/planet-earth/weather/it-was-an-extremely-inactive-season-what-happened-to-all-the-atlantic-hurricanes-this-year",
+      "date": "2026/12/29 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "キューバ攻撃に先立ち、ポリマーケットで数十件の不審な賭けが行われていたとの報告書が示す",
+      "enTitle": "Dozens of Suspicious Polymarket Bets Preceded Cuba Strikes, Report Says",
+      "url": "https://futurism.com/future-society/polymarket-bets-preceded-cuba-strikes-report-says",
+      "date": "2026/12/29 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "専門家は、キューバのドローンは米国にとって脅威ではないと述べている。",
+      "enTitle": "Experts Say Cuba’s Drones Pose No Threat to the United States",
+      "url": "https://futurism.com/robots-and-machines/cuba-drones-us-security-trump-strikes",
+      "date": "2026/12/29 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "Claude Desktopがユーザーのコンピュータに関する情報を収集していたことが発覚",
+      "enTitle": "Claude Desktop Caught Gathering Information About Users’ Computers",
+      "url": "https://futurism.com/artificial-intelligence/claude-anthropic-data-privacy-gathering-information-computers",
+      "date": "2026/12/29 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "AIモデルがバッタの大発生の早期警戒を強化",
+      "enTitle": "AI models boost early warning of grasshopper plagues",
+      "url": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
+      "date": "2026/12/29 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "規則的に配列された金ナノ粒子は、孤立したホットスポットを超えて光学的増強効果を広げる。",
+      "enTitle": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
+      "url": "https://phys.org/news/2026-12-gold-nanoparticles-optical-isolated-hot.html",
+      "date": "2026/12/29 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "ペルセウス座の二重星団は、実は真の連星ではなかった。",
+      "enTitle": "The Double Cluster in Perseus isn't a true binary after all",
+      "url": "https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html",
+      "date": "2026/12/29 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Improbable Research",
+      "title": "インターネットを貶めた手順や人物についての、実に痛烈な批判",
+      "enTitle": "A Good, Good Rant About Procedures and People That/Who Degraded the Internet",
+      "url": "https://improbable.com/2026/12/28/a-good-good-rant-about-procedures-and-people-that-who-degraded-the-internet/",
+      "date": "2026/12/29 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "ウィスコンシン州ウォーキシャにあるシルル紀の鉱泉水源",
+      "enTitle": "Silurian Mineral Springhouse in Waukesha, Wisconsin",
+      "url": "https://www.atlasobscura.com/places/silurian-mineral-springhouse",
+      "date": "2026/12/29 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "J・エドガー・フーバーの数々のスキャンダル：キング牧師の盗聴からアメリカ市民に関する秘密文書の作成まで",
+      "enTitle": "The Scandals Of J. Edgar Hoover, From Wiretapping MLK To Composing Secret Dossiers On American Civilians",
+      "url": "https://allthatsinteresting.com/j-edgar-hoover",
+      "date": "2026/12/29 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "オンラインのマジックアイ風ステレオグラムジェネレーター",
+      "enTitle": "Online Magic Eye-style stereogram generator",
+      "url": "https://boingboing.net/2026/12/28/online-magic-eye-style-stereogram-generator.html",
+      "date": "2026/12/29 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "このユーティリティは、お使いのコンピュータがAnthropicのスパイウェアに感染しているかどうかを表示します。",
+      "enTitle": "Utility shows if your computer was compromised by Anthropic's spyware",
+      "url": "https://boingboing.net/2026/12/28/utility-shows-if-your-computer-was-compromised-by-anthropics-spyware.html",
+      "date": "2026/12/29 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "管理職はAIを使う従業員を信用していない",
+      "enTitle": "Managers mistrust workers who use AI",
+      "url": "https://boingboing.net/2026/12/28/managers-mistrust-workers-who-use-ai.html",
+      "date": "2026/12/29 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "古い動画が、米軍によるキューバ攻撃の余波と誤って関連付けられている。",
+      "enTitle": "Old video falsely linked to aftermath of US strikes on Cuba",
+      "url": "https://www.snopes.com/fact-check/us-strikes-cuba-video/",
+      "date": "2026/12/29 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "クリント・イーストウッドの葬列の様子を映した映像はありますか？",
+      "enTitle": "Does video show Clint Eastwood funeral procession?",
+      "url": "https://www.snopes.com/fact-check/clint-eastwood-funeral-procession/",
+      "date": "2026/12/29 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "J・K・ローリングは、路上でトランスジェンダーの人々を車で轢くという冗談を言ったのか？",
+      "enTitle": "Did JK Rowling joke about running over transgender people in the street?",
+      "url": "https://www.snopes.com/fact-check/jk-rowling-run-over-transgender/",
+      "date": "2026/12/29 12:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1064,142 +1200,6 @@
       "enTitle": "Tesla Driver Decapitated by Autopilot, Widow Says",
       "url": "https://futurism.com/advanced-transport/tesla-driver-decapitated-autopilot-software",
       "date": "2026/12/24 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "NASAのローマコロナグラフが重要な目標を達成し、恒星の眩しさを1000万倍以上抑制することに成功した。",
-      "enTitle": "NASA's Roman Coronagraph achieves key goal, suppressing stellar glare more than 10 millionfold",
-      "url": "https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html",
-      "date": "2026/12/24 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "消滅した海が地球のマントルに残した痕跡をたどる",
-      "enTitle": "Tracing how vanished oceans left their mark in Earth's mantle",
-      "url": "https://phys.org/news/2026-12-oceans-left-earth-mantle.html",
-      "date": "2026/12/24 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "人工の生垣は、ミツバチが花を受粉するのを助けることができる。",
-      "enTitle": "Artificial hedges can help bees pollinate flowers",
-      "url": "https://phys.org/news/2026-12-artificial-hedges-bees-pollinate.html",
-      "date": "2026/12/24 0:21"
-    },
-    {
-      "category": "オカルト",
-      "source": "Mysterious Universe",
-      "title": "彼女のそっくりさんがドアの外にいた",
-      "enTitle": "Her Double Was Outside the Door",
-      "url": "https://mysteriousuniverse.org/2026/12/Her-Double-Was-Outside-the-Door/",
-      "date": "2026/12/24 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "北マケドニア、シュクピのストーン ブリッジ (Камен Мост)",
-      "enTitle": "Stone Bridge (Камен Мост) in Shkupi, North Macedonia",
-      "url": "https://www.atlasobscura.com/places/stone-bridge",
-      "date": "2026/12/24 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "81歳の祖母が教会の聖歌隊のリハーサルでエッグノッグに薬物を混入させたとして逮捕されたのか？",
-      "enTitle": "Was 81-year-old grandma arrested for spiking eggnog at church choir rehearsal?",
-      "url": "https://www.snopes.com/fact-check/grandma-arrested-spiking-eggnog/",
-      "date": "2026/12/24 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "クリスマスにまつわる8つの噂をチェックしてみよう",
-      "enTitle": "Check the halls with these 8 Christmas rumors",
-      "url": "https://www.snopes.com/collections/christmas-rumors-collection/",
-      "date": "2026/12/24 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "「そんなの見せられない…いや、見せよう」：ライアン・レイノルズが、近日公開予定の「アニマル・オッドボールズ」シリーズでウミウシの首切りシーンをナレーションする",
-      "enTitle": "We can't show that … Oh, we're gonna show that': Ryan Reynolds narrates sea slug decapitation in upcoming 'Animal Oddballs' series",
-      "url": "https://www.livescience.com/animals/mollusks/we-cant-show-that-oh-were-gonna-show-that-ryan-reynolds-narrates-sea-slug-decapitation-in-upcoming-animal-oddballs-series",
-      "date": "2026/12/23 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "「その後10年間、自分の判断に自信が持てなかった」：研究者たちが88年ぶりにアメリカの新種の陸生哺乳類を発見した経緯",
-      "enTitle": "I spent the next decade second-guessing myself': How researchers discovered the first new US land mammal in 88 years",
-      "url": "https://www.livescience.com/animals/land-mammals/i-spent-the-next-decade-second-guessing-myself-how-researchers-discovered-the-first-new-us-land-mammal-in-88-years",
-      "date": "2026/12/23 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "コアラが私たちに、なぜ一部の動物が猫のような瞳孔を持っているのかを再考させるきっかけとなっている",
-      "enTitle": "How koalas are forcing us to rethink why some animals have cat-like pupils",
-      "url": "https://www.newscientist.com/article/2605923-vertical-pupils-arent-a-special-adaptation-for-predators-after-all/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/23 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "人間の子宮内部は月明かりのように明るいかもしれない",
-      "enTitle": "The inside of the human womb may be as bright as moonlight",
-      "url": "https://www.newscientist.com/article/2605827-the-inside-of-the-human-womb-may-be-as-bright-as-moonlight/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/23 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "AIがミレニアム賞問題で再び優勝 ― 今年で3度目",
-      "enTitle": "AI claims another Millennium Prize Problem – the third this year",
-      "url": "https://www.newscientist.com/article/2606029-ai-claims-another-millennium-prize-problem-the-third-this-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/23 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "OpenAIとMetaの幹部が、ビジネス指導や魔法のサービスのために魔女を雇っていると報じられている。",
-      "enTitle": "Executives at OpenAI and Meta Have Reportedly Been Hiring Witches for Business Guidance and Magical Services",
-      "url": "https://futurism.com/future-society/ai-lab-tech-companies-witches-astrology-spells",
-      "date": "2026/12/23 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "株価急落を受け、ジェンセン・フアン氏がNVIDIA従業員に謝罪",
-      "enTitle": "Jensen Huang Apologizes to Nvidia Employees as Stock Plummets",
-      "url": "https://futurism.com/artificial-intelligence/jensen-huang-apologizes-to-nvidia-employees-as-stock-plummets",
-      "date": "2026/12/23 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "中国で致死性のコロナウイルスが蔓延している",
-      "enTitle": "A Deadly Coronavirus Is Spreading in China",
-      "url": "https://futurism.com/health-medicine/deadly-coronavirus-spreading-china-mers",
-      "date": "2026/12/23 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "アルミニウム触媒は、リサイクル可能な硫黄含有プラスチック中に異常に長い鎖を形成する。",
-      "enTitle": "Aluminum catalyst builds unusually long chains in recyclable sulfur-containing plastics",
-      "url": "https://phys.org/news/2026-12-aluminum-catalyst-unusually-chains-recyclable.html",
-      "date": "2026/12/23 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "金属の枠を超えて：分子レベルでプログラムされた触媒が硝酸塩をアンモニアに変換する",
-      "enTitle": "Beyond the metal: Molecularly programmed catalyst turns nitrate into ammonia",
-      "url": "https://phys.org/news/2026-12-metal-molecularly-catalyst-nitrate-ammonia.html",
-      "date": "2026/12/23 12:21"
     }
   ]
 }
