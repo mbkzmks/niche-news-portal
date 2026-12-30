@@ -1,6 +1,118 @@
 {
-  "updatedAt": "2026/12/30 12:22",
+  "updatedAt": "2026/12/31 00:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "猫は女性よりも男性に対してよく鳴くのか？",
+      "enTitle": "Do cats meow more at men than women?",
+      "url": "https://www.livescience.com/animals/cats/do-cats-meow-more-at-men-than-women",
+      "date": "2026/12/31 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "「放射能」とはどういう意味ですか？",
+      "enTitle": "What does 'radioactivity' mean?",
+      "url": "https://www.livescience.com/physics-mathematics/particle-physics/science-word-of-the-day-radioactivity",
+      "date": "2026/12/31 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "天然痘は人類が根絶した唯一の病気だが、再発する可能性があり、我々はそれに対する備えができていない。",
+      "enTitle": "Smallpox is the only disease we’ve ever eradicated — but it could come back, and we're not prepared",
+      "url": "https://www.livescience.com/health/viruses-infections-disease/smallpox-is-the-only-disease-weve-ever-eradicated-but-it-could-come-back-and-were-not-prepared",
+      "date": "2026/12/31 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "実際に必要なタンパク質の量に関する驚くべき真実",
+      "enTitle": "The surprising truth about how much protein you really need",
+      "url": "https://www.newscientist.com/article/2606140-the-surprising-truth-about-how-much-protein-you-really-need/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/31 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "2027年1月のおすすめ新刊科学啓蒙書",
+      "enTitle": "The best new popular-science books of January 2027",
+      "url": "https://www.newscientist.com/article/2605971-the-best-new-popular-science-books-of-january-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/31 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "AIスーパーハッカーは2027年に大量の小規模攻撃を可能にするだろう",
+      "enTitle": "AI super-hackers will make masses of small attacks possible in 2027",
+      "url": "https://www.newscientist.com/article/2595175-ai-superhackers-will-make-masses-of-small-attacks-possible-in-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2026/12/31 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "MetaのAI責任者が、人間を「R*****」と呼び、AIが人間に取って代わる時が来たと発言したことについて、ばかげた謝罪を発表。「人間社会と経済全体を空洞化させる計画だ、まるでSlのように」",
+      "enTitle": "Meta’s Head of AI Issues Ridiculous Apology for Calling Humans “R*****s” and Saying It’s Time for AI to Replace Them, Planning to Hollow Out the “Entirety of Human Society and Economy, Kind of Like Sl",
+      "url": "https://futurism.com/future-society/meta-ai-head-apology-humans-replace",
+      "date": "2026/12/31 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "トランプ氏がキューバ攻撃の「証拠」として挙げたのは、アマゾンで60ドルで買える安物のドローンだ。",
+      "enTitle": "Trump’s “Evidence” for Attacking Cuba Includes a Cheapo Drone You Can Buy on Amazon for $60",
+      "url": "https://futurism.com/robots-and-machines/trump-evidence-cuba-drone-amazon",
+      "date": "2026/12/31 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "ベルバードは本当にユーカリの木を枯らすことができるのか？驚くべきことに、答えは「イエス」（ただし、多少の助けが必要）だ。",
+      "enTitle": "Can a bellbird really kill a gum tree? Amazingly, the answer is 'yes' (with some help)",
+      "url": "https://phys.org/news/2026-12-bellbird-gum-tree-amazingly.html",
+      "date": "2026/12/31 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "チャームクォークのみで構成された、新たな種類のエキゾチック粒子",
+      "enTitle": "A new family of exotic particles made entirely of charm quarks",
+      "url": "https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html",
+      "date": "2026/12/31 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "100年前の未完の原稿は、お金がどのように始まったのかを問いかけている。",
+      "enTitle": "Century-old unfinished manuscript asks how money began",
+      "url": "https://phys.org/news/2026-12-century-unfinished-manuscript-money-began.html",
+      "date": "2026/12/31 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "セント・マーチン島マリゴットのフォート・ルイス",
+      "enTitle": "Fort Louis in Marigot, Saint Martin",
+      "url": "https://www.atlasobscura.com/places/fort-louis",
+      "date": "2026/12/31 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "かつて捕虜だったことを知らなかった有名人7人",
+      "enTitle": "7 Famous Figures You Didn’t Know Were Once Prisoners Of War",
+      "url": "https://allthatsinteresting.com/famous-prisoners-of-war",
+      "date": "2026/12/31 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "謎に包まれたイルカのハイブリッド種、ホエールフィンの物語",
+      "enTitle": "The Elusive Story Of The Wholphin, The Rare Dolphin Hybrid",
+      "url": "https://allthatsinteresting.com/wholphin",
+      "date": "2026/12/31 0:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1088,118 +1200,6 @@
       "enTitle": "Might a two-page e-reader be the one for you?",
       "url": "https://boingboing.net/2026/12/24/might-a-two-page-e-reader-be-the-one-for-you.html",
       "date": "2026/12/25 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "オランダ、メタ社の監視用メガネの販売を禁止",
-      "enTitle": "Netherlands bans the sale of Meta's surveillance spectacles",
-      "url": "https://boingboing.net/2026/12/24/netherlands-bans-the-sale-of-metas-surveillance-spectacles.html",
-      "date": "2026/12/25 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "ブランドン・ギル下院議員が家族のクリスマス写真で妻の肌の色をデジタル加工で明るくしたという証拠はない",
-      "enTitle": "No evidence Rep. Brandon Gill digitally lightened wife's skin in family Christmas photo",
-      "url": "https://www.snopes.com/news/2026/12/24/brandon-gill-christmas-photo-wife/",
-      "date": "2026/12/25 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "トランプ氏は、自分以上にキリスト教のために犠牲を払った人はいない、と投稿したのだろうか？",
-      "enTitle": "Did Trump post that no one has sacrificed more for Christianity than him?",
-      "url": "https://www.snopes.com/fact-check/trump-christmasy-post-jesus/",
-      "date": "2026/12/25 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "トランプ大統領は農務省内に「水産物局」を設置すると発表したのか？その経緯を追う",
-      "enTitle": "Did Trump announce 'Office of Seafood' within USDA? Tracing the timeline",
-      "url": "https://www.snopes.com/fact-check/trump-office-of-seafood-usda/",
-      "date": "2026/12/25 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "地球の水素を採掘することは可能だろうか？",
-      "enTitle": "Can we mine Earth's hydrogen?",
-      "url": "https://www.livescience.com/planet-earth/energy/can-we-mine-earths-hydrogen",
-      "date": "2026/12/25 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "スワロフスキー NL Pure 10x52 レビュー：バードウォッチングと星空観察の両方をマスターできるのか？",
-      "enTitle": "Swarovski NL Pure 10x52 review: Can they master both birdwatching and stargazing?",
-      "url": "https://www.livescience.com/products/optics/swarovski-nl-pure-10x52-review-can-they-master-both-birdwatching-and-stargazing",
-      "date": "2026/12/25 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "「イエローストーン」とはどういう意味ですか？",
-      "enTitle": "What does 'Yellowstone' mean?",
-      "url": "https://www.livescience.com/planet-earth/science-word-of-the-day-yellowstone",
-      "date": "2026/12/25 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "母乳の分泌を促す神経細胞がついに判明しました",
-      "enTitle": "We finally know which neurons trigger the release of breast milk",
-      "url": "https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/25 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "ソーシャルメディアの禁止が子供たちの精神的健康を向上させるかどうかは、まもなく明らかになるだろう。",
-      "enTitle": "We’ll soon find out if banning social media boosts children’s mental health",
-      "url": "https://www.newscientist.com/article/2602885-well-soon-find-out-if-banning-social-media-boosts-childrens-mental-health/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/25 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "フィンランドが未確認飛行物体を撃墜",
-      "enTitle": "Finland Shoots Down Unidentified Flying Object",
-      "url": "https://futurism.com/future-society/finland-shoots-down-unidentified-flying-object",
-      "date": "2026/12/25 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "大規模なAI反発の兆候が強まっている",
-      "enTitle": "Signs Are Growing of a Massive AI Backlash",
-      "url": "https://futurism.com/artificial-intelligence/signs-growing-massive-ai-backlash",
-      "date": "2026/12/25 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "中国の無人月探査計画は延期され、2027年に予定されている。",
-      "enTitle": "China's delayed uncrewed moon mission scheduled for 2027",
-      "url": "https://phys.org/news/2026-12-china-delayed-uncrewed-moon-mission.html",
-      "date": "2026/12/25 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "ロボット水泳モデルが流体流れシミュレーションの長所と限界を明らかにする",
-      "enTitle": "Robotic swimming model reveals strengths and limitations of fluid flow simulations",
-      "url": "https://phys.org/news/2026-12-robotic-reveals-strengths-limitations-fluid.html",
-      "date": "2026/12/25 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "人間の脳の可塑性と成熟を特徴づけるものは何でしょうか？",
-      "enTitle": "What makes human brain plasticity and maturation unique?",
-      "url": "https://phys.org/news/2026-12-human-brain-plasticity-maturation-unique.html",
-      "date": "2026/12/25 0:21"
     }
   ]
 }
