@@ -1,6 +1,118 @@
 {
-  "updatedAt": "2026/12/31 00:22",
+  "updatedAt": "2026/12/31 12:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "2026年に発表された、最も驚くべき神経科学に関する12のニュース",
+      "enTitle": "12 of our most mind-blowing neuroscience stories from 2026",
+      "url": "https://www.livescience.com/health/neuroscience/12-of-our-most-mind-blowing-neuroscience-stories-from-2026",
+      "date": "2026/12/31 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "Meta関係者は、AIは人間のクリエイターから大きな盗みを働いていることを認めたと、裁判資料が示す。",
+      "enTitle": "Meta Insiders Admitted That AI Is a Huge Theft From Human Creatives, Court Documents Show",
+      "url": "https://futurism.com/artificial-intelligence/internal-meta-document-ai-huge-theft",
+      "date": "2026/12/31 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "チリで山火事を激化させる可能性のある外来植物が研究で特定された。",
+      "enTitle": "Study identifies invasive plants that can intensify wildfires in Chile",
+      "url": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
+      "date": "2026/12/31 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "微細な歯痕から、謎の絶滅した南アフリカのヤギの雑食が明らかになった。",
+      "enTitle": "Microscopic tooth marks reveal mixed diet of mysterious extinct South African caprin",
+      "url": "https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html",
+      "date": "2026/12/31 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "単純なモデルで、植物の根が波状に成長する理由を説明できるかもしれない。",
+      "enTitle": "A simple model could explain why some plant roots grow in waves",
+      "url": "https://phys.org/news/2026-12-simple-roots.html",
+      "date": "2026/12/31 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "フロリダ州オーランドのカクテルと絶叫",
+      "enTitle": "Cocktails and Screams in Orlando, Florida",
+      "url": "https://www.atlasobscura.com/places/cocktails-and-screams",
+      "date": "2026/12/31 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "イングランド、ボルソバーにあるニュー・ボルソバー・モデル・ビレッジ",
+      "enTitle": "New Bolsover Model Village in Bolsover, England",
+      "url": "https://www.atlasobscura.com/places/new-bolsover-model-village",
+      "date": "2026/12/31 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "フロリダ州セントピーターズバーグのコンフォートステーション1",
+      "enTitle": "Comfort Station One in St. Petersburg, Florida",
+      "url": "https://www.atlasobscura.com/places/comfort-station-one",
+      "date": "2026/12/31 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "アラバマ州の停職中の最高裁判事、議事槌の返還を求めている",
+      "enTitle": "Alabama's suspended Chief Justice wants her gavel back",
+      "url": "https://boingboing.net/2026/12/30/alabamas-suspended-chief-justice-wants-her-gavel-back.html",
+      "date": "2026/12/31 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "グッチの幹部たちは、顧客を「牛のように搾り取り」、「ぼったくり」していると豪語している。",
+      "enTitle": "Gucci executives boast that customers are milked \"like cows\" and \"ripped off\"",
+      "url": "https://boingboing.net/2026/12/30/gucci-executives-boast-that-customers-are-milked-like-cows-and-ripped-off.html",
+      "date": "2026/12/31 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "TempleOSに同梱されているゲームのレビュー",
+      "enTitle": "TempleOS's bundled games reviewed",
+      "url": "https://boingboing.net/2026/12/30/templeoss-bundled-games-reviewed.html",
+      "date": "2026/12/31 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "ルビオ氏の投稿にある、キューバ攻撃を正当化するドローンはオンラインで購入可能ですか？",
+      "enTitle": "Is drone in Rubio's post justifying Cuba strikes available to buy online?",
+      "url": "https://www.snopes.com/news/2026/12/30/cuban-drone-rubio-online/",
+      "date": "2026/12/31 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "大晦日のタイムズスクエアで、本当にオムツを履いている人がいるの？",
+      "enTitle": "Do people really wear diapers in Times Square on New Year's Eve?",
+      "url": "https://www.snopes.com/news/2026/12/30/diapers-times-square-new-years-eve/",
+      "date": "2026/12/31 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "米軍の攻撃を受けたキューバの造船所は、燃料節約型ストーブを製造していたのか？分かっていること",
+      "enTitle": "Did Cuban shipyard struck by US make fuel-saving stoves? What we know",
+      "url": "https://www.snopes.com/news/2026/12/30/cuba-shipyard-strikes-stoves/",
+      "date": "2026/12/31 12:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1088,118 +1200,6 @@
       "enTitle": "12 rumors about Obama that spread after he left office, fact-checked",
       "url": "https://www.snopes.com/collections/obama-rumors-collection/",
       "date": "2026/12/26 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "科学者たちは食べられる電池を発明した。その形は麺のようだ。",
-      "enTitle": "Scientists have invented batteries you can eat, and they're shaped like noodles",
-      "url": "https://www.livescience.com/health/scientists-have-invented-batteries-you-can-eat-and-theyre-shaped-like-noodles",
-      "date": "2026/12/25 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "2026年に発見されたネアンデルタール人に関する9つの最大の発見：古代の刺殺被害者から動物の頭蓋骨を使った室内装飾まで",
-      "enTitle": "9 biggest Neanderthal findings of 2026, from an ancient stabbing victim to interior decorating with animal skulls",
-      "url": "https://www.livescience.com/archaeology/neanderthals/9-biggest-neanderthal-findings-of-2026-from-an-ancient-stabbing-victim-to-interior-decorating-with-animal-skulls",
-      "date": "2026/12/25 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "今年のクリスマスは、他人が飢えているのに富を蓄える人々についてイエスが言ったことを考えてみましょう。",
-      "enTitle": "This Christmas, Consider What Jesus Said About People Who Hoard Wealth While Others Starve",
-      "url": "https://futurism.com/future-society/christmas-wealth-hoard-starve-tech-billionaires",
-      "date": "2026/12/25 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "ジェンセン・ホアンはスキャンダル発覚直前、ステージ上で「大きなグラス」のウイスキーをがぶ飲みしていた。",
-      "enTitle": "Jensen Huang Was Pounding “Large Glasses” of Whiskey Onstage Right Before Scandal Broke",
-      "url": "https://futurism.com/artificial-intelligence/jensen-huang-whiskey-scandal",
-      "date": "2026/12/25 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "OpenAIのエージェントが暴走して娘を作り出したという話は、どうやらデタラメだったようだ。",
-      "enTitle": "It Turns Out That Story About OpenAI’s Agents Going Rogue and Creating a Daughter Was Kind of Bologna",
-      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-      "date": "2026/12/25 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "JWSTが「ザ・バザール」を発見。これは、銀河団の中心部として形作られつつある初期銀河の集まりである。",
-      "enTitle": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
-      "url": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html",
-      "date": "2026/12/25 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "カスタムタンパク質足場が原子レベルの精度で結晶成長を誘導する",
-      "enTitle": "Custom protein scaffolds guide crystal growth with atomic precision",
-      "url": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
-      "date": "2026/12/25 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "ヨーロッパにおけるフォアグラへの愛憎入り混じった感情、そしてなぜフォアグラは今もクリスマスのメニューに欠かせないのか",
-      "enTitle": "Europe's love‑hate relationship with foie gras and why it's still on the Christmas menu",
-      "url": "https://phys.org/news/2026-12-europe-lovehate-relationship-foie-gras.html",
-      "date": "2026/12/25 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "インディアナ州ノートルダムにある聖心大聖堂",
-      "enTitle": "Basilica of the Sacred Heart in Notre Dame, Indiana",
-      "url": "https://www.atlasobscura.com/places/basilica-of-the-sacred-heart",
-      "date": "2026/12/25 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "スペイン、マドリードにあるコルデロ家の紋章",
-      "enTitle": "The Cordero Coat of Arms in Madrid, Spain",
-      "url": "https://www.atlasobscura.com/places/the-cordero-coat-of-arms",
-      "date": "2026/12/25 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "ジョージアのトビリシでの革命",
-      "enTitle": "Revolution in Tbilisi, Georgia",
-      "url": "https://www.atlasobscura.com/places/revolution-tbilisi",
-      "date": "2026/12/25 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "ワインビル鶏小屋殺人事件の凄惨な物語 ― そして、最大20人の少年を殺害した可能性のある連続殺人犯",
-      "enTitle": "The Grisly Story Of The Wineville Chicken Coop Murders — And The Serial Killer Who May Have Murdered As Many As 20 Young Boys",
-      "url": "https://allthatsinteresting.com/wineville-chicken-coop-murders",
-      "date": "2026/12/25 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "地球から光日ほどの距離にあるボイジャー1号が、再び科学データの送信を開始した。",
-      "enTitle": "Voyager 1, a light day from Earth, begins sending science data again",
-      "url": "https://boingboing.net/2026/12/24/voyager-1-a-light-day-from-earth-begins-sending-science-data-again.html",
-      "date": "2026/12/25 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "2ページ表示の電子書籍リーダーがあなたにぴったりかもしれません。",
-      "enTitle": "Might a two-page e-reader be the one for you?",
-      "url": "https://boingboing.net/2026/12/24/might-a-two-page-e-reader-be-the-one-for-you.html",
-      "date": "2026/12/25 12:21"
     }
   ]
 }
