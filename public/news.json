@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2027/01/01 00:22",
+  "updatedAt": "2027/01/01 12:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "「ゆっくりとした地震」は、科学者が次の巨大地震の発生場所を予測するのに役立つだろうか？",
+      "enTitle": "Can 'slow earthquakes' help scientists predict where the next mega-quake will hit?",
+      "url": "https://www.livescience.com/planet-earth/earthquakes/can-slow-earthquakes-help-scientists-predict-where-the-next-mega-quake-will-hit",
+      "date": "2027/1/1 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "多発性硬化症の主要な引き金となる「伝染性単核球症」ウイルスは、免疫細胞を過剰に活性化させる可能性がある。",
+      "enTitle": "The 'mono' virus — a key trigger for MS — may push immune cells into overdrive",
+      "url": "https://www.livescience.com/health/immune-system/the-mono-virus-a-key-trigger-for-ms-may-push-immune-cells-into-overdrive",
+      "date": "2027/1/1 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "植物を効率的なバイオファクトリーに変える",
+      "enTitle": "Turning plants into efficient biofactories",
+      "url": "https://phys.org/news/2026-12-efficient-biofactories.html",
+      "date": "2027/1/1 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "カリフォルニアの嵐によりローズパレードが延期に。最悪の事態はこれから。",
+      "enTitle": "California storms force Rose Parade delay as worst yet to come",
+      "url": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html",
+      "date": "2027/1/1 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "卵は、わずか1センチ以下のジェルを染み込ませたスポンジだけで、4階建ての高さからの落下に耐えた。",
+      "enTitle": "Eggs survive a 4-story drop with less than half an inch of gel-soaked sponge",
+      "url": "https://phys.org/news/2026-12-eggs-survive-story-inch-gel.html",
+      "date": "2027/1/1 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "ドイツ、ベルリンのサイロハウス",
+      "enTitle": "The Silo House in Berlin, Germany",
+      "url": "https://www.atlasobscura.com/places/the-silo-house",
+      "date": "2027/1/1 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "9人の悪名高きバンドマネージャーのスキャンダルの内幕：性的不正行為からポンジスキームまで",
+      "enTitle": "Inside The Scandals Of 9 Infamous Band Managers, From Sexual Misconduct To A Ponzi Scheme",
+      "url": "https://allthatsinteresting.com/band-managers",
+      "date": "2027/1/1 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Messy Nessy Chic",
+      "title": "今日インターネットで見つけた13のこと（第785回）",
+      "enTitle": "13 Things I Found on the Internet Today (Vol. 785)",
+      "url": "https://www.messynessychic.com/2026/12/21/13-things-i-found-on-the-internet-today-vol-785/",
+      "date": "2027/1/1 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Cult of Weird",
+      "title": "最初の千年紀の聖人がデジタル時代に私たちを祝福するために現れた",
+      "enTitle": "The First Millennial Saint is Here to Bless Us in the Digital Age",
+      "url": "https://www.cultofweird.com/death/carlo-acutis-millennial-saint/",
+      "date": "2027/1/1 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "誰もがテスラのロボットはロボットの着ぐるみを着た人間だと思い込んでいる",
+      "enTitle": "Everyone just assumes Tesla's robots are guys in robot costumes",
+      "url": "https://boingboing.net/2026/12/31/everyone-just-assumes-teslas-robots-are-guys-in-robot-costumes.html",
+      "date": "2027/1/1 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "エヴァンゲリオンで改良されたポルシェ・ボクスター",
+      "enTitle": "Porsche Boxter improved with Evangelion",
+      "url": "https://boingboing.net/2026/12/31/porsche-boxter-improved-with-evangelion.html",
+      "date": "2027/1/1 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "ピンク・パワーレンジャーが隠しカメラサイトから7万5千件の動画を削除",
+      "enTitle": "Pink Power Ranger deletes 75k clips on hidden camera site",
+      "url": "https://boingboing.net/2026/12/31/pink-power-ranger-deletes-75k-clips-on-hidden-camera-site.html",
+      "date": "2027/1/1 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "米国によるキューバ攻撃：これまでの報道全文",
+      "enTitle": "US strikes on Cuba: Our full coverage so far",
+      "url": "https://www.snopes.com/collections/us-strikes-cuba/",
+      "date": "2027/1/1 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "トランプ氏はキューバを「巨大だ」と言い、フロリダを「南部だから好きだ」と言ったのか？",
+      "enTitle": "Did Trump say Cuba is 'huge' and like Florida 'because it's South'?",
+      "url": "https://www.snopes.com/fact-check/trump-cuba-huge-florida/",
+      "date": "2027/1/1 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "トランプ氏は、1999年にキューバが「自由」になった時、「最初のホテル」を手に入れると言ったのか？",
+      "enTitle": "Did Trump say he'd get 'first hotel' when Cuba was 'free' in 1999?",
+      "url": "https://www.snopes.com/fact-check/trump-cuba-free-hotel/",
+      "date": "2027/1/1 12:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1080,126 +1200,6 @@
       "enTitle": "Andreessen Horowitz Has Invested Huge Sums in Disgusting “Undressing” Apps",
       "url": "https://futurism.com/artificial-intelligence/andreessen-horowitz-ai-undressing",
       "date": "2026/12/28 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "絶滅したビーバーは、フィンランド語とハンガリー語の祖語の拡散に貢献した可能性がある。",
-      "enTitle": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
-      "url": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
-      "date": "2026/12/28 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "2026年に考古学者やアマチュアが発見した最も豪華な宝物10選",
-      "enTitle": "10 of the most lavish treasures archaeologists and amateurs found in 2026",
-      "url": "https://www.livescience.com/archaeology/10-of-the-most-lavish-treasures-archaeologists-and-amateurs-found-in-2026",
-      "date": "2026/12/27 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "マッキンゼー、コンサルタントによるAI利用を厳しく取り締まる",
-      "enTitle": "McKinsey Cracks Down on AI Use by Its Consultants",
-      "url": "https://futurism.com/artificial-intelligence/mckinsey-cracks-down-on-ai-use-by-its-consultants",
-      "date": "2026/12/27 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "議会、AIによる健康保険の適用拒否を違法とする法案を検討中",
-      "enTitle": "Congress Considering Law to Illegalize AI Making Health Insurance Denials",
-      "url": "https://futurism.com/artificial-intelligence/congress-law-prohibit-ai-health-insurance-denials",
-      "date": "2026/12/27 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "富裕層や有名人に愛用されているプラ​​イベートジェットは、実は極めて危険なものであることが判明した。",
-      "enTitle": "It Turns Out That the Private Jets Beloved by the Wealthy and Famous Are Extremely Deadly",
-      "url": "https://futurism.com/advanced-transport/private-jets-wealthy-famous-tech-executives-deadly",
-      "date": "2026/12/27 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "ブラジルはクリスマス当日に猛暑に見舞われる",
-      "enTitle": "Brazil swelters under intense Christmas Day heat wave",
-      "url": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html",
-      "date": "2026/12/27 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "エルニーニョ現象に関連した洪水と土砂崩れでエクアドルで17人が死亡",
-      "enTitle": "El Niño–linked flooding, landslides kill 17 in Ecuador",
-      "url": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html",
-      "date": "2026/12/27 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "宇宙飛行士がISS冷却ポンプ交換のため2度目の船外活動を実施",
-      "enTitle": "Astronauts to take second spacewalk to replace ISS cooling pump",
-      "url": "https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html",
-      "date": "2026/12/27 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "世界を騙そうとした9人の有名な詐欺師たちの奇妙な物語",
-      "enTitle": "The Bizarre Stories Of 9 Famous Impostors Who Tried To Fool The World",
-      "url": "https://allthatsinteresting.com/famous-impostors",
-      "date": "2026/12/27 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "マドンナのヴィンテージ写真36枚：1980年代のブレイクから、トレンドセッターとしてのファッションまで",
-      "enTitle": "36 Vintage Photos Of Madonna, From Her Rise To Fame In The 1980s To Her Trendsetting Fashion Moments",
-      "url": "https://allthatsinteresting.com/madonna-photos",
-      "date": "2026/12/27 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "チックフィレイ：8つの主張を検証",
-      "enTitle": "Chick-fil-A: 8 claims, examined",
-      "url": "https://www.snopes.com/collections/chick-fil-a-claims/",
-      "date": "2026/12/27 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "ホールフーズは、ビル・ゲイツが率いる「人工鶏肉」企業の大口投資家なのか？",
-      "enTitle": "Is Whole Foods large investor in 'lab-made chicken' company helmed by Bill Gates?",
-      "url": "https://www.snopes.com/news/2026/12/23/whole-foods-gates-lab-grown-chicken/",
-      "date": "2026/12/27 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "これより面白い動物動画を見たことがありますか？",
-      "enTitle": "Have you ever seen a funnier set of animal videos than this?",
-      "url": "https://www.livescience.com/animals/have-you-ever-seen-a-funnier-set-of-animal-videos-than-this",
-      "date": "2026/12/27 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "「シーラカンス」とはどういう意味ですか？",
-      "enTitle": "What does 'coelacanth' mean?",
-      "url": "https://www.livescience.com/animals/fish/science-word-of-the-day-coelacanth",
-      "date": "2026/12/27 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "スマート望遠鏡を購入する前に知っておくべき5つのこと",
-      "enTitle": "5 things you need to know before buying a smart telescope",
-      "url": "https://www.livescience.com/products/optics/5-things-you-need-to-know-before-buying-a-smart-telescope",
-      "date": "2026/12/27 0:21"
     }
   ]
 }
