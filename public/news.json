@@ -1,6 +1,150 @@
 {
-  "updatedAt": "2027/01/01 12:22",
+  "updatedAt": "2027/01/02 00:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "ふわふわで捉えどころがなく、世界最古のネコ科動物の一つ。",
+      "enTitle": "Fluffy, elusive, and one of the world's oldest felines",
+      "url": "https://www.livescience.com/animals/cats/fluffy-elusive-and-one-of-the-worlds-oldest-felines",
+      "date": "2027/1/2 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "「近日点」とはどういう意味ですか？",
+      "enTitle": "What does 'perihelion' mean?",
+      "url": "https://www.livescience.com/space/science-word-of-the-day-perihelion",
+      "date": "2027/1/2 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "猫は必ず着地時に足から着地する――その理由の物理学とは？",
+      "enTitle": "Cats always land on their feet — here's the physics behind why",
+      "url": "https://www.livescience.com/physics-mathematics/cats-always-land-on-their-feet-heres-the-physics-behind-why",
+      "date": "2027/1/2 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "2027年の皆既日食が特に壮観な理由",
+      "enTitle": "Why the 2027 total solar eclipse will be especially spectacular",
+      "url": "https://www.newscientist.com/article/2601907-why-the-2027-total-solar-eclipse-will-be-especially-spectacular/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2027/1/2 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "テッド・チャン著『あなたの人生と他者の物語』からの抜粋をお読みください。",
+      "enTitle": "Read an extract from Stories of Your Life and Others by Ted Chiang",
+      "url": "https://www.newscientist.com/article/2605180-read-an-extract-from-stories-of-your-life-and-others-by-ted-chiang/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2027/1/2 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "New Scientist",
+      "title": "ニュー・サイエンティスト・ブッククラブによる『錬金術の時代』の評価：化学の世界を駆け巡る素晴らしい冒険",
+      "enTitle": "The New Scientist Book Club’s verdict on The Age of Alchemy: a fantastic romp through chemistry",
+      "url": "https://www.newscientist.com/article/2604780-the-new-scientist-book-clubs-verdict-on-the-age-of-alchemy-a-fantastic-romp-through-chemistry/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "date": "2027/1/2 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "コインベースが凶悪なサイバー攻撃を受け、8600万ドルが盗まれる",
+      "enTitle": "Brutal Cyberattack Hits Coinbase, Stealing $86 Million",
+      "url": "https://futurism.com/future-society/brutal-cyberattack-hits-coinbase-stealing-86-million",
+      "date": "2027/1/2 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Futurism",
+      "title": "AIは特に若手社員の就職機会を阻害している",
+      "enTitle": "AI Is Specifically Hurting Job Prospects for More Junior Staff",
+      "url": "https://futurism.com/artificial-intelligence/ai-hurting-job-market-junior-staff-research",
+      "date": "2027/1/2 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "7400年前、スペインの初期の農民たちは石を焼いて刃物を作っていた。",
+      "enTitle": "Early farmers in Spain baked stone to make blades 7,400 years ago",
+      "url": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html",
+      "date": "2027/1/2 0:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "交流電気合成の再考：直流電気合成も同様に選択的で効率的になり得る",
+      "enTitle": "Rethinking AC electrosynthesis: Direct current can be just as selective and more efficient",
+      "url": "https://phys.org/news/2026-12-rethinking-ac-electrosynthesis-current-efficient.html",
+      "date": "2027/1/2 0:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Anomalien.com",
+      "title": "USOハイウェイズ：UFOは海を利用しているのか？",
+      "enTitle": "USO Highways: Are UFOs Using the Ocean?",
+      "url": "https://anomalien.com/uso-highways-are-ufos-using-the-ocean/?utm_source=rss&utm_medium=rss&utm_campaign=uso-highways-are-ufos-using-the-ocean",
+      "date": "2027/1/2 0:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Anomalien.com",
+      "title": "オーストリアの丘の上の聖堂で象牙製の聖体容器が発見される",
+      "enTitle": "Ivory Pyx Found in Austrian Hilltop Shrine",
+      "url": "https://anomalien.com/ivory-pyx-found-in-austrian-hilltop-shrine/?utm_source=rss&utm_medium=rss&utm_campaign=ivory-pyx-found-in-austrian-hilltop-shrine",
+      "date": "2027/1/2 0:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Cryptomundo",
+      "title": "マウンテンデューがビッグフットに100万ドルの懸賞金をかける",
+      "enTitle": "Mountain Dew $1 Million Bigfoot Bounty",
+      "url": "https://cryptomundo.com/bigfoot-report/mountain-dew-bigfoot-bounty/",
+      "date": "2027/1/2 0:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Cryptomundo",
+      "title": "ビッグフットの生息地で迷子に：太平洋岸北西部とアラスカで起きた、最も重大な航空機失踪事件10選",
+      "enTitle": "Lost in Bigfoot Country: The 10 Greatest Missing Aircraft Mysteries of the Pacific Northwest and Alaska",
+      "url": "https://cryptomundo.com/bigfoot-report/lost-in-bigfoot-country-the-10-greatest-missing-aircraft-mysteries-of-the-pacific-northwest-and-alaska/",
+      "date": "2027/1/2 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Atlas Obscura",
+      "title": "フロリダ州オカラにあるドン・ガーリッツ・ドラッグレース博物館",
+      "enTitle": "Don Garlits Museum of Drag Racing in Ocala, Florida",
+      "url": "https://www.atlasobscura.com/places/don-garlits-museum-of-drag-racing",
+      "date": "2027/1/2 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Messy Nessy Chic",
+      "title": "今日インターネットで見つけた13のこと（第784回）",
+      "enTitle": "13 Things I Found on the Internet Today (Vol. 784)",
+      "url": "https://www.messynessychic.com/2026/12/03/13-things-i-found-on-the-internet-today-vol-784/",
+      "date": "2027/1/2 0:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "Messy Nessy Chic",
+      "title": "今日インターネットで見つけた13のこと（第783回）",
+      "enTitle": "13 Things I Found on the Internet Today (Vol. 783)",
+      "url": "https://www.messynessychic.com/2026/11/17/13-things-i-found-on-the-internet-today-vol-783/",
+      "date": "2027/1/2 0:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "マルコ・ルビオの両親がキューバから逃れたという話が変わった理由",
+      "enTitle": "Why Marco Rubio's story about his parents fleeing Cuba changed",
+      "url": "https://www.snopes.com/fact-check/marco-rubio-parents-cuba/",
+      "date": "2027/1/2 0:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1056,150 +1200,6 @@
       "enTitle": "Scientists Found a Way to Pull Carbon Out of the Air and Make It Into Recyclable Plastic",
       "url": "https://futurism.com/science-energy/pull-carbon-air-useful-plastic",
       "date": "2026/12/28 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "物理学者によると、宇宙は自然のタイムマシンを作り出した可能性があるという。",
-      "enTitle": "Physicist Says the Universe May Have Created Natural Time Machines",
-      "url": "https://futurism.com/space/physicist-says-the-universe-may-have-created-natural-time-machines",
-      "date": "2026/12/28 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "天文学者が、科学界の主流派は暗黒物質について完全に間違っていると述べる",
-      "enTitle": "Astronomer Says the Scientific Establishment Is Completely Wrong About Dark Matter",
-      "url": "https://futurism.com/space/astronomer-dark-matter-scientific-establishment-mond",
-      "date": "2026/12/28 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "ケアオウムやイルカは、遊びの鳴き声を使って遊びを超えた喜びを表現することがある。",
-      "enTitle": "Kea parrots and dolphins may use play calls to express joy beyond play",
-      "url": "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html",
-      "date": "2026/12/28 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "性転換はクマノミの個体群を絶滅の危機から守る可能性がある、と研究で判明",
-      "enTitle": "Sex change could protect anemonefish populations against extinction risk, study finds",
-      "url": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html",
-      "date": "2026/12/28 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "USSメイン号の沈没からルーズベルトのラフ・ライダースまで、米西戦争を捉えた27枚の写真",
-      "enTitle": "27 Photos Of The Spanish-American War, From The Sinking Of The USS Maine To Roosevelt’s Rough Riders",
-      "url": "https://allthatsinteresting.com/spanish-american-war",
-      "date": "2026/12/28 12:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "All That's Interesting",
-      "title": "ロンドンを変貌させた享楽の時代、スウィンギング・シックスティーズのヴィンテージ写真30枚",
-      "enTitle": "30 Vintage Photos Of The Swinging Sixties, The Hedonistic Decade That Transformed London",
-      "url": "https://allthatsinteresting.com/swinging-sixties",
-      "date": "2026/12/28 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "Wikipediaによると、これはダークファンタジーの図書館を舞台にしたウォーキングシミュレーターだという。",
-      "enTitle": "Wikipedia but it's a walking simulator in a dark fantasy library",
-      "url": "https://boingboing.net/2026/12/27/wikipedia-as-a-walking-simulator-set-in-a-dark-fantasy-library.html",
-      "date": "2026/12/28 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "Windows 3.1のソースコードが1997年のIBM CDに潜んでいたことが判明",
-      "enTitle": "Windows 3.1 source code found lurking on 1997 IBM CD",
-      "url": "https://boingboing.net/2026/12/27/windows-3-1-source-code-found-lurking-on-1997-ibm-cd.html",
-      "date": "2026/12/28 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "英国の海賊ラジオ局のテープとレコードの膨大なコレクション",
-      "enTitle": "Vast trove of UK pirate radio station tapes and records",
-      "url": "https://boingboing.net/2026/12/27/vast-trove-of-uk-pirate-radio-station-tapes-and-records.html",
-      "date": "2026/12/28 12:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "2026年に調査したトランプ政権に関する20の噂",
-      "enTitle": "20 rumors about the Trump administration we investigated in 2026",
-      "url": "https://www.snopes.com/collections/trump-administration-rumors-2026/",
-      "date": "2026/12/28 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "これは、人類の既知の最古の祖先でしょうか？",
-      "enTitle": "Is this our earliest known human relative?",
-      "url": "https://www.livescience.com/archaeology/human-evolution/is-this-our-earliest-known-human-relative",
-      "date": "2026/12/28 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "「ウォレス線」とはどういう意味ですか？",
-      "enTitle": "What does 'Wallace Line' mean?",
-      "url": "https://www.livescience.com/planet-earth/science-word-of-the-day-wallace-line",
-      "date": "2026/12/28 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "「私たちは、別の惑星の溶岩洞で何が起こりうるかを理解しようとしているのです」：月面基地建設のために地球上の溶岩洞を研究する火山学者に会う",
-      "enTitle": "We're trying to understand what we can anticipate in tubes on another planet': Meet the volcanologist studying lava tubes on Earth for the moon's future base",
-      "url": "https://www.livescience.com/planet-earth/geology/were-trying-to-understand-what-we-can-anticipate-in-tubes-on-another-planet-meet-the-volcanologist-studying-lava-tubes-on-earth-for-the-moons-future-base",
-      "date": "2026/12/28 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "ジョン・スコルジーが選ぶお気に入りのSF小説",
-      "enTitle": "John Scalzi chooses his favourite science-fiction novel",
-      "url": "https://www.newscientist.com/article/2604765-john-scalzi-chooses-his-favourite-science-fiction-novel/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/28 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "New Scientist",
-      "title": "AIと暗号化 ― 2027年、私たちのデータは安全に保たれるのか？",
-      "enTitle": "AI vs encryption – will our data be safe in 2027?",
-      "url": "https://www.newscientist.com/article/2605808-ai-vs-encryption-will-our-data-be-safe-in-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "date": "2026/12/28 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "NASAは、月面基地には軍事的な保護が必要になると述べている。",
-      "enTitle": "NASA Says Its Moon Base Will Need Military Protection",
-      "url": "https://futurism.com/space/nasa-moon-base-military-protection",
-      "date": "2026/12/28 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "Waymo、未成年者輸送で巨額の罰金に直面",
-      "enTitle": "Waymo Faces Huge Fine Over Transporting Minors",
-      "url": "https://futurism.com/advanced-transport/waymo-fine-california-transporting-minors",
-      "date": "2026/12/28 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "アンドリーセン・ホロウィッツは、不快な「脱衣」アプリに巨額の投資を行っていた。",
-      "enTitle": "Andreessen Horowitz Has Invested Huge Sums in Disgusting “Undressing” Apps",
-      "url": "https://futurism.com/artificial-intelligence/andreessen-horowitz-ai-undressing",
-      "date": "2026/12/28 0:21"
     }
   ]
 }
