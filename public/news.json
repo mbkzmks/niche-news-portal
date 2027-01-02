@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2027/01/02 00:22",
+  "updatedAt": "2027/01/02 12:22",
   "items": [
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "木々は喉が渇くと揺れ方が変わる――そしてスキー場や道路の映像が、その理由をようやく解明してくれるかもしれない",
+      "enTitle": "Trees sway differently when they're thirsty — and footage from ski slopes and roads could finally tell us why",
+      "url": "https://www.livescience.com/planet-earth/plants/trees-sway-differently-when-theyre-thirsty-and-footage-from-ski-slopes-and-roads-could-finally-tell-us-why",
+      "date": "2027/1/2 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "初めて望遠鏡を購入する際に人々が犯す5つの大きな間違い",
+      "enTitle": "The 5 biggest mistakes people make when buying their first telescope",
+      "url": "https://www.livescience.com/products/optics/the-5-biggest-mistakes-people-make-when-buying-their-first-telescope",
+      "date": "2027/1/2 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Live Science",
+      "title": "アルテミスIIIから嫦娥7号まで：2027年に予定されている最大の宇宙ミッション",
+      "enTitle": "Artemis III to Chang'e-7: The biggest space missions coming in 2027",
+      "url": "https://www.livescience.com/space/space-exploration/artemis-iii-to-change-7-the-biggest-space-missions-coming-in-2027",
+      "date": "2027/1/2 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "一般的な細菌が体内時計のタイミングを狂わせる可能性があることが、新たな研究で判明した。",
+      "enTitle": "Common bacteria can mess with the timing of biological clocks, new study finds",
+      "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+      "date": "2027/1/2 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "新たな画像技術により、大豆の根の形を決定づける遺伝子が特定された。",
+      "enTitle": "New imaging technology spots genes that shape soybean roots",
+      "url": "https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html",
+      "date": "2027/1/2 12:21"
+    },
+    {
+      "category": "科学",
+      "source": "Phys.org",
+      "title": "アントワープ港で発見されたコウテイペンギンの骨は、1890年代のベルギー南極探検隊に由来する可能性",
+      "enTitle": "Emperor penguin bone found in Antwerp dock may trace back to 1890s Belgian Antarctic expedition",
+      "url": "https://phys.org/news/2026-12-emperor-penguin-bone-antwerp-dock.html",
+      "date": "2027/1/2 12:21"
+    },
+    {
+      "category": "オカルト",
+      "source": "Anomalien.com",
+      "title": "ヘルファイアミサイル搭載UFOの映像が議会で公開される",
+      "enTitle": "Hellfire Missile UFO Video Shown to Congres",
+      "url": "https://anomalien.com/hellfire-missile-ufo-video-shown-to-congres/?utm_source=rss&utm_medium=rss&utm_campaign=hellfire-missile-ufo-video-shown-to-congres",
+      "date": "2027/1/2 12:21"
+    },
+    {
+      "category": "裏歴史",
+      "source": "All That's Interesting",
+      "title": "ダグ・ホプキンス、バンドがブレイクする直前にジン・ブロッサムズをクビになった天才ソングライター",
+      "enTitle": "Doug Hopkins, The Brilliant Songwriter Who Was Kicked Out Of Gin Blossoms Just Before The Band Made It Big",
+      "url": "https://allthatsinteresting.com/doug-hopkins",
+      "date": "2027/1/2 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Boing Boing",
+      "title": "Axiosの調査により、ClaudeとChatGPTでさらに多くの未公開のユーザー追跡が発見された。",
+      "enTitle": "Axios investigation finds more undisclosed user tracking in Claude and ChatGPT",
+      "url": "https://boingboing.net/2027/01/01/axios-investigation-finds-more-undisclosed-user-tracking-in-claude-and-chatgpt.html",
+      "date": "2027/1/2 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "トランプ氏のマール・ア・ラゴ・リゾートに関する14の主張を検証",
+      "enTitle": "14 claims about Trump's Mar-a-Lago resort, examined",
+      "url": "https://www.snopes.com/collections/trump-mar-a-lago/",
+      "date": "2027/1/2 12:21"
+    },
+    {
+      "category": "B級事件",
+      "source": "Snopes",
+      "title": "USAIDがジョージ・ソロスに1兆ドル近くを送金したという主張は辻褄が合わない",
+      "enTitle": "Claim USAID directed nearly $1T to George Soros doesn't add up",
+      "url": "https://www.snopes.com/fact-check/usaid-george-soros-money/",
+      "date": "2027/1/2 12:21"
+    },
     {
       "category": "科学",
       "source": "Live Science",
@@ -1112,94 +1200,6 @@
       "enTitle": "Landmark approvals of psychedelic drugs expected in 2027",
       "url": "https://www.newscientist.com/article/2604152-landmark-approvals-of-psychedelic-drugs-expected-in-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
       "date": "2026/12/29 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "アルミニウム精錬廃棄物に含まれる希土類元素の70%以上は回収可能である可能性がある。",
-      "enTitle": "More than 70% of the rare earth elements in aluminum refinery waste may be recoverable",
-      "url": "https://phys.org/news/2026-12-rare-earth-elements-aluminum-refinery.html",
-      "date": "2026/12/29 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "科学者たちはスピントロニクス用材料の磁気構造を予測している",
-      "enTitle": "Scientists predict magnetic structure of materials for spintronics",
-      "url": "https://phys.org/news/2026-12-scientists-magnetic-materials-spintronics.html",
-      "date": "2026/12/29 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Phys.org",
-      "title": "赤い目：ごく普通の初期銀河に、かすかな赤い点が2つ隠れている可能性",
-      "enTitle": "Red Eyes: Two faint little red dots may be hiding in an ordinary early galaxy",
-      "url": "https://phys.org/news/2026-12-red-eyes-faint-dots-ordinary.html",
-      "date": "2026/12/29 0:21"
-    },
-    {
-      "category": "裏歴史",
-      "source": "Atlas Obscura",
-      "title": "ニューハンプシャー州ポーツマスにあるフォーツリー島",
-      "enTitle": "Four Tree Island in Portsmouth, New Hampshire",
-      "url": "https://www.atlasobscura.com/places/four-tree-island",
-      "date": "2026/12/29 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "ハーバルエッセンスのAIを使った広告が自社の社名を台無しにする",
-      "enTitle": "Herbal Essences' AI slop ad mangles own company name",
-      "url": "https://boingboing.net/2026/12/28/herbal-essences-ai-slop-ad-mangles-own-company-name.html",
-      "date": "2026/12/29 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Boing Boing",
-      "title": "パックマンだけど、彼はたった1ピクセルだ",
-      "enTitle": "Pacman, but he's a single pixel",
-      "url": "https://boingboing.net/2026/12/28/pacman-but-hes-a-single-pixel.html",
-      "date": "2026/12/29 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "ノートルダム大聖堂の再建に携わった大工は、30年ぶりにそこで結婚式を挙げたのだろうか？",
-      "enTitle": "Did carpenter who helped rebuild Notre Dame have 1st wedding there in 30 years?",
-      "url": "https://www.snopes.com/fact-check/carpenter-notre-dame-wedding/",
-      "date": "2026/12/29 0:21"
-    },
-    {
-      "category": "B級事件",
-      "source": "Snopes",
-      "title": "オバマ氏は亡くなったフランス移民の社会保障番号を使用しているのか？証拠はない。",
-      "enTitle": "Is Obama using deceased French immigrant's Social Security number? There's no proof",
-      "url": "https://www.snopes.com/fact-check/obama-french-immigrant-ssn/",
-      "date": "2026/12/29 0:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "直腸爆発、男性の結腸にウナギ、脳腫瘍を予言する正体不明の声：2026年に取り上げた最も奇妙な医療事例",
-      "enTitle": "A 'rectal explosion,' an eel in a man's colon, and disembodied voices predicting brain tumors: The strangest medical cases we covered in 2026",
-      "url": "https://www.livescience.com/health/a-rectal-explosion-an-eel-in-a-mans-colon-and-disembodied-voices-predicting-brain-tumors-the-strangest-medical-cases-we-covered-in-2026",
-      "date": "2026/12/28 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Live Science",
-      "title": "2026年の最も驚くべき遺物10選 ― ネアンデルタール人の水晶道具から古代エジプトのドレスまで",
-      "enTitle": "10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an ancient Egyptian dress",
-      "url": "https://www.livescience.com/archaeology/10-most-astonishing-artifacts-of-2026-from-neanderthal-crystal-tools-to-an-ancient-egyptian-dress",
-      "date": "2026/12/28 12:21"
-    },
-    {
-      "category": "科学",
-      "source": "Futurism",
-      "title": "科学者たちは、空気中の炭素を取り出し、リサイクル可能なプラスチックに変える方法を発見した。",
-      "enTitle": "Scientists Found a Way to Pull Carbon Out of the Air and Make It Into Recyclable Plastic",
-      "url": "https://futurism.com/science-energy/pull-carbon-air-useful-plastic",
-      "date": "2026/12/28 12:21"
     }
   ]
 }
